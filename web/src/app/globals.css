@@ -219,6 +219,10 @@ body {
   gap: 1rem;
   padding: 0.5rem 1rem;
   border-bottom: 1px solid var(--border);
+  /* Above page chrome (picks bar, z 10) so nav dropdowns paint over it,
+     below the modal picks sheet (z 20/21). */
+  position: relative;
+  z-index: 15;
 }
 
 .nav-right {
@@ -268,6 +272,10 @@ body {
   border-radius: 6px;
   font-size: 0.9rem;
   cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
 }
 
 .week-option:hover {
@@ -279,7 +287,6 @@ body {
 }
 
 .week-count {
-  float: right;
   color: var(--muted);
   font-size: 0.8rem;
   font-weight: 400;
