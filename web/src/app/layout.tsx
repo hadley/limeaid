@@ -22,11 +22,7 @@ export default async function RootLayout({
         <header className="navbar">
           <StageNav thisWeek={thisWeek} />
           <span className="nav-right">
-            <WeekMenu
-              weeks={weeks}
-              thisWeek={thisWeek}
-              today={new Date().toLocaleDateString("en-CA")}
-            />
+            <WeekMenu weeks={weeks} thisWeek={thisWeek} />
             <SettingsMenu novelty={novelty} />
           </span>
         </header>

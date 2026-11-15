@@ -85,8 +85,9 @@ export async function hasCookedPlan(): Promise<boolean> {
 
 export type WeekInfo = { week: string; total: number; cooked: number };
 
-// Weeks that have plans, newest first, with the current week always included
-// (total 0 = no plan started yet). cooked/total feed the week dropdown.
+// The five most recent weeks that have plans, newest first. Weeks are
+// created on the plan page (ensurePlan), so only weeks the user has
+// actually started appear here; cooked/total feed the week dropdown.
 export async function getWeeks(): Promise<WeekInfo[]> {
   const { rows } = await pool.query<{
     w: string;
@@ -98,18 +99,15 @@ export async function getWeeks(): Promise<WeekInfo[]> {
             count(e.id) filter (where e.cooked) as cooked
      from meal_plans p
      left join meal_plan_entries e on e.meal_plan_id = p.id
-     group by p.week_start`,
+     group by p.week_start
+     order by p.week_start desc
+     limit 5`,
   );
-  const weeks = new Map(rows.map((r) => [r.w, r]));
-  if (!weeks.has(today()))
-    weeks.set(today(), { w: today(), total: "0", cooked: "0" });
-  return [...weeks.values()]
-    .map((r) => ({
-      week: r.w,
-      total: Number(r.total),
-      cooked: Number(r.cooked),
-    }))
-    .sort((a, b) => b.week.localeCompare(a.week));
+  return rows.map((r) => ({
+    week: r.w,
+    total: Number(r.total),
+    cooked: Number(r.cooked),
+  }));
 }
 
 // Stage of the weekly loop, for the home-page redirect: plan until something

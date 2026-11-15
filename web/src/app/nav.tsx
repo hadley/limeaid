@@ -38,11 +38,9 @@ export function StageNav({ thisWeek }: { thisWeek: string }) {
 export function WeekMenu({
   weeks,
   thisWeek,
-  today,
 }: {
   weeks: { week: string; total: number; cooked: number }[];
   thisWeek: string;
-  today: string;
 }) {
   const router = useRouter();
   const pathname = usePathname();
@@ -75,12 +73,6 @@ export function WeekMenu({
       </button>
       {open && (
         <div className="dropdown">
-          <button
-            className="week-option new-plan"
-            onClick={() => select(thisWeek)}
-          >
-            ＋ Start a new menu ({label(today)})
-          </button>
           {weeks.map(({ week: w, total, cooked }) => (
             <button
               key={w}
@@ -88,10 +80,8 @@ export function WeekMenu({
               onClick={() => select(w)}
             >
               Week of {label(w)}
-              {total > 0 && (
-                <span className="week-count">
-                  {cooked}/{total} cooked
-                </span>
+              {total - cooked > 0 && (
+                <span className="week-count">{total - cooked} uncooked</span>
               )}
             </button>
           ))}
