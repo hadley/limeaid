@@ -1,5 +1,6 @@
 import { pool, type Recipe, type RecipeSummary } from "./db";
 import { groupIngredientsByLocation } from "./ingredients";
+import { getRecipeNotes, type RecipeNote } from "./notes";
 import type { Rating } from "./ratings";
 import type { IngredientSection } from "@/components/recipe-view";
 
@@ -9,7 +10,11 @@ export type IngredientGroup = IngredientSection;
 
 // One entry with its full recipe, ingredients grouped for the cook view.
 export type CookRecipe = CookEntry &
-  Omit<Recipe, "ingredients"> & { ingredientGroups: IngredientGroup[] };
+  Omit<Recipe, "ingredients"> & {
+    ingredientGroups: IngredientGroup[];
+    notes: RecipeNote[]; // all notes for this recipe, newest first
+    note: string | null; // this cook's saved note, if any
+  };
 
 export type CookEntry = RecipeSummary & {
   entryId: number;
@@ -45,9 +50,14 @@ export async function getCookEntry(
   entryId: number,
 ): Promise<CookRecipe | null> {
   const { rows } = await pool.query<
-    Recipe & { entry_id: string; cooked: boolean }
+    Recipe & {
+      entry_id: string;
+      cooked: boolean;
+      entry_note: string | null;
+    }
   >(
     `select e.id as entry_id, e.cooked, rt.rating as user_rating,
+            rn.note as entry_note,
             r.id, r.slug, r.name, r.proteins, r.total_time_minutes,
             r.community_rating, r.community_rating_count, r.yield,
             r.source_url, r.category, r.ingredients, r.instructions
@@ -55,16 +65,25 @@ export async function getCookEntry(
      join meal_plans p on p.id = e.meal_plan_id
      join recipes r on r.id = e.recipe_id
      left join ratings rt on rt.recipe_id = r.id
+     left join recipe_notes rn on rn.entry_id = e.id
      where p.week_start = $1 and e.id = $2`,
     [weekStart, entryId],
   );
   if (rows.length === 0) return null;
-  const { entry_id, ...r } = rows[0];
+  const { entry_id, entry_note, ingredients, ...recipe } = rows[0];
 
-  const { ingredients, ...recipe } = r;
-  const ingredientGroups = await groupIngredientsByLocation(ingredients);
+  const [ingredientGroups, notes] = await Promise.all([
+    groupIngredientsByLocation(ingredients),
+    getRecipeNotes(Number(recipe.id)),
+  ]);
 
-  return { ...recipe, ingredientGroups, entryId: Number(entry_id) };
+  return {
+    ...recipe,
+    ingredientGroups,
+    notes,
+    note: entry_note,
+    entryId: Number(entry_id),
+  };
 }
 
 export async function setCooked(

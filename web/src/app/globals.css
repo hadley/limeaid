@@ -182,6 +182,37 @@ body {
   border-radius: 8px;
 }
 
+/* Notes from previous cooks, shown at the top of a recipe so they're read
+   before starting a new cook. */
+.recipe-notes {
+  margin: 1.25rem 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  border-left: 3px solid #d08a1a;
+  border-radius: 8px;
+  background: #faf3e8;
+}
+
+.recipe-notes h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.recipe-note + .recipe-note {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #ead9bd;
+}
+
+.recipe-note-text {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.recipe-note-date {
+  margin: 0.25rem 0 0;
+}
+
 .steps > li {
   margin-bottom: 1.5rem;
 }
@@ -653,7 +684,6 @@ body {
   margin: 0 0 0.5rem;
 }
 
-
 .grocery {
   list-style: none;
   padding: 0;
@@ -967,4 +997,42 @@ h3.ingredient-label {
 .cook-rating button.selected {
   background: #222;
   color: #fff;
+}
+
+/* Note editor in the finish section. */
+.cook-note {
+  display: block;
+  margin: 1rem 0 0.75rem;
+}
+
+.cook-note span {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.cook-note textarea {
+  display: block;
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  font: inherit;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  resize: vertical;
+}
+
+.cook-note-save {
+  padding: 0.6rem 1.25rem;
+  font-size: 1rem;
+  border: 1px solid #222;
+  border-radius: 999px;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+}
+
+.cook-note-save:disabled {
+  background: var(--border);
+  border-color: var(--border);
+  cursor: default;
 }

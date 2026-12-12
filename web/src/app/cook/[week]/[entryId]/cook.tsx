@@ -3,13 +3,15 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, useTransition } from "react";
 import type { CookRecipe } from "@/lib/cook";
+import type { RecipeNote } from "@/lib/notes";
 import { type Rating, RATINGS, ratingLabel } from "@/lib/ratings";
 import {
   RecipeHeader,
   RecipeIngredients,
+  RecipeNotes,
   StepBody,
 } from "@/components/recipe-view";
-import { rate, toggleCooked } from "../actions";
+import { rate, saveNote, toggleCooked } from "../actions";
 
 // Keep the screen awake while cooking; re-acquire when the tab becomes
 // visible again (the lock drops on backgrounding).
@@ -122,10 +124,21 @@ function buildSections(steps: Step[]): Section[] {
 }
 
 // Marks the meal cooked, then offers a rating (tap the selected rating
-// again to clear it).
-function FinishSection({ week, entry }: { week: string; entry: CookRecipe }) {
+// again to clear it) and a note for the next cook.
+function FinishSection({
+  week,
+  entry,
+  onNotesChange,
+}: {
+  week: string;
+  entry: CookRecipe;
+  onNotesChange: (notes: RecipeNote[]) => void;
+}) {
   const [cooked, setCooked] = useState(entry.cooked);
   const [rating, setRating] = useState(entry.user_rating);
+  const [note, setNote] = useState(entry.note ?? "");
+  const [savedNote, setSavedNote] = useState(entry.note ?? "");
+  const [saved, setSaved] = useState(false);
   const [pending, startTransition] = useTransition();
 
   const finish = () =>
@@ -139,6 +152,14 @@ function FinishSection({ week, entry }: { week: string; entry: CookRecipe }) {
       const next = rating === value ? null : value;
       await rate(week, Number(entry.id), next);
       setRating(next);
+    });
+
+  const save = () =>
+    startTransition(async () => {
+      const notes = await saveNote(week, entry.entryId, note);
+      onNotesChange(notes);
+      setSavedNote(note.trim());
+      setSaved(true);
     });
 
   return (
@@ -159,6 +180,32 @@ function FinishSection({ week, entry }: { week: string; entry: CookRecipe }) {
               </button>
             ))}
           </div>
+          <label className="cook-note">
+            <span>Notes for next time</span>
+            <textarea
+              value={note}
+              rows={4}
+              placeholder="e.g. Add more garlic; rest 10 minutes before slicing"
+              onChange={(e) => {
+                setNote(e.target.value);
+                setSaved(false);
+              }}
+            />
+          </label>
+          <button
+            className="cook-note-save"
+            disabled={pending || note.trim() === savedNote}
+            onClick={save}
+          >
+            Save note
+          </button>
+          {saved && (
+            <p className="muted">
+              {savedNote
+                ? "Saved — it'll show at the top of this recipe."
+                : "Note removed."}
+            </p>
+          )}
         </>
       ) : (
         <button
@@ -183,6 +230,7 @@ function FinishSection({ week, entry }: { week: string; entry: CookRecipe }) {
 // section, light after; tapping a dot jumps to its section.
 export function CookMode({ week, entry }: { week: string; entry: CookRecipe }) {
   useWakeLock();
+  const [notes, setNotes] = useState(entry.notes);
   const sections = buildSections(entry.instructions);
   const { current, headerRef, sectionRef, scrollTo } = useSnapSections();
 
@@ -215,12 +263,13 @@ export function CookMode({ week, entry }: { week: string; entry: CookRecipe }) {
           {s.kind === "ingredients" ? (
             <>
               <RecipeHeader recipe={entry} />
+              <RecipeNotes notes={notes} />
               <RecipeIngredients sections={entry.ingredientGroups} />
             </>
           ) : s.kind === "step" ? (
             <StepBody step={s.step} />
           ) : (
-            <FinishSection week={week} entry={entry} />
+            <FinishSection week={week} entry={entry} onNotesChange={setNotes} />
           )}
         </section>
       ))}

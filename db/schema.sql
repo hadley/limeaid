@@ -43,6 +43,21 @@ create table if not exists meal_plan_entries (
   unique (meal_plan_id, recipe_id)
 );
 
+-- Notes written after cooking, shown at the top of the recipe next time.
+-- One note per cook (unique entry_id) so it can be revised; kept if the plan
+-- entry is later deleted. Like meal plans, these are wiped by a reseed
+-- (truncate recipes cascade).
+create table if not exists recipe_notes (
+  id         bigint generated always as identity primary key,
+  recipe_id  bigint not null references recipes (id) on delete cascade,
+  entry_id   bigint unique references meal_plan_entries (id) on delete set null,
+  note       text not null,
+  created_at timestamptz not null default now()
+);
+
+create index if not exists recipe_notes_recipe_idx
+  on recipe_notes (recipe_id, created_at desc);
+
 -- Single-user key-value settings (e.g. the novelty slider s for
 -- recommendation scoring).
 create table if not exists settings (

@@ -1,5 +1,6 @@
 import { imageSrc } from "@/lib/images";
 import type { Ingredient, Instruction, Recipe } from "@/lib/db";
+import type { RecipeNote } from "@/lib/notes";
 
 // The single recipe view, shared by /recipes/[slug] and the cook mode page.
 // Always render a recipe through these pieces — never re-create recipe
@@ -39,6 +40,23 @@ export function RecipeHeader({ recipe }: { recipe: RecipeHeaderData }) {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={imageSrc(recipe)} alt={recipe.name} className="hero" />
     </>
+  );
+}
+
+// Notes from previous cooks, shown at the top of the recipe so they're read
+// before starting a new cook. Renders nothing when there are none.
+export function RecipeNotes({ notes }: { notes: RecipeNote[] }) {
+  if (notes.length === 0) return null;
+  return (
+    <section className="recipe-notes" aria-label="Notes">
+      <h2>Notes</h2>
+      {notes.map((n) => (
+        <div key={n.id} className="recipe-note">
+          <p className="recipe-note-text">{n.note}</p>
+          <p className="muted recipe-note-date">{n.dateLabel}</p>
+        </div>
+      ))}
+    </section>
   );
 }
 
@@ -86,11 +104,7 @@ export function StepBody({ step }: { step: Instruction }) {
   );
 }
 
-export function RecipeSteps({
-  instructions,
-}: {
-  instructions: Instruction[];
-}) {
+export function RecipeSteps({ instructions }: { instructions: Instruction[] }) {
   return (
     <>
       <h2>Instructions</h2>
