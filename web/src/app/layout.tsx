@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { getWeeks } from "@/lib/plan";
 import { getNovelty } from "@/lib/settings";
 import { today } from "@/lib/week";
@@ -27,6 +28,7 @@ export default async function RootLayout({
           </span>
         </header>
         {children}
+        <Analytics />
       </body>
     </html>
   );
