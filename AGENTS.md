@@ -119,14 +119,56 @@ Raw dump with auth token was in /tmp (not committed).
   server action calls `refresh()`, so changing the slider reorders it live.
 - `web/src/lib/settings.ts` = jsonb key/value store (only `novelty` now).
 
+## Database migrations
+
+Schema changes are managed by node-pg-migrate as plain SQL migrations, not by
+editing `db/schema.sql`. The schema file is a generated snapshot for reading —
+never edit it.
+
+- Migrations live in `db/migrations/NNNN_name.sql`, with `-- Up Migration` and
+  `-- Down Migration` sections. Applied migrations are tracked in the
+  `pgmigrations` table. All commands run from `web/`:
+  - `npm run migrate:create <name>` — scaffold the next numbered migration.
+  - `npm run migrate` — apply pending migrations.
+  - `npm run migrate:down` — roll back the most recent migration.
+  - `npm run db:snapshot` — regenerate `db/schema.sql` after migrating.
+- `DATABASE_URL` is read from `web/.env.local` unless already set in the
+  environment. Local and production credentials live in separate files:
+  - `web/.env.local` — local development (local socket DB + `APP_PASSWORD`).
+  - `web/.env.production` — Neon production `DATABASE_URL` only. Both files
+    are gitignored (`.env*` in `web/.gitignore`); never commit or paste
+    credentials elsewhere.
+  Commands:
+  - `npm run migrate` — local database (`web/.env.local`).
+  - `npm run migrate:prod` — production (`web/.env.production`, no
+    `.env.local` loaded). Also `npm run migrate:down` / `migrate:prod:down`.
+  Run migrations from a local shell (or CI as a release step) — never during
+  `next build` or at request time.
+- `npm run seed` runs all migrations before loading seed data, so a fresh
+  database always matches `db/migrations/`. Reseeding truncates `recipes`
+  with cascade, which also wipes meal plans, notes, and ratings — don't run it
+  against a database whose user data you want to keep.
+- History: `0001_baseline` is the pre-migration schema. Databases that already
+  had that schema are baselined by marking the first two migrations applied
+  (`npm run migrate -- 2 --fake`), then running `npm run migrate` to apply
+  `0003_drop_recipe_image_columns` — which removes the obsolete
+  `image_path`/`image_url` columns left behind when images moved to the blob
+  store (schema.sql had dropped them, but existing databases were never
+  altered). The local dev database is baselined; production was baselined on
+  2026-12-12.
+- Before a destructive migration against production, test it on a Neon branch
+  (copy-on-write clone including data): apply the migration there, verify,
+  then apply to the main branch.
+
 ## Deployment
 
 - Live on Vercel (Hobby), repo `hadley/limeaid`, root directory `web/`,
   auto-deploys from `main`.
 - DB: Vercel Postgres (Neon). Env var injected as `POSTGRES_URL`;
   `web/src/lib/db.ts` falls back from `DATABASE_URL` to `POSTGRES_URL`.
-  Seed production from a local shell:
-  `DATABASE_URL="<prod POSTGRES_URL>" npm run seed` (in `web/`).
+  Apply schema changes with `npm run migrate:prod` (see above); seed
+  production from a local shell only for the initial load: `npm run seed`
+  with `DATABASE_URL` set from `web/.env.production` (in `web/`).
 - Images: 2,791 files uploaded from `recipes-full/` to a public Vercel Blob
   store; base URL hardcoded in `web/src/lib/images.ts` as `BLOB_BASE`
   (`https://waxuaeksz3deu1yk.public.blob.vercel-storage.com`). Upload via

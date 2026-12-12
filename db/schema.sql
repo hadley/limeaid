@@ -1,100 +1,394 @@
--- Mealime replacement — database schema (Postgres / Neon)
--- Single user for v1; no user table. Multi-user can be added later by
--- introducing a users table and user_id columns without reshaping anything.
+-- GENERATED FILE — do not edit.
+-- Schema snapshot of the database after all migrations in db/migrations/.
+-- Regenerate with `npm run db:snapshot` from web/ after adding a migration.
 
-create table if not exists recipes (
-  id            bigint generated always as identity primary key,
-  slug          text not null unique,          -- mealime slug
-  mealime_id    integer unique,
-  name          text not null,
-  source_url    text,                          -- original mealime url
-  category      text,                          -- 'Dinner', 'Simple', etc.
-  proteins      text[] not null default '{}',  -- any of chicken/beef/pork/lamb/turkey/seafood/tofu/egg; empty = vegetarian
-  total_time_minutes integer,                  -- parsed from ISO 8601; soft signal only
-  yield         text,                          -- e.g. '2 servings'
-  community_rating       real,                 -- mealime-wide average (1-5); recall aid for re-entering own ratings
-  community_rating_count integer,
-  ingredients   jsonb not null,                -- array of {name, quantity, unit, display}; quantity/unit null = pantry staple
-  instructions  jsonb not null,                -- array of {text, amounts?}, ordered; amounts = per-step qty strings
-  created_at    timestamptz not null default now()
+--
+-- PostgreSQL database dump
+--
+
+
+-- Dumped from database version 14.20 (Homebrew)
+-- Dumped by pg_dump version 14.20 (Homebrew)
+
+SET statement_timeout = 0;
+SET lock_timeout = 0;
+SET idle_in_transaction_session_timeout = 0;
+SET client_encoding = 'UTF8';
+SET standard_conforming_strings = on;
+SELECT pg_catalog.set_config('search_path', '', false);
+SET check_function_bodies = false;
+SET xmloption = content;
+SET client_min_messages = warning;
+SET row_security = off;
+
+SET default_tablespace = '';
+
+SET default_table_access_method = heap;
+
+--
+-- Name: grocery_items; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.grocery_items (
+    id bigint NOT NULL,
+    meal_plan_id bigint NOT NULL,
+    name text NOT NULL,
+    display text NOT NULL,
+    quantity numeric,
+    unit text,
+    checked boolean DEFAULT false NOT NULL,
+    "position" smallint DEFAULT 0 NOT NULL,
+    created_at timestamp with time zone DEFAULT now() NOT NULL
 );
 
--- Three-level rating; disliked recipes are hidden everywhere in the UI.
-create table if not exists ratings (
-  recipe_id  bigint not null references recipes (id) on delete cascade,
-  rating     text not null check (rating in ('disliked', 'liked', 'loved')),
-  updated_at timestamptz not null default now(),
-  primary key (recipe_id)
+
+--
+-- Name: grocery_items_id_seq; Type: SEQUENCE; Schema: public; Owner: -
+--
+
+ALTER TABLE public.grocery_items ALTER COLUMN id ADD GENERATED ALWAYS AS IDENTITY (
+    SEQUENCE NAME public.grocery_items_id_seq
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1
 );
 
--- Weekly dinner plans. A plan covers a week; entries are the picked dinners.
-create table if not exists meal_plans (
-  id          bigint generated always as identity primary key,
-  week_start  date not null unique,            -- Monday of the planned week
-  created_at  timestamptz not null default now()
+
+--
+-- Name: ingredient_departments; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.ingredient_departments (
+    name text NOT NULL,
+    department text NOT NULL
 );
 
-create table if not exists meal_plan_entries (
-  id         bigint generated always as identity primary key,
-  meal_plan_id bigint not null references meal_plans (id) on delete cascade,
-  recipe_id    bigint not null references recipes (id),
-  cooked       boolean not null default false, -- marked once actually cooked that week
-  cooked_at    timestamptz,                    -- set when cooked; drives recency scoring
-  unique (meal_plan_id, recipe_id)
+
+--
+-- Name: ingredient_locations; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.ingredient_locations (
+    name text NOT NULL,
+    location text NOT NULL
 );
 
--- Notes written after cooking, shown at the top of the recipe next time.
--- One note per cook (unique entry_id) so it can be revised; kept if the plan
--- entry is later deleted. Like meal plans, these are wiped by a reseed
--- (truncate recipes cascade).
-create table if not exists recipe_notes (
-  id         bigint generated always as identity primary key,
-  recipe_id  bigint not null references recipes (id) on delete cascade,
-  entry_id   bigint unique references meal_plan_entries (id) on delete set null,
-  note       text not null,
-  created_at timestamptz not null default now()
+
+--
+-- Name: meal_plan_entries; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.meal_plan_entries (
+    id bigint NOT NULL,
+    meal_plan_id bigint NOT NULL,
+    recipe_id bigint NOT NULL,
+    cooked boolean DEFAULT false NOT NULL,
+    cooked_at timestamp with time zone
 );
 
-create index if not exists recipe_notes_recipe_idx
-  on recipe_notes (recipe_id, created_at desc);
 
--- Single-user key-value settings (e.g. the novelty slider s for
--- recommendation scoring).
-create table if not exists settings (
-  key   text primary key,
-  value jsonb not null
+--
+-- Name: meal_plan_entries_id_seq; Type: SEQUENCE; Schema: public; Owner: -
+--
+
+ALTER TABLE public.meal_plan_entries ALTER COLUMN id ADD GENERATED ALWAYS AS IDENTITY (
+    SEQUENCE NAME public.meal_plan_entries_id_seq
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1
 );
 
--- Grocery list for a plan: generated from the plan's recipes by merging
--- (name, unit) across recipes. No manual items; staples (null quantity) are
--- grouped into their own section at generation time by position.
-create table if not exists grocery_items (
-  id           bigint generated always as identity primary key,
-  meal_plan_id bigint not null references meal_plans (id) on delete cascade,
-  name         text not null,                  -- canonical name used for merging
-  display      text not null,                  -- display text, e.g. '2 limes'
-  quantity     numeric,                        -- parsed amount; null = pantry staple section
-  unit         text,                           -- 'clove', 'cup', 'oz', ...; null if none
-  checked      boolean not null default false,
-  position     smallint not null default 0,
-  created_at   timestamptz not null default now()
+
+--
+-- Name: meal_plans; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.meal_plans (
+    id bigint NOT NULL,
+    week_start date NOT NULL,
+    created_at timestamp with time zone DEFAULT now() NOT NULL
 );
 
-create index if not exists grocery_items_meal_plan_idx on grocery_items (meal_plan_id);
 
--- Grocery-store department per canonical ingredient name. Populated from
--- db/seed/ingredient-classifications.csv, produced by
--- scrape-recipes/classify-ingredients.R (LLM classification).
-create table if not exists ingredient_departments (
-  name       text primary key,   -- canonical ingredient name
-  department text not null
+--
+-- Name: meal_plans_id_seq; Type: SEQUENCE; Schema: public; Owner: -
+--
+
+ALTER TABLE public.meal_plans ALTER COLUMN id ADD GENERATED ALWAYS AS IDENTITY (
+    SEQUENCE NAME public.meal_plans_id_seq
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1
 );
 
--- Kitchen storage location per canonical ingredient name (Fridge, Freezer,
--- Pantry, Spice Rack, Bench). Used to group the cook page's ingredient
--- list. Populated from db/seed/ingredient-classifications.csv, produced by
--- scrape-recipes/classify-ingredients.R (LLM classification).
-create table if not exists ingredient_locations (
-  name     text primary key,   -- canonical ingredient name
-  location text not null
+
+--
+-- Name: ratings; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.ratings (
+    recipe_id bigint NOT NULL,
+    rating text NOT NULL,
+    updated_at timestamp with time zone DEFAULT now() NOT NULL,
+    CONSTRAINT ratings_rating_check CHECK ((rating = ANY (ARRAY['disliked'::text, 'liked'::text, 'loved'::text])))
 );
+
+
+--
+-- Name: recipe_notes; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.recipe_notes (
+    id bigint NOT NULL,
+    recipe_id bigint NOT NULL,
+    entry_id bigint,
+    note text NOT NULL,
+    created_at timestamp with time zone DEFAULT now() NOT NULL
+);
+
+
+--
+-- Name: recipe_notes_id_seq; Type: SEQUENCE; Schema: public; Owner: -
+--
+
+ALTER TABLE public.recipe_notes ALTER COLUMN id ADD GENERATED ALWAYS AS IDENTITY (
+    SEQUENCE NAME public.recipe_notes_id_seq
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1
+);
+
+
+--
+-- Name: recipes; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.recipes (
+    id bigint NOT NULL,
+    slug text NOT NULL,
+    mealime_id integer,
+    name text NOT NULL,
+    source_url text,
+    category text,
+    proteins text[] DEFAULT '{}'::text[] NOT NULL,
+    total_time_minutes integer,
+    yield text,
+    community_rating real,
+    community_rating_count integer,
+    ingredients jsonb NOT NULL,
+    instructions jsonb NOT NULL,
+    created_at timestamp with time zone DEFAULT now() NOT NULL
+);
+
+
+--
+-- Name: recipes_id_seq; Type: SEQUENCE; Schema: public; Owner: -
+--
+
+ALTER TABLE public.recipes ALTER COLUMN id ADD GENERATED ALWAYS AS IDENTITY (
+    SEQUENCE NAME public.recipes_id_seq
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1
+);
+
+
+--
+-- Name: settings; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.settings (
+    key text NOT NULL,
+    value jsonb NOT NULL
+);
+
+
+--
+-- Name: grocery_items grocery_items_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.grocery_items
+    ADD CONSTRAINT grocery_items_pkey PRIMARY KEY (id);
+
+
+--
+-- Name: ingredient_departments ingredient_departments_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.ingredient_departments
+    ADD CONSTRAINT ingredient_departments_pkey PRIMARY KEY (name);
+
+
+--
+-- Name: ingredient_locations ingredient_locations_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.ingredient_locations
+    ADD CONSTRAINT ingredient_locations_pkey PRIMARY KEY (name);
+
+
+--
+-- Name: meal_plan_entries meal_plan_entries_meal_plan_id_recipe_id_key; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.meal_plan_entries
+    ADD CONSTRAINT meal_plan_entries_meal_plan_id_recipe_id_key UNIQUE (meal_plan_id, recipe_id);
+
+
+--
+-- Name: meal_plan_entries meal_plan_entries_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.meal_plan_entries
+    ADD CONSTRAINT meal_plan_entries_pkey PRIMARY KEY (id);
+
+
+--
+-- Name: meal_plans meal_plans_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.meal_plans
+    ADD CONSTRAINT meal_plans_pkey PRIMARY KEY (id);
+
+
+--
+-- Name: meal_plans meal_plans_week_start_key; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.meal_plans
+    ADD CONSTRAINT meal_plans_week_start_key UNIQUE (week_start);
+
+
+--
+-- Name: ratings ratings_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.ratings
+    ADD CONSTRAINT ratings_pkey PRIMARY KEY (recipe_id);
+
+
+--
+-- Name: recipe_notes recipe_notes_entry_id_key; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recipe_notes
+    ADD CONSTRAINT recipe_notes_entry_id_key UNIQUE (entry_id);
+
+
+--
+-- Name: recipe_notes recipe_notes_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recipe_notes
+    ADD CONSTRAINT recipe_notes_pkey PRIMARY KEY (id);
+
+
+--
+-- Name: recipes recipes_mealime_id_key; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recipes
+    ADD CONSTRAINT recipes_mealime_id_key UNIQUE (mealime_id);
+
+
+--
+-- Name: recipes recipes_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recipes
+    ADD CONSTRAINT recipes_pkey PRIMARY KEY (id);
+
+
+--
+-- Name: recipes recipes_slug_key; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recipes
+    ADD CONSTRAINT recipes_slug_key UNIQUE (slug);
+
+
+--
+-- Name: settings settings_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.settings
+    ADD CONSTRAINT settings_pkey PRIMARY KEY (key);
+
+
+--
+-- Name: grocery_items_meal_plan_idx; Type: INDEX; Schema: public; Owner: -
+--
+
+CREATE INDEX grocery_items_meal_plan_idx ON public.grocery_items USING btree (meal_plan_id);
+
+
+--
+-- Name: recipe_notes_recipe_idx; Type: INDEX; Schema: public; Owner: -
+--
+
+CREATE INDEX recipe_notes_recipe_idx ON public.recipe_notes USING btree (recipe_id, created_at DESC);
+
+
+--
+-- Name: grocery_items grocery_items_meal_plan_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.grocery_items
+    ADD CONSTRAINT grocery_items_meal_plan_id_fkey FOREIGN KEY (meal_plan_id) REFERENCES public.meal_plans(id) ON DELETE CASCADE;
+
+
+--
+-- Name: meal_plan_entries meal_plan_entries_meal_plan_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.meal_plan_entries
+    ADD CONSTRAINT meal_plan_entries_meal_plan_id_fkey FOREIGN KEY (meal_plan_id) REFERENCES public.meal_plans(id) ON DELETE CASCADE;
+
+
+--
+-- Name: meal_plan_entries meal_plan_entries_recipe_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.meal_plan_entries
+    ADD CONSTRAINT meal_plan_entries_recipe_id_fkey FOREIGN KEY (recipe_id) REFERENCES public.recipes(id);
+
+
+--
+-- Name: ratings ratings_recipe_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.ratings
+    ADD CONSTRAINT ratings_recipe_id_fkey FOREIGN KEY (recipe_id) REFERENCES public.recipes(id) ON DELETE CASCADE;
+
+
+--
+-- Name: recipe_notes recipe_notes_entry_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recipe_notes
+    ADD CONSTRAINT recipe_notes_entry_id_fkey FOREIGN KEY (entry_id) REFERENCES public.meal_plan_entries(id) ON DELETE SET NULL;
+
+
+--
+-- Name: recipe_notes recipe_notes_recipe_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recipe_notes
+    ADD CONSTRAINT recipe_notes_recipe_id_fkey FOREIGN KEY (recipe_id) REFERENCES public.recipes(id) ON DELETE CASCADE;
+
+
+--
+-- PostgreSQL database dump complete
+--
+
+

@@ -4,6 +4,7 @@ import pg from "pg";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { runner } from "node-pg-migrate";
 
 const webDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const repoRoot = path.resolve(webDir, "..");
@@ -32,9 +33,17 @@ const client = new pg.Client({
 });
 await client.connect();
 
-const schema = fs.readFileSync(path.join(repoRoot, "db/schema.sql"), "utf8");
-await client.query(schema);
-console.log("Schema applied");
+// Migrations are the source of truth for the schema; schema.sql is a dumped
+// snapshot for reading. This makes a fresh database (or brings an existing
+// one up to date) before seeding.
+await runner({
+  databaseUrl: process.env.DATABASE_URL,
+  dir: path.join(repoRoot, "db/migrations"),
+  direction: "up",
+  migrationsTable: "pgmigrations",
+  verbose: false,
+});
+console.log("Schema migrated");
 
 // Ingredient classifications are optional (produced by
 // classify-ingredients.R). Canonical names may contain commas, so parse the
