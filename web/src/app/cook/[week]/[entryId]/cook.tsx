@@ -4,11 +4,17 @@ import Link from "next/link";
 import { useEffect, useRef, useState, useTransition } from "react";
 import type { CookRecipe } from "@/lib/cook";
 import type { RecipeNote } from "@/lib/notes";
-import { type Rating, RATINGS, ratingLabel } from "@/lib/ratings";
+import {
+  type Rating,
+  RATINGS,
+  ratingLabel,
+  type RecipeRating,
+} from "@/lib/ratings";
 import {
   RecipeHeader,
   RecipeIngredients,
   RecipeNotes,
+  RecipeRatings,
   StepBody,
 } from "@/components/recipe-view";
 import { rate, saveNote, toggleCooked } from "../actions";
@@ -129,10 +135,12 @@ function FinishSection({
   week,
   entry,
   onNotesChange,
+  onRatingsChange,
 }: {
   week: string;
   entry: CookRecipe;
   onNotesChange: (notes: RecipeNote[]) => void;
+  onRatingsChange: (ratings: RecipeRating[]) => void;
 }) {
   const [cooked, setCooked] = useState(entry.cooked);
   const [rating, setRating] = useState(entry.user_rating);
@@ -150,8 +158,9 @@ function FinishSection({
   const pick = (value: Rating) =>
     startTransition(async () => {
       const next = rating === value ? null : value;
-      await rate(week, Number(entry.id), next);
+      const ratings = await rate(week, entry.entryId, next);
       setRating(next);
+      onRatingsChange(ratings);
     });
 
   const save = () =>
@@ -231,6 +240,7 @@ function FinishSection({
 export function CookMode({ week, entry }: { week: string; entry: CookRecipe }) {
   useWakeLock();
   const [notes, setNotes] = useState(entry.notes);
+  const [ratings, setRatings] = useState(entry.ratings);
   const sections = buildSections(entry.instructions);
   const { current, headerRef, sectionRef, scrollTo } = useSnapSections();
 
@@ -263,13 +273,19 @@ export function CookMode({ week, entry }: { week: string; entry: CookRecipe }) {
           {s.kind === "ingredients" ? (
             <>
               <RecipeHeader recipe={entry} />
+              <RecipeRatings ratings={ratings} />
               <RecipeNotes notes={notes} />
               <RecipeIngredients sections={entry.ingredientGroups} />
             </>
           ) : s.kind === "step" ? (
             <StepBody step={s.step} />
           ) : (
-            <FinishSection week={week} entry={entry} onNotesChange={setNotes} />
+            <FinishSection
+              week={week}
+              entry={entry}
+              onNotesChange={setNotes}
+              onRatingsChange={setRatings}
+            />
           )}
         </section>
       ))}

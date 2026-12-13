@@ -1,4 +1,9 @@
-import { pool, RECIPE_SUMMARY_COLUMNS, type RecipeSummary } from "./db";
+import {
+  LATEST_RATING_JOIN,
+  pool,
+  RECIPE_SUMMARY_COLUMNS,
+  type RecipeSummary,
+} from "./db";
 import { suggestions } from "./recommend";
 import { today } from "./week";
 
@@ -47,7 +52,7 @@ export async function getPicks(weekStart: string): Promise<RecipeSummary[]> {
      from meal_plan_entries e
      join meal_plans p on p.id = e.meal_plan_id
      join recipes r on r.id = e.recipe_id
-     left join ratings rt on rt.recipe_id = r.id
+     ${LATEST_RATING_JOIN}
      where p.week_start = $1
      order by e.id`,
     [weekStart],

@@ -1,4 +1,9 @@
-import { pool, RECIPE_SUMMARY_COLUMNS, type RecipeSummary } from "./db";
+import {
+  LATEST_RATING_JOIN,
+  pool,
+  RECIPE_SUMMARY_COLUMNS,
+  type RecipeSummary,
+} from "./db";
 
 const TAU = 1.75; // softmax temperature; tuned so page 1 is ~10% liked/loved at novelty 0.3
 const COOLDOWN_DAYS = 14; // recipes cooked this close to the week are never suggested
@@ -35,7 +40,7 @@ export async function suggestions(
               case rt.rating when 'loved' then 2 when 'liked' then 1
                              else 0.5 end as rating_pts
        from recipes r
-       left join ratings rt on rt.recipe_id = r.id
+       ${LATEST_RATING_JOIN}
        left join lateral (
          select max(cooked_at) as last_cooked
          from meal_plan_entries e
@@ -71,7 +76,7 @@ export async function suggestions(
      select ${RECIPE_SUMMARY_COLUMNS}
      from keyed
      join recipes r on r.id = keyed.id
-     left join ratings rt on rt.recipe_id = r.id
+     ${LATEST_RATING_JOIN}
      order by keyed.k desc, r.id
      limit $9 offset $10`,
     [

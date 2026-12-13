@@ -129,18 +129,6 @@ ALTER TABLE public.meal_plans ALTER COLUMN id ADD GENERATED ALWAYS AS IDENTITY (
 
 
 --
--- Name: ratings; Type: TABLE; Schema: public; Owner: -
---
-
-CREATE TABLE public.ratings (
-    recipe_id bigint NOT NULL,
-    rating text NOT NULL,
-    updated_at timestamp with time zone DEFAULT now() NOT NULL,
-    CONSTRAINT ratings_rating_check CHECK ((rating = ANY (ARRAY['disliked'::text, 'liked'::text, 'loved'::text])))
-);
-
-
---
 -- Name: recipe_notes; Type: TABLE; Schema: public; Owner: -
 --
 
@@ -159,6 +147,34 @@ CREATE TABLE public.recipe_notes (
 
 ALTER TABLE public.recipe_notes ALTER COLUMN id ADD GENERATED ALWAYS AS IDENTITY (
     SEQUENCE NAME public.recipe_notes_id_seq
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1
+);
+
+
+--
+-- Name: recipe_ratings; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.recipe_ratings (
+    id bigint NOT NULL,
+    recipe_id bigint NOT NULL,
+    entry_id bigint,
+    rating text NOT NULL,
+    created_at timestamp with time zone DEFAULT now() NOT NULL,
+    CONSTRAINT recipe_ratings_rating_check CHECK ((rating = ANY (ARRAY['disliked'::text, 'liked'::text, 'loved'::text])))
+);
+
+
+--
+-- Name: recipe_ratings_id_seq; Type: SEQUENCE; Schema: public; Owner: -
+--
+
+ALTER TABLE public.recipe_ratings ALTER COLUMN id ADD GENERATED ALWAYS AS IDENTITY (
+    SEQUENCE NAME public.recipe_ratings_id_seq
     START WITH 1
     INCREMENT BY 1
     NO MINVALUE
@@ -270,14 +286,6 @@ ALTER TABLE ONLY public.meal_plans
 
 
 --
--- Name: ratings ratings_pkey; Type: CONSTRAINT; Schema: public; Owner: -
---
-
-ALTER TABLE ONLY public.ratings
-    ADD CONSTRAINT ratings_pkey PRIMARY KEY (recipe_id);
-
-
---
 -- Name: recipe_notes recipe_notes_entry_id_key; Type: CONSTRAINT; Schema: public; Owner: -
 --
 
@@ -291,6 +299,22 @@ ALTER TABLE ONLY public.recipe_notes
 
 ALTER TABLE ONLY public.recipe_notes
     ADD CONSTRAINT recipe_notes_pkey PRIMARY KEY (id);
+
+
+--
+-- Name: recipe_ratings recipe_ratings_entry_id_key; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recipe_ratings
+    ADD CONSTRAINT recipe_ratings_entry_id_key UNIQUE (entry_id);
+
+
+--
+-- Name: recipe_ratings recipe_ratings_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recipe_ratings
+    ADD CONSTRAINT recipe_ratings_pkey PRIMARY KEY (id);
 
 
 --
@@ -340,6 +364,13 @@ CREATE INDEX recipe_notes_recipe_idx ON public.recipe_notes USING btree (recipe_
 
 
 --
+-- Name: recipe_ratings_recipe_idx; Type: INDEX; Schema: public; Owner: -
+--
+
+CREATE INDEX recipe_ratings_recipe_idx ON public.recipe_ratings USING btree (recipe_id, created_at DESC, id DESC);
+
+
+--
 -- Name: grocery_items grocery_items_meal_plan_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
 --
 
@@ -364,14 +395,6 @@ ALTER TABLE ONLY public.meal_plan_entries
 
 
 --
--- Name: ratings ratings_recipe_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
---
-
-ALTER TABLE ONLY public.ratings
-    ADD CONSTRAINT ratings_recipe_id_fkey FOREIGN KEY (recipe_id) REFERENCES public.recipes(id) ON DELETE CASCADE;
-
-
---
 -- Name: recipe_notes recipe_notes_entry_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
 --
 
@@ -385,6 +408,22 @@ ALTER TABLE ONLY public.recipe_notes
 
 ALTER TABLE ONLY public.recipe_notes
     ADD CONSTRAINT recipe_notes_recipe_id_fkey FOREIGN KEY (recipe_id) REFERENCES public.recipes(id) ON DELETE CASCADE;
+
+
+--
+-- Name: recipe_ratings recipe_ratings_entry_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recipe_ratings
+    ADD CONSTRAINT recipe_ratings_entry_id_fkey FOREIGN KEY (entry_id) REFERENCES public.meal_plan_entries(id) ON DELETE SET NULL;
+
+
+--
+-- Name: recipe_ratings recipe_ratings_recipe_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recipe_ratings
+    ADD CONSTRAINT recipe_ratings_recipe_id_fkey FOREIGN KEY (recipe_id) REFERENCES public.recipes(id) ON DELETE CASCADE;
 
 
 --

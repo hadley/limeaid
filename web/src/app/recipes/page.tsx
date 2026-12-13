@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Suspense } from "react";
-import { pool, type RecipeSummary } from "@/lib/db";
+import { LATEST_RATING_JOIN, pool, type RecipeSummary } from "@/lib/db";
 import { RecipeCard } from "@/components/recipe-card";
 import { Filters } from "./filters";
 
@@ -21,17 +21,17 @@ export default async function RecipesPage({
 
   const { rows } = await pool.query<RecipeSummary & { total: string }>(
     `with filtered as (
-       select recipes.id, slug, name, proteins, total_time_minutes,
-              r.rating as user_rating
-       from recipes
-       left join ratings r on r.recipe_id = recipes.id
+       select r.id, slug, name, proteins, total_time_minutes,
+              rt.rating as user_rating
+       from recipes r
+       ${LATEST_RATING_JOIN}
        where ($1 = '' or name ilike '%' || $1 || '%')
          and (
            ($2 = 'vegetarian' and cardinality(proteins) = 0)
            or ($2 <> 'vegetarian' and ($2 = '' or $2 = any(proteins)))
          )
-         and (r.rating is null or r.rating <> 'disliked')
-       and ($5 = '' or ($5 = 'unrated' and r.rating is null) or r.rating = $5)
+         and (rt.rating is null or rt.rating <> 'disliked')
+       and ($5 = '' or ($5 = 'unrated' and rt.rating is null) or rt.rating = $5)
      )
      select *, count(*) over () as total
      from filtered
