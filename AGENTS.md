@@ -134,7 +134,10 @@ never edit it.
   - `npm run db:snapshot` — regenerate `db/schema.sql` after migrating.
 - `DATABASE_URL` is read from `web/.env.local` unless already set in the
   environment. Local and production credentials live in separate files:
-  - `web/.env.local` — local development (local socket DB + `APP_PASSWORD`).
+  - `web/.env.local` — local development (local socket DB only). No password
+  locally: `web/src/proxy.ts` skips the auth gate unless `VERCEL` is set, so
+  local dev and `next start` are open while the Vercel deployment still
+  requires `APP_PASSWORD`.
   - `web/.env.production` — Neon production `DATABASE_URL` only. Both files
     are gitignored (`.env*` in `web/.gitignore`); never commit or paste
     credentials elsewhere.
