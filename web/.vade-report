@@ -1,0 +1,46 @@
+# Vercel Web Analytics Installation Report
+
+## Summary
+Successfully installed and configured Vercel Web Analytics for the limeaid Next.js project following the official Vercel documentation (https://vercel.com/docs/analytics/quickstart).
+
+## Changes Made
+
+### 1. Package Installation
+- **File Modified**: `package.json`
+- **Change**: Added `@vercel/analytics` v2.0.1 as a dependency
+- **Command Used**: `npm install @vercel/analytics`
+- **Lock File Updated**: `package-lock.json` was automatically updated with all necessary dependency resolutions
+
+### 2. Analytics Component Integration
+- **File Modified**: `src/app/layout.tsx`
+- **Changes**:
+  1. Added import statement: `import { Analytics } from "@vercel/analytics/next";`
+  2. Added `<Analytics />` component before the closing `</body>` tag in the RootLayout component
+
+## Implementation Details
+
+This project uses **Next.js 16.3.5 with the App Router**, so I followed the Next.js App Router specific instructions from the Vercel documentation:
+- Imported the Analytics component from `@vercel/analytics/next`
+- Placed the component at the end of the body in the root layout file
+- This ensures analytics are tracked across all pages in the application
+
+## Verification
+
+✅ **TypeScript Compilation**: Passed successfully during build
+✅ **Linting**: ESLint ran with no errors
+✅ **Code Structure**: Preserved all existing functionality and code structure
+✅ **Lock Files**: package-lock.json updated with new dependencies
+
+## Next Steps
+
+To complete the setup:
+1. Enable Web Analytics in the Vercel dashboard for this project (navigate to Project Settings → Analytics → Enable)
+2. Deploy the application to Vercel
+3. Verify analytics are working by checking the browser's Network tab for requests to `/<unique-path>/view` when visiting pages
+4. View analytics data in the Vercel dashboard
+
+## Notes
+
+- The Analytics component is a client-side component that automatically handles tracking page views
+- No additional configuration is needed in development; the component automatically detects the environment
+- Analytics data will only be collected when the application is deployed to Vercel with analytics enabled
