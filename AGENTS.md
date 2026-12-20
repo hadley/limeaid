@@ -185,6 +185,36 @@ never edit it.
   (skips existing blobs), retries on 429. Local `web/public/recipes/` is a
   stale copy for dev only.
 
+## Publishing cookbook recipes
+
+From `web/`, preview with `node scripts/import-cookbooks.mjs --dry-run`.
+Review the adaptations and artwork, and get approval for new ingredient
+classifications before importing. Run `node scripts/cookbook-images.mjs preview`
+to prepare local WebPs. Review the full local sync dry run (especially any
+classification deletions), sync locally, and check recipe pages and grocery
+merging. Commit the snapshots and classification CSV together after approval;
+do not commit the private source material or local WebPs.
+
+Get approval before changing production. Apply required migrations before
+pushing code that depends on them. From `web/`:
+
+```sh
+env -u DATABASE_URL npm run migrate:prod
+env -u BLOB_READ_WRITE_TOKEN node --env-file=.env.production scripts/cookbook-images.mjs publish
+node scripts/cookbook-images.mjs verify
+npm run sync-recipes:prod -- --dry-run
+```
+
+Keep `BLOB_READ_WRITE_TOKEN` in the gitignored `web/.env.production` file.
+If an upload is unconfirmed, wait briefly and rerun `publish`; it skips
+already public artwork. If one delayed confirmation blocks the batch, run
+`publish --slug <slug>` for each remaining image, then verify the entire batch.
+Publishing needs the prepared WebPs; verification and sync do not need the
+private checkout. Do not sync until all artwork verifies and the dry run has
+no unexpected updates or classification deletions. Then run
+`npm run sync-recipes:prod` and repeat the dry run to confirm zero changes.
+Check a published recipe and grocery merging in the deployed app. Do not reseed.
+
 ## Conventions
 
 - Use `pak::pak()` to install packages; base R pipe `|>`.
