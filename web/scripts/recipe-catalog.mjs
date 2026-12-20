@@ -6,7 +6,7 @@ export const repoRoot = fileURLToPath(new URL("../../", import.meta.url));
 
 // Keep the source fields and PostgreSQL types together. IDs and created_at
 // aren't catalog fields; Postgres assigns them only when inserting a recipe.
-export const recipeColumns = {
+const legacyRecipeColumns = {
   slug: "text",
   mealime_id: "integer",
   name: "text",
@@ -20,6 +20,34 @@ export const recipeColumns = {
   ingredients: "jsonb",
   instructions: "jsonb",
 };
+const legacyFields = Object.keys(legacyRecipeColumns);
+export const recipeColumns = {
+  ...legacyRecipeColumns,
+  cookbook_book: "text",
+  cookbook_source: "text",
+  servings: "integer",
+};
+
+const cookbookDir = "db/cookbook-recipes";
+const authorFields = [
+  "slug",
+  "name",
+  "source",
+  "servings",
+  "proteins",
+  "total_time_minutes",
+  "ingredients",
+  "instructions",
+];
+const cookbookProteins = new Set([
+  "chicken",
+  "beef",
+  "pork",
+  "lamb",
+  "turkey",
+  "seafood",
+  "tofu",
+]);
 
 const isSlug = (value) =>
   typeof value === "string" && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value);
@@ -41,9 +69,9 @@ function readJson(text, label) {
   throw new Error(`${label}: expected a JSON object.`);
 }
 
-function checkRecipeFields(value, label) {
+function checkFields(value, fields, label) {
   for (const field of Object.keys(value)) {
-    if (!Object.hasOwn(recipeColumns, field)) {
+    if (!fields.includes(field)) {
       throw new Error(
         `${label}: unknown recipe field ${JSON.stringify(field)}.`,
       );
@@ -51,7 +79,7 @@ function checkRecipeFields(value, label) {
   }
 }
 
-function validateRecipe(record, label) {
+function validateRecipe(record, label, { cookbook = false } = {}) {
   const check = (field, valid, expected) => {
     if (!valid) throw new Error(`${label}: ${field} must be ${expected}.`);
   };
@@ -72,8 +100,9 @@ function validateRecipe(record, label) {
   ]) {
     check(
       field,
-      record[field] == null || isInteger(record[field]),
-      "a nonnegative 32-bit integer or null",
+      record[field] == null ||
+        (isInteger(record[field]) && (!cookbook || record[field] > 0)),
+      `a ${cookbook ? "positive" : "nonnegative"} 32-bit integer or null`,
     );
   }
   const rating = record.community_rating;
@@ -82,37 +111,73 @@ function validateRecipe(record, label) {
     rating == null || (Number.isFinite(rating) && rating >= 0 && rating <= 5),
     "a number between 0 and 5 or null",
   );
-  check(
-    "proteins",
-    !Object.hasOwn(record, "proteins") ||
-      isArrayOf(record.proteins, isNonblank),
-    "an array of protein names",
-  );
+  if (cookbook) {
+    check(
+      "servings",
+      isInteger(record.servings) && record.servings > 0,
+      "a positive 32-bit integer",
+    );
+    check(
+      "proteins",
+      isArrayOf(record.proteins, (protein) => cookbookProteins.has(protein)) &&
+        new Set(record.proteins).size === record.proteins.length,
+      `an array of distinct protein names (${[...cookbookProteins].join(", ")})`,
+    );
+  } else {
+    check(
+      "proteins",
+      !Object.hasOwn(record, "proteins") ||
+        isArrayOf(record.proteins, isNonblank),
+      "an array of protein names",
+    );
+  }
 
-  check("ingredients", Array.isArray(record.ingredients), "an array");
+  const array = (value) =>
+    Array.isArray(value) && (!cookbook || value.length > 0);
+  const arrayDescription = cookbook ? "a nonempty array" : "an array";
+  check("ingredients", array(record.ingredients), arrayDescription);
   for (const [i, ingredient] of record.ingredients.entries()) {
     const field = `ingredients[${i}]`;
     check(field, isObject(ingredient), "an object");
+    if (cookbook) {
+      checkFields(
+        ingredient,
+        ["name", "quantity", "unit", "display"],
+        `${label}: ${field}`,
+      );
+    }
     const { name, quantity, unit, display } = ingredient;
     check(`${field}.name`, isNonblank(name), "nonblank text");
     check(
       `${field}.quantity`,
-      quantity === null || (Number.isFinite(quantity) && quantity >= 0),
-      "a nonnegative number or null",
+      quantity === null ||
+        (Number.isFinite(quantity) &&
+          (cookbook ? quantity > 0 : quantity >= 0)),
+      `a ${cookbook ? "positive" : "nonnegative"} number or null`,
     );
     check(`${field}.unit`, unit === null || isNonblank(unit), "text or null");
+    if (cookbook && quantity === null) {
+      check(`${field}.unit`, unit === null, "null when quantity is null");
+    }
     check(`${field}.display`, isNonblank(display), "nonblank text");
   }
 
-  check("instructions", Array.isArray(record.instructions), "an array");
+  check("instructions", array(record.instructions), arrayDescription);
   for (const [i, step] of record.instructions.entries()) {
     const field = `instructions[${i}]`;
     check(field, isObject(step), "an object");
+    if (cookbook) checkFields(step, ["text", "amounts"], `${label}: ${field}`);
     // The generated catalog has a legacy amounts-only step and blank amounts.
-    check(`${field}.text`, isText(step.text), "text");
+    check(
+      `${field}.text`,
+      cookbook ? isNonblank(step.text) : isText(step.text),
+      cookbook ? "nonblank text" : "text",
+    );
     check(
       `${field}.amounts`,
-      step.amounts == null || isArrayOf(step.amounts, isText),
+      step.amounts === null ||
+        (!cookbook && step.amounts === undefined) ||
+        isArrayOf(step.amounts, cookbook ? isNonblank : isText),
       "an array of text or null",
     );
   }
@@ -125,6 +190,8 @@ function validateRecipe(record, label) {
   );
 }
 
+// Keep seed + edits separately available to the authoring validator, which
+// handles published snapshots as distinct owners rather than legacy recipes.
 export function loadRecipes(root = repoRoot) {
   const baseFile = "db/seed/recipes.jsonl";
   const records = new Map();
@@ -135,7 +202,7 @@ export function loadRecipes(root = repoRoot) {
     if (!line.trim()) continue;
     const label = `${baseFile}:${i + 1}`;
     const record = readJson(line, label);
-    checkRecipeFields(record, label);
+    checkFields(record, legacyFields, label);
     if (!isSlug(record.slug)) throw new Error(`${label}: invalid slug.`);
     if (records.has(record.slug))
       throw new Error(`${label}: duplicate slug ${record.slug}.`);
@@ -155,7 +222,7 @@ export function loadRecipes(root = repoRoot) {
         fs.readFileSync(path.join(edits, filename), "utf8"),
         label,
       );
-      checkRecipeFields(edit, label);
+      checkFields(edit, legacyFields, label);
       const base = records.get(slug);
       if ((Object.hasOwn(edit, "slug") || !base) && edit.slug !== slug) {
         throw new Error(
@@ -180,6 +247,79 @@ export function loadRecipes(root = repoRoot) {
     }
     return recipe;
   });
+}
+
+const cookbookPath = (book, slug) => `${cookbookDir}/${book}/${slug}.json`;
+
+export function mapCookbookRecipe(
+  raw,
+  { book, slug, label = cookbookPath(book, slug) },
+) {
+  if (!isObject(raw)) throw new Error(`${label}: expected a JSON object.`);
+  checkFields(raw, authorFields, label);
+  if (!isNonblank(book) || book.startsWith(".") || /[/\\]/.test(book)) {
+    throw new Error(`${label}: expected a cookbook folder name.`);
+  }
+  if (!isSlug(slug) || raw.slug !== slug) {
+    throw new Error(`${label}: slug must be lowercase and match the filename.`);
+  }
+  const { source, ...recipe } = raw;
+  if (source != null && !isText(source)) {
+    throw new Error(`${label}: source must be text or null.`);
+  }
+  return validateRecipe(
+    {
+      ...recipe,
+      cookbook_book: book,
+      cookbook_source: isNonblank(source) ? source : null,
+    },
+    label,
+    { cookbook: true },
+  );
+}
+
+export function loadCookbookRecipes(root = repoRoot) {
+  const directory = path.join(root, cookbookDir);
+  const info = fs.lstatSync(directory, { throwIfNoEntry: false });
+  if (!info) return [];
+  if (!info.isDirectory())
+    throw new Error(`${cookbookDir}: expected a directory.`);
+  const entries = (dir) =>
+    fs
+      .readdirSync(dir, { withFileTypes: true })
+      .sort((a, b) => a.name.localeCompare(b.name));
+  const recipes = new Map();
+  for (const book of entries(directory)) {
+    if (book.name.startsWith(".")) continue;
+    if (!book.isDirectory()) {
+      if (book.name.endsWith(".json") || book.isSymbolicLink()) {
+        throw new Error(
+          `${cookbookDir}/${book.name}: expected <book>/<slug>.json.`,
+        );
+      }
+      continue;
+    }
+    for (const file of entries(path.join(directory, book.name))) {
+      if (!file.name.endsWith(".json")) continue;
+      const slug = file.name.slice(0, -5);
+      const label = cookbookPath(book.name, slug);
+      if (!file.isFile())
+        throw new Error(`${label}: expected a regular JSON file.`);
+      const raw = readJson(
+        fs.readFileSync(path.join(root, label), "utf8"),
+        label,
+      );
+      const recipe = mapCookbookRecipe(raw, { book: book.name, slug, label });
+      const previous = recipes.get(slug);
+      if (previous) {
+        throw new Error(
+          `${label}: slug ${slug} is already owned by ${cookbookPath(previous.cookbook_book, slug)}.`,
+        );
+      }
+      recipes.set(slug, recipe);
+    }
+  }
+  return [...recipes.values()];
 }
 
 const csvField = '("(?:[^"]|"")*"|[^",]*)';
@@ -238,8 +378,26 @@ export function loadClassifications(root = repoRoot) {
 }
 
 export function loadCatalog(root = repoRoot) {
-  return {
-    recipes: loadRecipes(root),
-    classifications: loadClassifications(root),
-  };
+  const legacy = loadRecipes(root);
+  const cookbook = loadCookbookRecipes(root);
+  const classifications = loadClassifications(root);
+  const legacySlugs = new Set(legacy.map(({ slug }) => slug));
+  const ingredients = new Set(classifications.map(({ name }) => name));
+  for (const recipe of cookbook) {
+    const label = cookbookPath(recipe.cookbook_book, recipe.slug);
+    if (legacySlugs.has(recipe.slug)) {
+      throw new Error(
+        `${label}: slug ${recipe.slug} is already owned by the seed or recipe edits.`,
+      );
+    }
+    const missing = [
+      ...new Set(recipe.ingredients.map(({ name }) => name)),
+    ].filter((name) => !ingredients.has(name));
+    if (missing.length) {
+      throw new Error(
+        `${label}: missing ingredient classifications: ${missing.join(", ")}.`,
+      );
+    }
+  }
+  return { recipes: [...legacy, ...cookbook], classifications };
 }

@@ -62,7 +62,8 @@ export async function getCookEntry(
     `select e.id as entry_id, e.cooked, rt.rating as user_rating,
             rn.note as entry_note,
             r.id, r.slug, r.name, r.proteins, r.total_time_minutes,
-            r.community_rating, r.community_rating_count, r.yield,
+            r.community_rating, r.community_rating_count, r.yield, r.servings,
+            r.cookbook_source,
             r.source_url, r.category, r.ingredients, r.instructions
      from meal_plan_entries e
      join meal_plans p on p.id = e.meal_plan_id

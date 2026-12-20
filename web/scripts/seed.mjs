@@ -54,7 +54,8 @@ async function seedRatings(client, root) {
     insert into public.recipe_ratings (recipe_id, rating)
     select r.id, source.rating
     from jsonb_to_recordset($1::jsonb) as source(slug text, rating text)
-    join public.recipes r using (slug)`,
+    join public.recipes r using (slug)
+    where r.cookbook_book is null`,
     [JSON.stringify(ratings)],
   );
   return { loaded: rowCount, skipped: ratings.length - rowCount };

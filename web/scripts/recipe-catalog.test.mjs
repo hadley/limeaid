@@ -28,6 +28,25 @@ const recipe = (slug, fields = {}) => ({
   instructions: [{ text: "Cut the lime.", amounts: ["1 lime"] }],
   ...fields,
 });
+const cookbookRecipe = (slug, fields = {}) => ({
+  slug,
+  name: slug,
+  source: "Weeknight Dinners, p. 13",
+  servings: 3,
+  proteins: [],
+  total_time_minutes: 25,
+  ingredients: [{ name: "lime", quantity: 1, unit: null, display: "1 lime" }],
+  instructions: [{ text: "Cut the lime.", amounts: ["1 lime"] }],
+  ...fields,
+});
+function snapshot(root, book, slug, data = cookbookRecipe(slug)) {
+  const directory = path.join(root, "db/cookbook-recipes", book);
+  fs.mkdirSync(directory, { recursive: true });
+  const file = path.join(directory, `${slug}.json`);
+  fs.writeFileSync(file, JSON.stringify(data));
+  return file;
+}
+
 const updateBase = (root, recipes) =>
   fs.writeFileSync(
     path.join(root, "db/seed/recipes.jsonl"),
@@ -97,9 +116,127 @@ test("recipe edits merge by slug, replace arrays, and support complete new recip
     total_time_minutes: null,
     yield: null,
     community_rating_count: null,
+    cookbook_book: null,
+    cookbook_source: null,
+    servings: null,
   });
   assert.deepEqual(recipes[2].proteins, []);
   assert.equal(recipes[2].mealime_id, null);
+});
+
+test("the merged catalog reads standalone author snapshots without changing legacy recipes", (t) => {
+  const root = tempDir();
+  t.after(() => clean(root));
+  fixture(root);
+  const authored = cookbookRecipe("new-dinner");
+  snapshot(root, "weeknight-dinners", "new-dinner", authored);
+  snapshot(
+    root,
+    "weeknight-dinners",
+    "optional-source",
+    cookbookRecipe("optional-source", { source: " " }),
+  );
+  assert.deepEqual(
+    loadRecipes(root).map(({ slug }) => slug),
+    ["weeknight", "older"],
+  );
+  const { recipes } = loadCatalog(root);
+  const { source, ...fields } = authored;
+  assert.deepEqual(
+    recipes.find(({ slug }) => slug === authored.slug),
+    {
+      ...fields,
+      cookbook_book: "weeknight-dinners",
+      cookbook_source: source,
+      category: null,
+      source_url: null,
+      yield: null,
+      mealime_id: null,
+      community_rating: null,
+      community_rating_count: null,
+    },
+  );
+  assert.equal(
+    recipes.find(({ slug }) => slug === "optional-source").cookbook_source,
+    null,
+  );
+});
+
+test("cookbook snapshots cannot override other owners or supply DB-owned fields", (t) => {
+  const root = tempDir();
+  t.after(() => clean(root));
+  fixture(root);
+  const seeded = snapshot(root, "book-a", "weeknight");
+  assert.throws(
+    () => loadCatalog(root),
+    /book-a\/weeknight\.json: slug weeknight is already owned/,
+  );
+  fs.unlinkSync(seeded);
+  edit(root, "edited", recipe("edited"));
+  const edited = snapshot(root, "book-a", "edited");
+  assert.throws(
+    () => loadCatalog(root),
+    /book-a\/edited\.json: slug edited is already owned/,
+  );
+  fs.unlinkSync(edited);
+  const duplicate = snapshot(root, "book-a", "new-dinner");
+  snapshot(root, "book-b", "new-dinner");
+  assert.throws(
+    () => loadCatalog(root),
+    /book-b\/new-dinner\.json: slug new-dinner is already owned by db\/cookbook-recipes\/book-a\/new-dinner\.json/,
+  );
+  fs.unlinkSync(duplicate);
+  snapshot(
+    root,
+    "book-b",
+    "new-dinner",
+    cookbookRecipe("new-dinner", { cookbook_book: "fake" }),
+  );
+  assert.throws(
+    () => loadCatalog(root),
+    /unknown recipe field "cookbook_book"/,
+  );
+});
+
+test("rejects malformed or unclassified cookbook snapshots before seed or sync", (t) => {
+  const root = tempDir();
+  t.after(() => clean(root));
+  fixture(root);
+  for (const [fields, error] of [
+    [{ slug: "different" }, /slug must be lowercase and match the filename/],
+    [{ servings: undefined }, /servings must be a positive 32-bit integer/],
+    [{ servings: 0 }, /servings must be a positive 32-bit integer/],
+    [{ servings: 2147483648 }, /servings must be a positive 32-bit integer/],
+    [
+      { proteins: ["cheese"] },
+      /proteins must be an array of distinct protein names/,
+    ],
+    [
+      {
+        ingredients: [
+          { name: "lime", quantity: null, unit: "cup", display: "lime" },
+        ],
+      },
+      /unit must be null when quantity is null/,
+    ],
+    [
+      {
+        ingredients: [
+          { name: "unknown", quantity: 1, unit: null, display: "unknown" },
+        ],
+      },
+      /missing ingredient classifications: unknown/,
+    ],
+    [{ instructions: [{ text: "Cook." }] }, /instructions\[0\]\.amounts/],
+  ]) {
+    snapshot(
+      root,
+      "book-a",
+      "new-dinner",
+      cookbookRecipe("new-dinner", fields),
+    );
+    assert.throws(() => loadCatalog(root), error);
+  }
 });
 
 test("rejects invalid recipes, conflicting IDs, renames, and duplicate slugs", (t) => {
@@ -254,6 +391,172 @@ describe(
       );
       return { client, root };
     }
+
+    test("seed uses the merged catalog without attaching historical Mealime ratings to adaptations", async (t) => {
+      const { client, root } = await dbFixture(t);
+      snapshot(root, "weeknight-dinners", "new-dinner");
+      fs.writeFileSync(
+        path.join(root, "db/seed/user-ratings.csv"),
+        "slug,name,rating,is_pro,in_catalog,variant_id,recipe_id\nnew-dinner,Example,5,False,yes,42,42\n",
+      );
+      const { recipes, ratings } = await seedDatabase(client, root);
+      assert.equal(recipes.inserted, 3);
+      assert.deepEqual(ratings, { loaded: 0, skipped: 1 });
+      const { rows } =
+        await client.query(`select cookbook_book, cookbook_source,
+        servings, mealime_id, community_rating, community_rating_count, source_url, yield
+        from recipes where slug = 'new-dinner'`);
+      assert.deepEqual(rows, [
+        {
+          cookbook_book: "weeknight-dinners",
+          cookbook_source: "Weeknight Dinners, p. 13",
+          servings: 3,
+          mealime_id: null,
+          community_rating: null,
+          community_rating_count: null,
+          source_url: null,
+          yield: null,
+        },
+      ]);
+      await assert.rejects(
+        client.query(
+          "update recipes set servings = 0 where slug = 'new-dinner'",
+        ),
+        /recipes_servings_check/,
+      );
+    });
+
+    test("database ownership checks protect retained legacy and cookbook slugs", async (t) => {
+      const { client, root } = await dbFixture(t);
+      const firstBook = snapshot(root, "book-a", "new-dinner");
+      await seedDatabase(client, root);
+      updateBase(root, [recipe("older")]);
+      const reusedLegacy = snapshot(root, "book-a", "weeknight");
+      await assert.rejects(
+        syncCatalog(client, loadCatalog(root), { dryRun: true }),
+        /Slug weeknight belongs to Mealime ID 42, not cookbook folder "book-a"/,
+      );
+      fs.unlinkSync(reusedLegacy);
+      fs.unlinkSync(firstBook);
+      const moved = snapshot(root, "book-b", "new-dinner");
+      await assert.rejects(
+        syncCatalog(client, loadCatalog(root)),
+        /Slug new-dinner belongs to cookbook folder "book-a", not cookbook folder "book-b"/,
+      );
+      fs.unlinkSync(moved);
+      edit(root, "new-dinner", recipe("new-dinner"));
+      await assert.rejects(
+        syncCatalog(client, loadCatalog(root)),
+        /Slug new-dinner belongs to cookbook folder "book-a", not a non-cookbook recipe/,
+      );
+      const { rows } = await client.query(
+        "select slug, cookbook_book, mealime_id from recipes order by slug",
+      );
+      assert.deepEqual(rows, [
+        { slug: "new-dinner", cookbook_book: "book-a", mealime_id: null },
+        { slug: "older", cookbook_book: null, mealime_id: null },
+        { slug: "weeknight", cookbook_book: null, mealime_id: 42 },
+      ]);
+    });
+
+    test("an interrupted or invalid WebP upload blocks all production catalog writes until verified", async (t) => {
+      const { client, root } = await dbFixture(t);
+      await seedDatabase(client, root);
+      const ingredients = [
+        {
+          name: "new ingredient",
+          quantity: 1,
+          unit: null,
+          display: "1 new ingredient",
+        },
+      ];
+      snapshot(root, "book-a", "one", cookbookRecipe("one", { ingredients }));
+      snapshot(root, "book-a", "two", cookbookRecipe("two", { ingredients }));
+      snapshot(
+        root,
+        "book-a",
+        "three",
+        cookbookRecipe("three", { ingredients }),
+      );
+      updateClasses(root, [
+        "lime,Produce,Fridge",
+        "old item,Produce,Fridge",
+        "new ingredient,Produce,Fridge",
+      ]);
+      const catalog = loadCatalog(root);
+      const checks = [];
+      let artwork = "partial";
+      const fetchImpl = async (url, options) => {
+        const pathname = new URL(url).pathname;
+        assert.equal(
+          new URL(url).hostname,
+          "waxuaeksz3deu1yk.public.blob.vercel-storage.com",
+        );
+        assert.equal(options.method, "HEAD");
+        assert.equal(options.redirect, "error");
+        assert.ok(options.signal instanceof AbortSignal);
+        checks.push(pathname);
+        if (artwork === "partial" && pathname === "/two.webp")
+          return new Response(null, { status: 404 });
+        return new Response(null, {
+          headers: {
+            "Content-Type":
+              artwork === "invalid" && pathname === "/three.webp"
+                ? "image/jpeg"
+                : "image/webp",
+            "Content-Length": "200",
+          },
+        });
+      };
+      const options = { production: true, fetchImpl };
+      const preview = await syncCatalog(client, catalog, {
+        ...options,
+        dryRun: true,
+      });
+      assert.equal(preview.recipes.inserted, 3);
+      assert.deepEqual(checks, []);
+      await assert.rejects(
+        syncCatalog(client, catalog, options),
+        /Missing published cookbook artwork: two/,
+      );
+      const state = async () =>
+        (
+          await client.query(`select
+        (select count(*)::int from recipes where cookbook_book is not null) as recipes,
+        (select count(*)::int from ingredient_departments where name = 'new ingredient') as departments,
+        (select count(*)::int from ingredient_locations where name = 'new ingredient') as locations`)
+        ).rows[0];
+      assert.deepEqual(await state(), {
+        recipes: 0,
+        departments: 0,
+        locations: 0,
+      });
+      assert.deepEqual(checks, ["/one.webp", "/three.webp", "/two.webp"]);
+      artwork = "invalid";
+      await assert.rejects(
+        syncCatalog(client, catalog, options),
+        /three: expected a nonempty public WebP/,
+      );
+      assert.deepEqual(await state(), {
+        recipes: 0,
+        departments: 0,
+        locations: 0,
+      });
+      artwork = "verified";
+      assert.deepEqual(await syncCatalog(client, catalog, options), preview);
+      assert.deepEqual(await state(), {
+        recipes: 3,
+        departments: 1,
+        locations: 1,
+      });
+      const repeat = await syncCatalog(client, catalog, options);
+      assert.deepEqual(repeat.recipes, {
+        inserted: 0,
+        updated: 0,
+        unchanged: 5,
+        retained: 0,
+      });
+    });
 
     test("sync is previewable and idempotent, preserves IDs and user data, and retains absent slugs", async (t) => {
       const { client, root } = await dbFixture(t);

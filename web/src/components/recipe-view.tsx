@@ -15,23 +15,31 @@ export type RecipeHeaderData = Pick<
   | "proteins"
   | "total_time_minutes"
   | "yield"
+  | "servings"
+  | "cookbook_source"
   | "community_rating"
   | "community_rating_count"
 >;
 
 export function RecipeHeader({ recipe }: { recipe: RecipeHeaderData }) {
+  const servings = recipe.servings;
   return (
     <>
       <h1>{recipe.name}</h1>
       <p className="muted">
         {[
           recipe.total_time_minutes ? `${recipe.total_time_minutes} min` : null,
-          recipe.yield,
+          servings == null
+            ? recipe.yield
+            : `${servings} ${servings === 1 ? "serving" : "servings"}`,
           recipe.proteins.length ? recipe.proteins.join(", ") : "vegetarian",
         ]
           .filter(Boolean)
           .join(" · ")}
       </p>
+      {recipe.cookbook_source && (
+        <p className="muted">Adapted from {recipe.cookbook_source}</p>
+      )}
       {recipe.community_rating != null && (
         <p className="muted">
           Mealime community: ★ {recipe.community_rating.toFixed(1)} (

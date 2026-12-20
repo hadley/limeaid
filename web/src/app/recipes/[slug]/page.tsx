@@ -1,6 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { LATEST_RATING_JOIN, pool, type Recipe } from "@/lib/db";
+import {
+  LATEST_RATING_JOIN,
+  pool,
+  RECIPE_SUMMARY_COLUMNS,
+  type Recipe,
+} from "@/lib/db";
 import { groupIngredientsByLocation } from "@/lib/ingredients";
 import { getRecipeNotes } from "@/lib/notes";
 import { getRecipeRatings } from "@/lib/recipe-ratings";
@@ -19,9 +24,8 @@ export default async function RecipePage({
 }) {
   const { slug } = await params;
   const { rows } = await pool.query<Recipe>(
-    `select r.id, slug, name, proteins, total_time_minutes,
-            community_rating, community_rating_count, yield, source_url,
-            category, ingredients, instructions, rt.rating as user_rating
+    `select ${RECIPE_SUMMARY_COLUMNS}, r.yield, r.servings, r.source_url,
+            r.cookbook_source, r.category, r.ingredients, r.instructions
      from recipes r
      ${LATEST_RATING_JOIN}
      where slug = $1`,

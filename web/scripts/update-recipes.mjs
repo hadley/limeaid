@@ -135,23 +135,51 @@ async function syncRows(
 // Caller holds a transaction and serializes catalog writes. For seed this also
 // keeps the optional bootstrap ratings in the same transaction as the catalog.
 export async function applyCatalog(client, catalog, { dryRun = false } = {}) {
-  const identities = catalog.recipes
-    .filter((recipe) => recipe.mealime_id !== null)
-    .map(({ slug, mealime_id }) => ({ slug, mealime_id }));
+  const identities = catalog.recipes.map(
+    ({ slug, mealime_id, cookbook_book }) => ({
+      slug,
+      mealime_id,
+      cookbook_book,
+    }),
+  );
   const {
     rows: [conflict],
   } = await client.query(
     `
-    select existing.slug as existing, incoming.slug as incoming, incoming.mealime_id
-    from jsonb_to_recordset($1::jsonb) as incoming(slug text, mealime_id integer)
-    join public.recipes existing using (mealime_id)
-    where existing.slug <> incoming.slug
-    order by incoming.slug limit 1`,
+    with incoming as (
+      select * from jsonb_to_recordset($1::jsonb)
+      as source(slug text, mealime_id integer, cookbook_book text)
+    ), conflicts as (
+      select existing.slug as existing, incoming.slug as incoming, incoming.mealime_id,
+             existing.cookbook_book as existing_book,
+             incoming.cookbook_book as incoming_book,
+             existing.mealime_id as existing_mealime_id
+      from incoming join public.recipes existing using (slug)
+      where row(existing.cookbook_book, existing.mealime_id)
+        is distinct from row(incoming.cookbook_book, incoming.mealime_id)
+      union all
+      select existing.slug, incoming.slug, incoming.mealime_id,
+             existing.cookbook_book, incoming.cookbook_book, existing.mealime_id
+      from incoming join public.recipes existing using (mealime_id)
+      where existing.slug <> incoming.slug
+    )
+    select * from conflicts order by incoming, existing limit 1`,
     [JSON.stringify(identities)],
   );
   if (conflict) {
+    if (conflict.existing !== conflict.incoming) {
+      throw new Error(
+        `Mealime ID ${conflict.mealime_id} belongs to ${conflict.existing}, not ${conflict.incoming}; handle slug renames explicitly.`,
+      );
+    }
+    const owner = (book, id) =>
+      book != null
+        ? `cookbook folder ${JSON.stringify(book)}`
+        : id != null
+          ? `Mealime ID ${id}`
+          : "a non-cookbook recipe";
     throw new Error(
-      `Mealime ID ${conflict.mealime_id} belongs to ${conflict.existing}, not ${conflict.incoming}; handle slug renames explicitly.`,
+      `Slug ${conflict.incoming} belongs to ${owner(conflict.existing_book, conflict.existing_mealime_id)}, not ${owner(conflict.incoming_book, conflict.mealime_id)}; handle ownership changes explicitly.`,
     );
   }
   const recipes = await syncRows(client, {
@@ -183,8 +211,17 @@ export async function applyCatalog(client, catalog, { dryRun = false } = {}) {
 export async function syncCatalog(
   client,
   catalog,
-  { dryRun = false, root = repoRoot } = {},
+  { dryRun = false, root = repoRoot, production = false, fetchImpl } = {},
 ) {
+  if (production && !dryRun) {
+    const slugs = catalog.recipes
+      .filter(({ cookbook_book }) => cookbook_book != null)
+      .map(({ slug }) => slug);
+    if (slugs.length) {
+      const { verifyCookbookImages } = await import("./cookbook-images.mjs");
+      await verifyCookbookImages(slugs, { fetchImage: fetchImpl });
+    }
+  }
   return inTransaction(
     client,
     async () => {
@@ -221,7 +258,7 @@ async function main() {
           "Local recipe sync requires a PostgreSQL socket connection.",
         );
     }
-    const stats = await syncCatalog(client, catalog, { dryRun });
+    const stats = await syncCatalog(client, catalog, { dryRun, production });
     const destination = production ? "production" : "local";
     console.log(
       dryRun

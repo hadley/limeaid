@@ -56,6 +56,8 @@ export const LATEST_RATING_JOIN = `left join lateral (
 
 export type Recipe = RecipeSummary & {
   yield: string | null;
+  servings: number | null;
+  cookbook_source: string | null;
   source_url: string | null;
   category: string | null;
   ingredients: Ingredient[];

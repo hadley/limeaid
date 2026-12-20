@@ -201,7 +201,11 @@ CREATE TABLE public.recipes (
     community_rating_count integer,
     ingredients jsonb NOT NULL,
     instructions jsonb NOT NULL,
-    created_at timestamp with time zone DEFAULT now() NOT NULL
+    created_at timestamp with time zone DEFAULT now() NOT NULL,
+    cookbook_book text,
+    cookbook_source text,
+    servings integer,
+    CONSTRAINT recipes_servings_check CHECK ((servings > 0))
 );
 
 
