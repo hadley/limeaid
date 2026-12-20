@@ -111,6 +111,21 @@ week+filter; the history resets when the unseen pool runs low.
   `text[]` (done at import; 298 vegetarian, 218 chicken, 171 seafood, 153
   beef, 150 pork, 52 egg, 44 tofu, 31 turkey; 99 multi-protein).
 
+#### Weather-aware suggestions
+
+- [x] Classify all 2,173 dinners (2,148 Mealime + 25 cookbook). The GPT-6.2
+  Sol batch in `db/seed/classify-seasonality.R` cost $1.56. Reviewed the
+  distribution and examples at each score in `db/seed/seasonality.csv`.
+  Each slug has one score from −1 (cold weather) to +1 (hot weather), based
+  on serving temperature, richness and kitchen heat, not produce availability.
+  Median −0.2; 164 neutral dinners. Scores aren't yet used by the app.
+- [ ] Next: simulate adding `weight × recipe score × weather score` to the
+  current ranking in `web/src/lib/recommend.ts`. Compare first-page mixes
+  in cold, mild and hot weeks before choosing a weight.
+- [ ] Load scores through catalog sync and seed. Choose a weather source and
+  fallback, keeping the week's weather score stable during pagination.
+  Apply the boost as a preference, not a filter.
+
 ### Shopping (`/shop/[week]`)
 
 Grocery list generated from the week's recipes: merge by (name, unit),
