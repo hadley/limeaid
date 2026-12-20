@@ -129,6 +129,17 @@ ALTER TABLE public.meal_plans ALTER COLUMN id ADD GENERATED ALWAYS AS IDENTITY (
 
 
 --
+-- Name: recipe_impressions; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.recipe_impressions (
+    meal_plan_id bigint NOT NULL,
+    recipe_id bigint NOT NULL,
+    first_seen_at timestamp with time zone DEFAULT now() NOT NULL
+);
+
+
+--
 -- Name: recipe_notes; Type: TABLE; Schema: public; Owner: -
 --
 
@@ -290,6 +301,14 @@ ALTER TABLE ONLY public.meal_plans
 
 
 --
+-- Name: recipe_impressions recipe_impressions_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recipe_impressions
+    ADD CONSTRAINT recipe_impressions_pkey PRIMARY KEY (meal_plan_id, recipe_id);
+
+
+--
 -- Name: recipe_notes recipe_notes_entry_id_key; Type: CONSTRAINT; Schema: public; Owner: -
 --
 
@@ -361,6 +380,13 @@ CREATE INDEX grocery_items_meal_plan_idx ON public.grocery_items USING btree (me
 
 
 --
+-- Name: recipe_impressions_recipe_idx; Type: INDEX; Schema: public; Owner: -
+--
+
+CREATE INDEX recipe_impressions_recipe_idx ON public.recipe_impressions USING btree (recipe_id);
+
+
+--
 -- Name: recipe_notes_recipe_idx; Type: INDEX; Schema: public; Owner: -
 --
 
@@ -396,6 +422,22 @@ ALTER TABLE ONLY public.meal_plan_entries
 
 ALTER TABLE ONLY public.meal_plan_entries
     ADD CONSTRAINT meal_plan_entries_recipe_id_fkey FOREIGN KEY (recipe_id) REFERENCES public.recipes(id);
+
+
+--
+-- Name: recipe_impressions recipe_impressions_meal_plan_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recipe_impressions
+    ADD CONSTRAINT recipe_impressions_meal_plan_id_fkey FOREIGN KEY (meal_plan_id) REFERENCES public.meal_plans(id) ON DELETE CASCADE;
+
+
+--
+-- Name: recipe_impressions recipe_impressions_recipe_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recipe_impressions
+    ADD CONSTRAINT recipe_impressions_recipe_id_fkey FOREIGN KEY (recipe_id) REFERENCES public.recipes(id) ON DELETE CASCADE;
 
 
 --

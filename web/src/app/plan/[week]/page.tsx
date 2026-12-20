@@ -1,7 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { ensurePlan, getPicks, hasCookedPlan, suggestionPage } from "@/lib/plan";
+import {
+  ensurePlan,
+  getPicks,
+  hasCookedPlan,
+  suggestionPage,
+} from "@/lib/plan";
 import { getNovelty } from "@/lib/settings";
 import { isDate, today } from "@/lib/week";
 import { Filters } from "@/app/recipes/filters";
@@ -49,7 +54,7 @@ export default async function PlanWeekPage({
         <Filters />
       </Suspense>
       <Picker
-        key={`${q}|${protein}|${novelty}`}
+        key={JSON.stringify([week, q, protein, novelty])}
         week={week}
         novelty={novelty}
         q={q}

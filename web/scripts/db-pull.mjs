@@ -3,10 +3,12 @@ import { pathToFileURL } from "node:url";
 import {
   connectionEnv,
   createBackup,
+  impressionsMigration,
   readBackup,
   recipeReferences,
   repoRoot,
   runPsql,
+  tablesWithoutIdentity,
   userTables,
 } from "./db-backup.mjs";
 
@@ -20,7 +22,7 @@ function copySnapshot(text) {
     .replaceAll("\n", "\\n");
 }
 
-function replacementSql({ text, columns: snapshotColumns }) {
+function replacementSql({ text, columns: snapshotColumns, legacy }) {
   const staging = [];
   const inserts = [];
   const checks = [];
@@ -54,11 +56,11 @@ function replacementSql({ text, columns: snapshotColumns }) {
       cross join lateral jsonb_populate_record(null::public.${table}, rows.data) as typed;`);
     inserts.push(`
       insert into public.${table} (${columnList})
-      ${table !== "settings" ? "overriding system value" : ""}
+      ${tablesWithoutIdentity.has(table) ? "" : "overriding system value"}
       select ${columns.map((name) => (name === "recipe_id" ? "map.local_id" : `stage."${name}"`)).join(", ")}
       from pg_temp.stage_${table} as stage
       ${remap ? "join pg_temp.recipe_map as map on map.source_id = stage.recipe_id" : ""};`);
-    if (table !== "settings") {
+    if (!tablesWithoutIdentity.has(table)) {
       restart.push(`
         select greatest(max(id), 0) + 1 into next_id from public.${table};
         execute format('alter table public.${table} alter column id restart with %s', next_id);`);
@@ -91,6 +93,7 @@ ${copySnapshot(text)}
       select array_agg(name::text order by run_on, id) into local_history from public.pgmigrations;
       select array_agg(name order by position) into source_history
       from jsonb_array_elements_text((select data from pg_temp.stage_snapshot) -> 'migrations') with ordinality as source(name, position);
+      ${legacy ? `source_history := array_append(source_history, '${impressionsMigration}');` : ""}
       if local_history is distinct from source_history then
         raise exception 'Limeaid pull: Migration history differs (snapshot: %; local: %). Apply the matching migrations before retrying.',
           array_to_string(source_history, ', '), coalesce(array_to_string(local_history, ', '), 'none');

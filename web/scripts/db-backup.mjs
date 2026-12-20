@@ -12,12 +12,19 @@ export const userTables = [
   "grocery_items",
   "recipe_notes",
   "recipe_ratings",
+  "recipe_impressions",
   "settings",
 ];
+export const tablesWithoutIdentity = new Set([
+  "settings",
+  "recipe_impressions",
+]);
+export const impressionsMigration = "0007_recipe_impressions";
 export const recipeReferences = [
   "meal_plan_entries",
   "recipe_notes",
   "recipe_ratings",
+  "recipe_impressions",
 ];
 const knownTables = [
   "recipes",
@@ -129,12 +136,16 @@ export function runPsql(connection, input) {
 }
 
 function captureSql(capturedAt) {
+  const rowOrder = {
+    settings: 'key collate "C"',
+    recipe_impressions: "meal_plan_id, recipe_id",
+  };
   const tables = userTables.map(
     (table) => `
       '${table}', jsonb_build_object(
         'columns', (select jsonb_agg(attname::text order by attnum) from pg_attribute
           where attrelid = 'public.${table}'::regclass and attnum > 0 and not attisdropped),
-        'rows', (select coalesce(jsonb_agg(t order by ${table === "settings" ? 'key collate "C"' : "id"}), '[]') from public.${table} t)
+        'rows', (select coalesce(jsonb_agg(t order by ${rowOrder[table] ?? "id"}), '[]') from public.${table} t)
       )`,
   );
   return `
@@ -171,11 +182,16 @@ function validateSnapshot(text) {
     throw new Error("Invalid snapshot JSON.");
   }
   const { migrations, unexpectedTables, recipeMap, tables } = snapshot ?? {};
+  const legacy =
+    Array.isArray(migrations) &&
+    !migrations.includes(impressionsMigration) &&
+    isObject(tables) &&
+    !Object.hasOwn(tables, "recipe_impressions");
   if (
     snapshot?.formatVersion !== 1 ||
     !Array.isArray(unexpectedTables) ||
     !isObject(tables) ||
-    Object.keys(tables).length !== userTables.length
+    Object.keys(tables).length !== userTables.length - Number(legacy)
   ) {
     throw new Error("Unrecognized snapshot format or tables.");
   }
@@ -207,6 +223,7 @@ function validateSnapshot(text) {
     throw new Error("Invalid recipe ID-to-slug mapping in snapshot.");
   }
   for (const table of userTables) {
+    if (legacy && table === "recipe_impressions") continue;
     const { columns, rows } = tables[table] ?? {};
     if (
       !Array.isArray(columns) ||
@@ -215,7 +232,7 @@ function validateSnapshot(text) {
       ) ||
       new Set(columns).size !== columns.length ||
       columns.includes("recipe_id") !== recipeReferences.includes(table) ||
-      columns.includes("id") !== (table !== "settings") ||
+      columns.includes("id") !== !tablesWithoutIdentity.has(table) ||
       (table === "settings" &&
         (!columns.includes("key") || !columns.includes("value"))) ||
       !Array.isArray(rows) ||
@@ -234,8 +251,16 @@ function validateSnapshot(text) {
   // for storage and import so bigint IDs and arbitrary-precision numbers survive.
   return {
     text,
+    legacy,
     columns: Object.fromEntries(
-      userTables.map((table) => [table, tables[table].columns]),
+      userTables.map((table) => [
+        table,
+        tables[table]?.columns ?? [
+          "meal_plan_id",
+          "recipe_id",
+          "first_seen_at",
+        ],
+      ]),
     ),
   };
 }

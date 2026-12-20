@@ -174,6 +174,8 @@ describe(
       insert into recipe_notes (id, recipe_id, entry_id, note) overriding system value values (40, 10, 20, ${quote(note)});
       insert into recipe_ratings (id, recipe_id, entry_id, rating) overriding system value
         values (50, 10, 20, 'liked'), (51, 10, null, 'loved');
+      insert into recipe_impressions (meal_plan_id, recipe_id, first_seen_at)
+        values (9007199254740993, 10, '2022-01-03 12:00:00.123456+00');
       insert into settings values
         ('preview', ${quote(JSON.stringify(settings))}),
         ('json-null', 'null'),
@@ -309,6 +311,31 @@ describe(
           "select nextval('meal_plans_id_seq'), nextval('meal_plan_entries_id_seq'), nextval('grocery_items_id_seq'), nextval('recipe_notes_id_seq'), nextval('recipe_ratings_id_seq');",
         ),
         "9007199254740994|21|31|41|52",
+      );
+    });
+
+    test("restores a pre-impressions snapshot without retaining local impressions", () => {
+      const { root, target } = fixture();
+      const { file } = createBackup(root);
+      const legacy = sql(
+        target,
+        `select ${quote(fs.readFileSync(file, "utf8"))}::jsonb
+        #- '{tables,recipe_impressions}' #- '{migrations,-1}';`,
+      );
+      const legacyFile = path.join(root, "legacy.json");
+      fs.writeFileSync(legacyFile, legacy);
+      sql(
+        target,
+        "insert into recipe_impressions select id, 10, now() from meal_plans;",
+      );
+      pullDatabase(root, legacyFile);
+      assert.equal(
+        sql(target, "select count(*) from recipe_impressions;"),
+        "0",
+      );
+      assert.equal(
+        sql(target, "select recipe_id from meal_plan_entries;"),
+        "39",
       );
     });
 

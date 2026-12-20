@@ -3,6 +3,32 @@
 import { ensurePlan, getPicks, suggestionPage } from "@/lib/plan";
 import { pool, type RecipeSummary } from "@/lib/db";
 import { updateList } from "@/lib/shop";
+import { isDate } from "@/lib/week";
+
+export async function recordImpressions(week: string, ids: string[]) {
+  if (
+    typeof week !== "string" ||
+    !isDate(week) ||
+    !Array.isArray(ids) ||
+    ids.length === 0 ||
+    ids.length > 50 ||
+    !ids.every(
+      (id) =>
+        typeof id === "string" &&
+        /^[1-9][0-9]{0,18}$/.test(id) &&
+        (id.length < 19 || id <= "9223372036854775807"),
+    )
+  ) {
+    throw new Error("Invalid recipe impressions");
+  }
+  await pool.query(
+    `insert into recipe_impressions (meal_plan_id, recipe_id)
+     select p.id, r.id from meal_plans p cross join recipes r
+     where p.week_start = $1 and r.id = any($2::bigint[])
+     on conflict do nothing`,
+    [week, [...new Set(ids)]],
+  );
+}
 
 export async function togglePick(
   weekStart: string,
