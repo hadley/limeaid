@@ -22,6 +22,9 @@ export default async function RootLayout({
         <header className="navbar">
           <StageNav thisWeek={thisWeek} />
           <span className="nav-right">
+            {!process.env.VERCEL && (
+              <span className="local-preview">Local preview</span>
+            )}
             <WeekMenu weeks={weeks} thisWeek={thisWeek} />
             <SettingsMenu novelty={novelty} />
           </span>

@@ -147,10 +147,16 @@ never edit it.
     `.env.local` loaded). Also `npm run migrate:down` / `migrate:prod:down`.
   Run migrations from a local shell (or CI as a release step) — never during
   `next build` or at request time.
-- `npm run seed` runs all migrations before loading seed data, so a fresh
-  database always matches `db/migrations/`. Reseeding truncates `recipes`
-  with cascade, which also wipes meal plans, notes, and ratings — don't run it
-  against a database whose user data you want to keep.
+- `npm run seed` is for empty databases only and applies migrations before
+  loading data. For existing databases use catalog sync, which preserves
+  recipe IDs and user data.
+- Git owns the catalog and classifications. Commit recipe overrides in
+  `db/recipe-edits/`, alongside generated data in `db/seed/`. Production owns
+  meal plans, grocery items, ratings, notes, and settings; pulling production
+  replaces local user data but leaves the local catalog intact. Snapshots live
+  in gitignored `backups/YYYY-MM-DD/snapshot.json` (UTC), with only user data,
+  migration history, and referenced recipe IDs and slugs. A successful same-day
+  capture atomically replaces that day's snapshot. See README.md for commands.
 - History: `0001_baseline` is the pre-migration schema. Databases that already
   had that schema are baselined by marking the first two migrations applied
   (`npm run migrate -- 2 --fake`), then running `npm run migrate` to apply

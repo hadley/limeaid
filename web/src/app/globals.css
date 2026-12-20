@@ -297,6 +297,15 @@ body {
   display: inline-flex;
 }
 
+.local-preview {
+  padding: 0.15rem 0.45rem;
+  border-radius: 0.4rem;
+  background: #f5ebd0;
+  color: #634612;
+  font-size: 0.7rem;
+  line-height: 1.1;
+}
+
 .week-button {
   padding: 0.25rem 0.25rem;
   font-size: 0.85rem;
