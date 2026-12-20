@@ -66,12 +66,24 @@ const edit = (root, slug, data) =>
 function fixture(root) {
   fs.mkdirSync(path.join(root, "db/seed"), { recursive: true });
   fs.mkdirSync(path.join(root, "db/recipe-edits"), { recursive: true });
+  fs.writeFileSync(path.join(root, "db/seed/seasonality.csv"), '"slug","score"\n');
   updateBase(root, [recipe("weeknight", { mealime_id: 42 }), recipe("older")]);
   updateClasses(root, [
     '"lime","Produce","Fridge"',
     '"old item","Produce","Fridge"',
   ]);
 }
+
+test("seasonality joins by slug, defaults to neutral and rejects bad scores", (t) => {
+  const root = tempDir();
+  t.after(() => clean(root));
+  fixture(root);
+  const file = path.join(root, "db/seed/seasonality.csv");
+  fs.appendFileSync(file, '"older",-0.4\n');
+  assert.deepEqual(loadCatalog(root).recipes.map(r => r.seasonality), [0, -0.4]);
+  fs.appendFileSync(file, '"weeknight",1.1\n');
+  assert.throws(() => loadCatalog(root), /seasonality score/);
+});
 
 test("repository catalog validates without a database", () => {
   const { recipes, classifications } = loadCatalog();
@@ -119,6 +131,7 @@ test("recipe edits merge by slug, replace arrays, and support complete new recip
     cookbook_book: null,
     cookbook_source: null,
     servings: null,
+    seasonality: null,
   });
   assert.deepEqual(recipes[2].proteins, []);
   assert.equal(recipes[2].mealime_id, null);
@@ -147,6 +160,7 @@ test("the merged catalog reads standalone author snapshots without changing lega
     {
       ...fields,
       cookbook_book: "weeknight-dinners",
+      seasonality: 0,
       cookbook_source: source,
       category: null,
       source_url: null,

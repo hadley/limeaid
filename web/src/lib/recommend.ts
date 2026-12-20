@@ -13,7 +13,7 @@ const UNCOOKED_WEIGHT = 1.2;
 const NEW_RECIPE_WEIGHT = 1.3;
 const NEW_RECIPE_DAYS = 30;
 
-// Deterministic suggestion order for a week: a function of (week, filters,
+// Deterministic suggestion order for a week: a function of (week, weather, filters,
 // novelty, candidate set) only, so pages are just offset/limit and nothing
 // needs storing.
 //
@@ -34,6 +34,7 @@ const NEW_RECIPE_DAYS = 30;
 export async function suggestions(
   weekStart: string,
   novelty: number,
+  weather: number,
   offset: number,
   limit: number,
   q = "",
@@ -41,7 +42,7 @@ export async function suggestions(
 ): Promise<RecipeSummary[]> {
   const { rows } = await pool.query<RecipeSummary>(
     `with candidates as (
-       select r.id, r.created_at, lc.last_cooked,
+       select r.id, r.created_at, r.seasonality, lc.last_cooked,
               case rt.rating when 'loved' then 2 when 'liked' then 1
                              else 0.5 end as rating_pts
        from recipes r
@@ -69,7 +70,7 @@ export async function suggestions(
                 * least(
                     extract(epoch from $3::date - last_cooked) / 86400, $6::float8
                   ) / $6::float8
-         end as score,
+         end + 1.5 * seasonality * $14::float8 as score,
          case when last_cooked is null then
            $11::float8 * power($12::float8, greatest(0, least(1,
              1 - extract(epoch from $3::date - created_at) / 86400 / $13::float8
@@ -103,6 +104,7 @@ export async function suggestions(
       UNCOOKED_WEIGHT,
       NEW_RECIPE_WEIGHT,
       NEW_RECIPE_DAYS,
+      weather,
     ],
   );
   return rows;

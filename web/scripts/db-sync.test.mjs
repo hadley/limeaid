@@ -320,7 +320,7 @@ describe(
       const legacy = sql(
         target,
         `select ${quote(fs.readFileSync(file, "utf8"))}::jsonb
-        #- '{tables,recipe_impressions}' #- '{migrations,-1}';`,
+        #- '{tables,recipe_impressions}' #- '{migrations,-1}' #- '{migrations,-1}' #- '{migrations,-1}';`,
       );
       const legacyFile = path.join(root, "legacy.json");
       fs.writeFileSync(legacyFile, legacy);

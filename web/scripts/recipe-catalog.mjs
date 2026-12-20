@@ -26,6 +26,7 @@ export const recipeColumns = {
   cookbook_book: "text",
   cookbook_source: "text",
   servings: "integer",
+  seasonality: "real",
 };
 
 const cookbookDir = "db/cookbook-recipes";
@@ -377,6 +378,21 @@ export function loadClassifications(root = repoRoot) {
   );
 }
 
+function loadSeasonality(root) {
+  const file = "db/seed/seasonality.csv";
+  const [header, ...lines] = fs.readFileSync(path.join(root, file), "utf8").trimEnd().split(/\r?\n/);
+  if (header !== '"slug","score"') throw new Error(`${file}: invalid header`);
+  const scores = new Map();
+  for (const [i, line] of lines.entries()) {
+    const match = /^"([^",]+)",(-?\d(?:\.\d)?)$/.exec(line);
+    if (!match || Math.abs(Number(match[2])) > 1 || scores.has(match[1])) {
+      throw new Error(`${file}:${i + 2}: invalid or duplicate seasonality score`);
+    }
+    scores.set(match[1], Number(match[2]));
+  }
+  return scores;
+}
+
 export function loadCatalog(root = repoRoot) {
   const legacy = loadRecipes(root);
   const cookbook = loadCookbookRecipes(root);
@@ -399,5 +415,8 @@ export function loadCatalog(root = repoRoot) {
       );
     }
   }
-  return { recipes: [...legacy, ...cookbook], classifications };
+  const recipes = [...legacy, ...cookbook];
+  const scores = loadSeasonality(root);
+  for (const recipe of recipes) recipe.seasonality = scores.get(recipe.slug) ?? 0;
+  return { recipes, classifications };
 }

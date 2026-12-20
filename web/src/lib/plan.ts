@@ -6,6 +6,29 @@ import {
 } from "./db";
 import { suggestions } from "./recommend";
 import { today } from "./week";
+import { forecastHigh, weatherScore } from "./weather";
+
+export async function weekWeather(week: string): Promise<number> {
+  const saved = async () => {
+    const { rows } = await pool.query<{ average_high_f: number | null }>(
+      "select average_high_f from meal_plans where week_start = $1",
+      [week],
+    );
+    return rows[0]?.average_high_f ?? null;
+  };
+  const existing = await saved();
+  if (existing !== null) return weatherScore(existing);
+  const high = await forecastHigh(week);
+  if (high !== null) {
+    await pool.query(
+      `update meal_plans set average_high_f = $2, forecast_at = now()
+       where week_start = $1 and average_high_f is null`,
+      [week, high],
+    );
+  }
+  // Concurrent visitors must use the same stored forecast.
+  return weatherScore(await saved());
+}
 
 const PAGE_SIZE = 12;
 
@@ -16,6 +39,7 @@ const PAGE_SIZE = 12;
 export async function suggestionPage(
   weekStart: string,
   novelty: number,
+  weather: number,
   offset: number,
   q = "",
   protein = "",
@@ -23,6 +47,7 @@ export async function suggestionPage(
   const recipes = await suggestions(
     weekStart,
     novelty,
+    weather,
     offset,
     PAGE_SIZE,
     q,

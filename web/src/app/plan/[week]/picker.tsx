@@ -10,6 +10,7 @@ import { impressionBatch, observeImpressions } from "./impressions";
 export function Picker({
   week,
   novelty,
+  weather,
   q,
   protein,
   initialPage,
@@ -17,6 +18,7 @@ export function Picker({
 }: {
   week: string;
   novelty: number;
+  weather: number;
   q: string;
   protein: string;
   initialPage: { recipes: RecipeSummary[]; done: boolean };
@@ -66,6 +68,7 @@ export function Picker({
           const next = await loadMore(
             week,
             novelty,
+            weather,
             recipes.length,
             q,
             protein,
@@ -84,7 +87,7 @@ export function Picker({
     );
     observer.observe(el);
     return () => observer.disconnect();
-  }, [week, novelty, q, protein, recipes, loading, done]);
+  }, [week, novelty, weather, q, protein, recipes, loading, done]);
 
   return (
     <div className="plan-layout">

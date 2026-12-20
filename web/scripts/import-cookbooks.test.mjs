@@ -342,6 +342,7 @@ test(
       "dir",
     );
     const { slug, name, ingredients, instructions } = recipe("legacy-dish");
+    f.write(path.join(f.root, "db/seed/seasonality.csv"), '"slug","score"\n');
     f.write(
       path.join(f.root, "db/seed/recipes.jsonl"),
       JSON.stringify({ slug, name, ingredients, instructions }) + "\n",

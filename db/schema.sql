@@ -110,7 +110,10 @@ ALTER TABLE public.meal_plan_entries ALTER COLUMN id ADD GENERATED ALWAYS AS IDE
 CREATE TABLE public.meal_plans (
     id bigint NOT NULL,
     week_start date NOT NULL,
-    created_at timestamp with time zone DEFAULT now() NOT NULL
+    created_at timestamp with time zone DEFAULT now() NOT NULL,
+    average_high_f real,
+    forecast_at timestamp with time zone,
+    CONSTRAINT forecast_complete CHECK (((average_high_f IS NULL) = (forecast_at IS NULL)))
 );
 
 
@@ -216,6 +219,8 @@ CREATE TABLE public.recipes (
     cookbook_book text,
     cookbook_source text,
     servings integer,
+    seasonality real DEFAULT 0 NOT NULL,
+    CONSTRAINT recipes_seasonality_check CHECK (((seasonality >= ('-1'::integer)::double precision) AND (seasonality <= (1)::double precision))),
     CONSTRAINT recipes_servings_check CHECK ((servings > 0))
 );
 

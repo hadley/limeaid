@@ -53,9 +53,11 @@ export async function togglePick(
 export async function loadMore(
   weekStart: string,
   novelty: number,
+  weather: number,
   offset: number,
   q: string,
   protein: string,
 ): Promise<{ recipes: RecipeSummary[]; done: boolean }> {
-  return suggestionPage(weekStart, novelty, offset, q, protein);
+  if (!Number.isFinite(weather) || Math.abs(weather) > 1) throw new Error("Invalid weather score");
+  return suggestionPage(weekStart, novelty, weather, offset, q, protein);
 }

@@ -99,6 +99,15 @@ Raw dump with auth token was in /tmp (not committed).
   (broth, fish sauce, anchovy) don't classify. bacon/prosciutto are
   pork. Known coverage gaps fixed by spot-checking: lamb, prosciutto,
   sole.
+- `db/seed/classify-seasonality.R`: after adding recipes, get approval for
+  the paid OpenAI batch, then run `Rscript db/seed/classify-seasonality.R`
+  from the repo root. Only Mealime and cookbook slugs missing from
+  `db/seed/seasonality.csv` are classified. Existing scores are preserved
+  even if a recipe changes; no missing slugs means no API call or rewrite.
+  Rerun with unchanged inputs to resume from the gitignored batch cache.
+  Review and commit the CSV with the recipes before catalog sync. Scores
+  range from −1 (cold weather) to +1 (hot weather); missing scores default
+  to neutral in seed and sync.
 - `db/seed/classify-ingredients.R`: one LLM batch job (OpenAI Batch
   API via ellmer, gpt-6-luna) classifying every canonical ingredient name
   into a grocery department AND a kitchen location; writes

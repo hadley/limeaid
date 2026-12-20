@@ -28,7 +28,11 @@ function replacementSql({ text, columns: snapshotColumns, legacy }) {
   const checks = [];
   const restart = [];
   for (const table of userTables) {
-    const columns = snapshotColumns[table];
+    const columns = [...snapshotColumns[table]];
+    // jsonb_populate_record supplies nulls for snapshots before 0009.
+    if (table === "meal_plans" && !columns.includes("average_high_f") && !columns.includes("forecast_at")) {
+      columns.push("average_high_f", "forecast_at");
+    }
     const columnList = columns.map((name) => `"${name}"`).join(", ");
     const remap = recipeReferences.includes(table);
     checks.push(`
@@ -94,6 +98,13 @@ ${copySnapshot(text)}
       select array_agg(name order by position) into source_history
       from jsonb_array_elements_text((select data from pg_temp.stage_snapshot) -> 'migrations') with ordinality as source(name, position);
       ${legacy ? `source_history := array_append(source_history, '${impressionsMigration}');` : ""}
+      -- Seasonality changes only the local catalog, not snapshot data.
+      if local_history[array_length(source_history, 1) + 1] = '0008_recipe-seasonality' then
+        source_history := array_append(source_history, '0008_recipe-seasonality');
+      end if;
+      if local_history = array_append(source_history, '0009_plan-forecast') then
+        source_history := array_append(source_history, '0009_plan-forecast');
+      end if;
       if local_history is distinct from source_history then
         raise exception 'Limeaid pull: Migration history differs (snapshot: %; local: %). Apply the matching migrations before retrying.',
           array_to_string(source_history, ', '), coalesce(array_to_string(local_history, ', '), 'none');
