@@ -1,6 +1,6 @@
 # Limeaid (Mealime replacement)
 
-Goal: build a Mealime replacement called Limeaid (Mealime is shutting down) — see PLAN.md.
+Goal: build a Mealime replacement called Limeaid (Mealime is shutting down).
 Dinner-only planning, grocery list feeding HEB curbside via search-URL
 handoff, React/Next.js + Postgres on Vercel, single user. The scraped corpus 
 below is the seed catalog.
@@ -216,6 +216,10 @@ no unexpected updates or classification deletions. Then run
 Check a published recipe and grocery merging in the deployed app. Do not reseed.
 
 ## Conventions
+
+- Keep plans in the gitignored `plans/` directory. Always update each plan as
+  work progresses: mark completed steps, record decisions and blockers, and
+  leave a concrete next step so work can resume without the chat history.
 
 - Use `pak::pak()` to install packages; base R pipe `|>`.
 - Always check with the user before running any LLM batch jobs — they cost

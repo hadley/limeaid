@@ -9,3 +9,4 @@ db/seed/*.batch.json
 db/mealime.sqlite
 db/seed/mealime-catalog.json
 /backups/
+/plans/

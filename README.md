@@ -31,7 +31,7 @@ npm run seed       # apply schema + load seed data into an empty database only
 npm run db:pull    # pull production data locally
 ```
 
-See [PLAN.md](PLAN.md) for the design and [AGENTS.md](AGENTS.md) for notes
+See [AGENTS.md](AGENTS.md) for notes
 on the scraped corpus and site structure.
 
 ## Recipe edits and preview data
