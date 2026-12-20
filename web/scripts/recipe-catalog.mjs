@@ -185,11 +185,13 @@ export function loadRecipes(root = repoRoot) {
 const csvField = '("(?:[^"]|"")*"|[^",]*)';
 const csvLine = new RegExp(`^${Array(3).fill(csvField).join(",")}$`);
 
-export function loadClassifications(root = repoRoot) {
-  const file = "db/seed/ingredient-classifications.csv";
+export function parseClassifications(
+  text,
+  file = "db/seed/ingredient-classifications.csv",
+) {
   const rows = [];
   const names = new Set();
-  const lines = fs.readFileSync(path.join(root, file), "utf8").split(/\r?\n/);
+  const lines = text.split(/\r?\n/);
   for (const [i, line] of lines.entries()) {
     if (i && !line.trim()) continue;
     const label = `${file}:${i + 1}`;
@@ -225,6 +227,14 @@ export function loadClassifications(root = repoRoot) {
     rows.push({ name, department, location });
   }
   return rows;
+}
+
+export function loadClassifications(root = repoRoot) {
+  const file = "db/seed/ingredient-classifications.csv";
+  return parseClassifications(
+    fs.readFileSync(path.join(root, file), "utf8"),
+    file,
+  );
 }
 
 export function loadCatalog(root = repoRoot) {
