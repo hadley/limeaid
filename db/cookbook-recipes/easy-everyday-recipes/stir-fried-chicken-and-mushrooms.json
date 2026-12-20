@@ -1,0 +1,85 @@
+{
+  "slug": "stir-fried-chicken-and-mushrooms",
+  "name": "Stir Fried Chicken & Mushrooms",
+  "source": "Easy Everyday Recipes, p. 45",
+  "servings": 3,
+  "proteins": ["chicken"],
+  "total_time_minutes": 30,
+  "ingredients": [
+    { "name": "basmati rice", "quantity": 1, "unit": "cup", "display": "1 cup long grain rice" },
+    { "name": "boneless skinless chicken thighs", "quantity": 0.75, "unit": "lb", "display": "¾ lb chicken thighs or breasts, boneless skinless" },
+    { "name": "dark soy sauce", "quantity": null, "unit": null, "display": "dark soy sauce" },
+    { "name": "garlic", "quantity": 1, "unit": "clove", "display": "1 large clove garlic" },
+    { "name": "ginger root", "quantity": 1, "unit": "inch", "display": "1 inch ginger" },
+    { "name": "white mushrooms", "quantity": 8, "unit": "oz", "display": "8 oz button mushrooms" },
+    { "name": "green onions (scallions)", "quantity": 6, "unit": "each", "display": "5–6 spring onions" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "canola oil" },
+    { "name": "cornstarch", "quantity": null, "unit": null, "display": "cornflour" },
+    { "name": "sherry", "quantity": null, "unit": null, "display": "sherry or rice wine" },
+    { "name": "toasted sesame oil", "quantity": null, "unit": null, "display": "sesame oil" },
+    { "name": "sugar", "quantity": null, "unit": null, "display": "sugar" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch coriander (optional)" }
+  ],
+  "instructions": [
+    {
+      "text": "Add rice and water to a small pot with a tight-fitting lid. Bring to a boil, then cover and reduce heat to low. Cook until rice is tender and water is absorbed; about 15–18 minutes.",
+      "amounts": ["1 cup long grain rice", "1 cup water"]
+    },
+    {
+      "text": "While the rice cooks, pat the chicken dry and cut across the grain into ¼ inch slices.",
+      "amounts": ["¾ lb chicken thighs or breasts"]
+    },
+    {
+      "text": "Peel and finely chop the garlic and ginger.",
+      "amounts": ["1 large clove garlic", "1 inch ginger"]
+    },
+    {
+      "text": "In a medium bowl, toss the chicken with the garlic, ginger and soy sauce. Set aside to marinate.",
+      "amounts": ["1 Tbsp dark soy sauce"]
+    },
+    {
+      "text": "Halve or quarter the mushrooms, depending on size. Trim the spring onions, then cut the white and green parts diagonally into 1 inch pieces. Place the mushrooms and spring onions together in a bowl.",
+      "amounts": ["8 oz button mushrooms", "5–6 spring onions"]
+    },
+    {
+      "text": "Pick the coriander leaves, if using.",
+      "amounts": ["2–3 Tbsp coriander leaves"]
+    },
+    {
+      "text": "In a small bowl, whisk together the cornflour, sherry, soy sauce, sesame oil and sugar until smooth.",
+      "amounts": ["1 tsp cornflour", "2 Tbsp sherry or rice wine", "1 Tbsp dark soy sauce", "1 tsp sesame oil", "½ tsp sugar"]
+    },
+    {
+      "text": "Heat half the oil in a wok or large frying pan over high heat until shimmering; about 1 minute.",
+      "amounts": ["2 tsp canola oil"]
+    },
+    {
+      "text": "Add the chicken and stir-fry until no longer pink; 2–3 minutes. Transfer to a plate.",
+      "amounts": null
+    },
+    {
+      "text": "Add the remaining oil to the wok, then add the mushrooms and spring onions. Stir-fry until the mushrooms have just softened; 2–3 minutes.",
+      "amounts": ["2 tsp canola oil"]
+    },
+    {
+      "text": "Return the chicken and any juices to the wok.",
+      "amounts": null
+    },
+    {
+      "text": "Give the sauce a stir, then add it to the wok. Toss until the sauce thickens and coats everything; about 1 minute. Add a splash of water if you want more sauce.",
+      "amounts": ["1–2 Tbsp water (optional)"]
+    },
+    {
+      "text": "Remove from heat and stir in the coriander, if using.",
+      "amounts": null
+    },
+    {
+      "text": "Fluff the rice with a fork.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide the rice between bowls and top with the chicken and mushrooms.",
+      "amounts": null
+    }
+  ]
+}

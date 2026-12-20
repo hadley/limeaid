@@ -1,0 +1,71 @@
+{
+  "slug": "kumara-pumpkin-and-peanut-soup",
+  "name": "Kumara, Pumpkin & Peanut Soup",
+  "source": "Easy Everyday Recipes",
+  "servings": 6,
+  "proteins": [],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "sweet potato", "quantity": 0.5, "unit": "lb", "display": "1 orange sweet potato (kumara), about ½ lb" },
+    { "name": "butternut squash", "quantity": 0.5, "unit": "lb", "display": "½ lb pumpkin or butternut squash" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "canola oil" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 large onion" },
+    { "name": "garlic", "quantity": 1, "unit": "clove", "display": "1 clove garlic" },
+    { "name": "curry powder", "quantity": null, "unit": null, "display": "curry powder" },
+    { "name": "ground coriander", "quantity": null, "unit": null, "display": "ground coriander" },
+    { "name": "chili powder", "quantity": null, "unit": null, "display": "chilli powder" },
+    { "name": "chicken or vegetable broth", "quantity": 2, "unit": "cup", "display": "2 cups chicken or vegetable stock" },
+    { "name": "natural peanut butter", "quantity": null, "unit": null, "display": "crunchy or smooth peanut butter" },
+    { "name": "whole milk", "quantity": 2, "unit": "cup", "display": "2 cups milk" }
+  ],
+  "instructions": [
+    {
+      "text": "Preheat the oven to 425°F. Line a baking sheet with baking paper.",
+      "amounts": null
+    },
+    {
+      "text": "Peel the sweet potato and pumpkin and cut into 1 inch cubes.",
+      "amounts": ["1 sweet potato", "½ lb pumpkin"]
+    },
+    {
+      "text": "Toss with oil on the baking sheet and roast until tender and browning at the edges; 25–30 minutes.",
+      "amounts": ["1 Tbsp canola oil"]
+    },
+    {
+      "text": "Meanwhile, chop the onion and garlic. Place together in a bowl.",
+      "amounts": ["1 large onion", "1 clove garlic"]
+    },
+    {
+      "text": "In a small bowl, combine the curry powder, coriander and chilli powder.",
+      "amounts": ["½ tsp curry powder", "½ tsp ground coriander", "⅛–¼ tsp chilli powder"]
+    },
+    {
+      "text": "When the vegetables have about 10 minutes left, heat oil in a large pot over medium heat. Add the onion and garlic and cook, stirring occasionally, until transparent; 5–7 minutes.",
+      "amounts": ["2 tsp canola oil"]
+    },
+    {
+      "text": "Add the spice mixture and stir for 1 minute.",
+      "amounts": null
+    },
+    {
+      "text": "Add the roasted vegetables and stock. Bring to a boil, then simmer for 5 minutes.",
+      "amounts": ["2 cups chicken or vegetable stock"]
+    },
+    {
+      "text": "Stir in the peanut butter and milk. Don't be generous with the peanut butter, or it will overpower the vegetables.",
+      "amounts": ["2 Tbsp peanut butter", "2 cups milk"]
+    },
+    {
+      "text": "Puree with a blender until smooth.",
+      "amounts": null
+    },
+    {
+      "text": "Reheat gently without boiling.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, ladle into bowls.",
+      "amounts": null
+    }
+  ]
+}

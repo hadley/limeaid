@@ -1,0 +1,78 @@
+{
+  "slug": "pasta-with-chicken-tomato-and-mozzarella-sauce",
+  "name": "Pasta with Chicken, Tomato & Mozzarella Sauce",
+  "source": "Easy Everyday Recipes",
+  "servings": 4,
+  "proteins": ["chicken"],
+  "total_time_minutes": 25,
+  "ingredients": [
+    { "name": "rotini pasta", "quantity": 12, "unit": "oz", "display": "12 oz short pasta" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 medium onion" },
+    { "name": "boneless skinless chicken breasts", "quantity": 1, "unit": "lb", "display": "1 lb chicken breasts or thighs, boneless skinless" },
+    { "name": "fresh basil", "quantity": 1, "unit": "bunch", "display": "1 bunch basil" },
+    { "name": "mozzarella cheese", "quantity": 4, "unit": "oz", "display": "4 oz mozzarella cheese" },
+    { "name": "diced tomatoes", "quantity": 1, "unit": "can (14 oz)", "display": "1 can (14 oz) diced tomatoes" },
+    { "name": "balsamic vinegar", "quantity": null, "unit": null, "display": "balsamic vinegar" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "olive oil" }
+  ],
+  "instructions": [
+    {
+      "text": "Quarter, peel and slice the onion.",
+      "amounts": ["1 medium onion"]
+    },
+    {
+      "text": "Cut the chicken into ¾ inch cubes.",
+      "amounts": ["1 lb chicken breasts or thighs"]
+    },
+    {
+      "text": "Chop the basil.",
+      "amounts": ["¼–½ cup chopped basil"]
+    },
+    {
+      "text": "Dice or grate the mozzarella.",
+      "amounts": ["4 oz mozzarella cheese"]
+    },
+    {
+      "text": "In a bowl, combine the tomatoes and their juice with the vinegar, salt and pepper.",
+      "amounts": ["1 can (14 oz) diced tomatoes", "1 Tbsp balsamic vinegar", "¼ tsp salt", "black pepper to taste"]
+    },
+    {
+      "text": "Place the pasta in a large pot of cold salted water. Bring to a boil over high heat, then cook, stirring occasionally, until al dente; about 2 minutes less than the packet time, counting from when the water boils.",
+      "amounts": ["12 oz short pasta"]
+    },
+    {
+      "text": "Meanwhile, heat oil in a large non-stick pan over medium heat. Add the onion and cook, stirring frequently, until softened and beginning to brown; about 5 minutes.",
+      "amounts": ["2 tsp olive oil"]
+    },
+    {
+      "text": "Add the chicken and stir-fry until it has lost its pink colour; 3–4 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Stir in the tomato mixture and simmer gently until the chicken is cooked through with no pink in the centre; 5–8 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Stir in two thirds of the basil.",
+      "amounts": null
+    },
+    {
+      "text": "Drain the pasta, return to the pot, and toss with oil.",
+      "amounts": ["2 tsp olive oil"]
+    },
+    {
+      "text": "Stir the mozzarella into the sauce, then remove from the heat.",
+      "amounts": null
+    },
+    {
+      "text": "Add the sauce to the pasta and toss gently to combine.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide between plates and garnish with the remaining basil.",
+      "amounts": null
+    }
+  ]
+}

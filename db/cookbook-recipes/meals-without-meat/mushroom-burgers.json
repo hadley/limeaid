@@ -1,0 +1,71 @@
+{
+  "slug": "mushroom-burgers",
+  "name": "Mushroom Burgers",
+  "source": "Meals Without Meat (Burgers), p. 63",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 30,
+  "ingredients": [
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 medium onion" },
+    { "name": "garlic", "quantity": 1, "unit": "clove", "display": "1 clove garlic" },
+    { "name": "cremini mushrooms", "quantity": 6, "unit": "oz", "display": "6 oz mushrooms (older, dark-gilled are best)" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 bunch parsley" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "wholemeal breadcrumbs", "quantity": 1, "unit": "cup", "display": "1 cup fresh wholemeal breadcrumbs" },
+    { "name": "cornstarch", "quantity": null, "unit": null, "display": "cornflour" },
+    { "name": "nutritional yeast flakes", "quantity": null, "unit": null, "display": "nutritional yeast" },
+    { "name": "egg", "quantity": 1, "unit": "each", "display": "1 egg" },
+    { "name": "dark soy sauce", "quantity": null, "unit": null, "display": "dark soy sauce" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "canola oil" }
+  ],
+  "instructions": [
+    {
+      "text": "Finely chop the onion and garlic. Place together in a bowl.",
+      "amounts": ["1 medium onion", "1 clove garlic"]
+    },
+    {
+      "text": "Finely chop the mushrooms.",
+      "amounts": ["6 oz mushrooms"]
+    },
+    {
+      "text": "Chop the parsley.",
+      "amounts": ["1 Tbsp chopped parsley"]
+    },
+    {
+      "text": "Juice half the lemon.",
+      "amounts": ["½ lemon"]
+    },
+    {
+      "text": "In a large bowl, combine the breadcrumbs, cornflour, parsley, nutritional yeast, egg, lemon juice and soy sauce.",
+      "amounts": ["1 cup fresh wholemeal breadcrumbs", "1 tsp cornflour", "1 tsp nutritional yeast", "1 egg", "1 Tbsp lemon juice", "1 tsp dark soy sauce"]
+    },
+    {
+      "text": "Heat oil in a large frying pan over medium heat. Add the onion and garlic and cook until the onion begins to soften; 3–4 minutes.",
+      "amounts": ["1 Tbsp canola oil"]
+    },
+    {
+      "text": "Add the mushrooms and cook until soft and dark; 4–5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Tip the mushroom mixture into the bowl with the breadcrumbs. Mix well, using your hands if necessary. Add a few more breadcrumbs if the mixture seems too wet.",
+      "amounts": null
+    },
+    {
+      "text": "Divide into four portions and shape each into a 4 inch patty.",
+      "amounts": null
+    },
+    {
+      "text": "Wipe out the pan and heat a little oil over medium heat.",
+      "amounts": ["1 Tbsp canola oil"]
+    },
+    {
+      "text": "Cook the patties until lightly browned on each side and firm when pressed in the middle; 3–4 minutes per side.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, place two burgers on each plate.",
+      "amounts": null
+    }
+  ]
+}

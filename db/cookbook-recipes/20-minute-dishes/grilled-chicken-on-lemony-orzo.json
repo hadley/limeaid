@@ -1,0 +1,85 @@
+{
+  "slug": "grilled-chicken-on-lemony-orzo",
+  "name": "Grilled Chicken on Lemony Orzo",
+  "source": "20 Minute Dishes",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 30,
+  "ingredients": [
+    { "name": "boneless skinless chicken breasts", "quantity": 0.75, "unit": "lb", "display": "¾ lb boneless skinless chicken breasts" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 cloves garlic" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 bunch parsley" },
+    { "name": "red chili pepper", "quantity": 1, "unit": "each", "display": "1 red chili" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "olive oil" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 medium onion" },
+    { "name": "red bell pepper", "quantity": 1, "unit": "each", "display": "1 red bell pepper" },
+    { "name": "frozen peas", "quantity": 1.5, "unit": "cup", "display": "1½ cups frozen peas" },
+    { "name": "pitted kalamata olives", "quantity": 20, "unit": "each", "display": "10–20 Kalamata olives (optional)" },
+    { "name": "crumbled feta cheese", "quantity": 4, "unit": "oz", "display": "4 oz feta cheese" },
+    { "name": "orzo pasta", "quantity": 1, "unit": "cup", "display": "1 cup orzo" },
+    { "name": "chicken or vegetable broth", "quantity": null, "unit": null, "display": "chicken broth" }
+  ],
+  "instructions": [
+    {
+      "text": "Preheat the broiler to high.",
+      "amounts": null
+    },
+    {
+      "text": "Zest and juice the lemon.",
+      "amounts": ["1 lemon"]
+    },
+    {
+      "text": "Peel and chop the garlic.",
+      "amounts": ["2 cloves garlic"]
+    },
+    {
+      "text": "Chop the parsley and mince the chili.",
+      "amounts": ["2 Tbsp chopped parsley", "½ tsp minced red chili"]
+    },
+    {
+      "text": "Cut the chicken into tender-sized strips. In a medium bowl, toss the chicken with half the lemon zest, the lemon juice, garlic, parsley, chili and oil. Set aside.",
+      "amounts": ["¾ lb boneless skinless chicken breasts", "2 Tbsp lemon juice", "1 Tbsp olive oil"]
+    },
+    {
+      "text": "Dice the onion.",
+      "amounts": ["1 medium onion"]
+    },
+    {
+      "text": "Dice half the pepper. Place in a bowl with the peas and olives, if using.",
+      "amounts": ["½ red bell pepper", "1½ cups frozen peas", "10–20 Kalamata olives"]
+    },
+    {
+      "text": "Crumble the feta.",
+      "amounts": ["2–4 oz feta cheese"]
+    },
+    {
+      "text": "Heat oil in a large lidded pan over medium heat. Add the onion and cook until soft; 4–5 minutes.",
+      "amounts": ["1 Tbsp olive oil"]
+    },
+    {
+      "text": "Stir in the orzo and remaining lemon zest, then add the chicken broth. Bring to a simmer, cover and simmer until just tender; 8–10 minutes. Add an extra ½ cup water if it looks too dry.",
+      "amounts": ["1 cup orzo", "2½ cups chicken broth"]
+    },
+    {
+      "text": "Meanwhile, arrange the chicken on a sprayed tray and broil 3–4 inches from the heat; 4–5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Turn the chicken and broil until cooked through with no pink in the thickest part; 3–4 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Stir the vegetables and any remaining lemon juice into the orzo. Cover and simmer for 2–3 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Remove from the heat and stir in the feta.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, pile the orzo onto plates and top with the chicken.",
+      "amounts": null
+    }
+  ]
+}

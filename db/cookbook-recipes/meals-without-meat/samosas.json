@@ -1,0 +1,97 @@
+{
+  "slug": "samosas",
+  "name": "Samosas",
+  "source": "Meals Without Meat (Pies & Pastry), p. 68",
+  "servings": 4,
+  "proteins": [],
+  "total_time_minutes": 75,
+  "ingredients": [
+    { "name": "yellow potatoes", "quantity": 1, "unit": "lb", "display": "1 lb medium potatoes (4)" },
+    { "name": "whole wheat flour", "quantity": 1, "unit": "cup", "display": "1 cup whole wheat flour" },
+    { "name": "all-purpose flour", "quantity": null, "unit": null, "display": "flour" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "canola oil" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 medium onion" },
+    { "name": "curry powder", "quantity": null, "unit": null, "display": "curry powder" },
+    { "name": "garam masala", "quantity": null, "unit": null, "display": "garam masala" },
+    { "name": "ground coriander", "quantity": null, "unit": null, "display": "ground coriander" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "sugar", "quantity": null, "unit": null, "display": "sugar" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "frozen peas", "quantity": 1, "unit": "cup", "display": "1 cup frozen peas" }
+  ],
+  "instructions": [
+    {
+      "text": "Peel the potatoes and cut into ½ inch cubes.",
+      "amounts": ["4 medium potatoes"]
+    },
+    {
+      "text": "Place in a pot of cold salted water. Bring to a boil and cook until just tender; 8–10 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, in a large bowl, combine the flours and salt.",
+      "amounts": ["1 cup whole wheat flour", "1 cup flour", "1 tsp salt"]
+    },
+    {
+      "text": "Add the oil, then just enough water to form the crumbs into one ball.",
+      "amounts": ["¼ cup canola oil", "4–6 Tbsp water"]
+    },
+    {
+      "text": "Knead on a lightly floured surface for a few minutes. Oil the surface of the dough and leave to rest.",
+      "amounts": null
+    },
+    {
+      "text": "Dice the onion.",
+      "amounts": ["1 medium onion"]
+    },
+    {
+      "text": "In a small bowl, combine the curry powder, garam masala, coriander, cumin, salt and sugar.",
+      "amounts": ["2–3 tsp curry powder", "1 tsp garam masala", "1 tsp ground coriander", "1 tsp ground cumin", "1–2 tsp salt", "1 tsp sugar"]
+    },
+    {
+      "text": "Juice the lemon and combine with the water in a small bowl.",
+      "amounts": ["1 lemon", "¼ cup water"]
+    },
+    {
+      "text": "Drain the potatoes.",
+      "amounts": null
+    },
+    {
+      "text": "Heat oil in a large frying pan over medium heat. Add the onion and cook until soft; about 5 minutes.",
+      "amounts": ["2 Tbsp canola oil"]
+    },
+    {
+      "text": "Add the potatoes, peas and spice mixture. Cook until the peas are soft; 3–4 minutes.",
+      "amounts": ["1 cup frozen peas"]
+    },
+    {
+      "text": "Stir in the lemon water to make a very thick, lumpy paste. Taste, add more curry powder or salt if you like, and let cool slightly.",
+      "amounts": null
+    },
+    {
+      "text": "Divide the pastry into eight balls. Roll one into an 8 inch circle and cut it in half.",
+      "amounts": null
+    },
+    {
+      "text": "Form one half into a cone by overlapping the cut edges, sealing the join with a little water.",
+      "amounts": null
+    },
+    {
+      "text": "Fill the cone with 1–2 Tbsp of filling, then seal the top edge with water and press with a fork. Repeat with the remaining pastry to make 16 samosas.",
+      "amounts": null
+    },
+    {
+      "text": "Line a plate with paper towels. Heat oil about 2 inches deep in a heavy pot to 350°F.",
+      "amounts": ["canola oil for frying"]
+    },
+    {
+      "text": "Fry three or four samosas at a time until golden brown; about 5 minutes. Drain on the paper towels.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, place four samosas on each plate.",
+      "amounts": null
+    }
+  ]
+}

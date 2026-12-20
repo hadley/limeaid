@@ -1,0 +1,74 @@
+{
+  "slug": "potato-frittata",
+  "name": "Potato Frittata",
+  "source": "Meals Without Meat (Potato Main Courses)",
+  "servings": 4,
+  "proteins": [],
+  "total_time_minutes": 50,
+  "ingredients": [
+    { "name": "yellow onion", "quantity": 3, "unit": "each", "display": "3 onions" },
+    { "name": "yellow potatoes", "quantity": 1.25, "unit": "lb", "display": "1¼ lb medium potatoes (3–4)" },
+    { "name": "zucchini squash", "quantity": 2, "unit": "each", "display": "2 zucchini" },
+    { "name": "parmesan cheese", "quantity": 2, "unit": "oz", "display": "2 oz parmesan cheese" },
+    { "name": "eggs", "quantity": 4, "unit": "each", "display": "4 eggs" },
+    { "name": "unsalted butter", "quantity": 4, "unit": "Tbsp", "display": "4 Tbsp butter" }
+  ],
+  "instructions": [
+    {
+      "text": "Slice the onions.",
+      "amounts": ["3 onions"]
+    },
+    {
+      "text": "Thinly slice the potatoes, leaving the skins on.",
+      "amounts": ["3–4 medium potatoes"]
+    },
+    {
+      "text": "Slice the zucchini.",
+      "amounts": ["2 zucchini"]
+    },
+    {
+      "text": "Grate the parmesan.",
+      "amounts": ["½ cup grated parmesan cheese"]
+    },
+    {
+      "text": "In a medium bowl, beat the eggs with the water and half the parmesan.",
+      "amounts": ["4 eggs", "2 Tbsp water", "¼ cup grated parmesan cheese"]
+    },
+    {
+      "text": "Melt the butter in a large heavy ovenproof frying pan over medium heat. Add the onions and cook until evenly browned; 8–10 minutes.",
+      "amounts": ["4 Tbsp butter"]
+    },
+    {
+      "text": "Add the potatoes and stir well. Cover and cook, stirring occasionally; 10–15 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Add the zucchini, cover, and cook until the potatoes and zucchini are tender; about 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, preheat the broiler to high.",
+      "amounts": null
+    },
+    {
+      "text": "Press the vegetables down evenly in the pan and pour the egg mixture over.",
+      "amounts": null
+    },
+    {
+      "text": "Cook over low heat until the sides and bottom are set; about 10 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Sprinkle the remaining parmesan over the top.",
+      "amounts": ["¼ cup grated parmesan cheese"]
+    },
+    {
+      "text": "Broil until the top puffs up and browns lightly; 2–3 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, cut into wedges. Serve hot, warm or at room temperature.",
+      "amounts": null
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "stuffed-baked-potatoes-cheddar-and-spring-onion",
+  "name": "Stuffed Baked Potatoes with Cheddar & Spring Onion",
+  "source": "Meals Without Meat (Potato Main Courses)",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 50,
+  "ingredients": [
+    { "name": "russet potatoes", "quantity": 2, "unit": "each", "display": "2 large russet potatoes" },
+    { "name": "green onions (scallions)", "quantity": 2, "unit": "each", "display": "2 spring onions" },
+    { "name": "cheddar cheese", "quantity": 2, "unit": "oz", "display": "2 oz cheddar cheese" },
+    { "name": "unsalted butter", "quantity": 1, "unit": "Tbsp", "display": "1 Tbsp butter" },
+    { "name": "sour cream", "quantity": 0.25, "unit": "cup", "display": "¼ cup sour cream" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" }
+  ],
+  "instructions": [
+    {
+      "text": "Preheat the oven to 450°F.",
+      "amounts": null
+    },
+    {
+      "text": "Scrub the potatoes and prick each several times with a fork.",
+      "amounts": ["2 large russet potatoes"]
+    },
+    {
+      "text": "Microwave on High until slightly softened; 5–7 minutes, turning halfway.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the potatoes directly to the oven rack and bake until a skewer slides in easily; about 20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "While the potatoes bake, thinly slice the spring onions.",
+      "amounts": ["2 spring onions"]
+    },
+    {
+      "text": "Grate the cheese.",
+      "amounts": ["½ cup grated cheddar cheese"]
+    },
+    {
+      "text": "Let the potatoes cool for 5 minutes, then halve lengthways.",
+      "amounts": null
+    },
+    {
+      "text": "Scoop the flesh into a bowl with a small spoon, leaving a thin shell. Place the shells on a baking sheet.",
+      "amounts": null
+    },
+    {
+      "text": "Mash the flesh with the butter, sour cream and half the cheese.",
+      "amounts": ["1 Tbsp butter", "¼ cup sour cream", "¼ cup grated cheddar cheese"]
+    },
+    {
+      "text": "Stir in the spring onions and season with salt and pepper.",
+      "amounts": ["salt and pepper to taste"]
+    },
+    {
+      "text": "Pile the filling back into the shells and sprinkle with the remaining cheese.",
+      "amounts": ["¼ cup grated cheddar cheese"]
+    },
+    {
+      "text": "Bake until heated through and browned on top; 10–15 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, place two halves on each plate.",
+      "amounts": null
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "chocolate-pudding",
+  "name": "Chocolate Pudding",
+  "source": "Easy Everyday Recipes",
+  "servings": 4,
+  "proteins": [],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "custard powder", "quantity": null, "unit": null, "display": "custard powder" },
+    { "name": "cocoa", "quantity": null, "unit": null, "display": "cocoa" },
+    { "name": "whole milk", "quantity": 1, "unit": "cup", "display": "1 cup whole milk" },
+    { "name": "light evaporated milk", "quantity": 0.75, "unit": "cup", "display": "¾ cup light evaporated milk" },
+    { "name": "vanilla", "quantity": null, "unit": null, "display": "vanilla" },
+    { "name": "sugar", "quantity": null, "unit": null, "display": "sugar or sweetener" },
+    { "name": "egg", "quantity": 1, "unit": "each", "display": "1 large egg" }
+  ],
+  "instructions": [
+    {
+      "text": "In a small bowl, mix the custard powder and cocoa.",
+      "amounts": ["2 Tbsp custard powder", "3 Tbsp cocoa"]
+    },
+    {
+      "text": "In a jug, combine the milks, vanilla and sweetener.",
+      "amounts": ["1 cup whole milk", "¾ cup light evaporated milk", "½ tsp vanilla", "sweetener equivalent to 3 Tbsp sugar"]
+    },
+    {
+      "text": "Break the egg into a microwave-proof bowl or jug that holds about 3 cups. Beat with a whisk or fork.",
+      "amounts": ["1 large egg"]
+    },
+    {
+      "text": "Add the cocoa mixture and whisk until smooth.",
+      "amounts": null
+    },
+    {
+      "text": "Add the milk mixture and whisk to combine.",
+      "amounts": null
+    },
+    {
+      "text": "Microwave on High for 2 minutes, then whisk.",
+      "amounts": null
+    },
+    {
+      "text": "Continue microwaving, whisking after every minute, until the pudding is dark all the way to the bottom and thick and creamy; about 4 minutes more.",
+      "amounts": null
+    },
+    {
+      "text": "Lay plastic wrap directly on the surface so no skin forms, and leave to cool; about 30 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Spoon into four small bowls or glasses.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, top with chopped strawberries, kiwifruit or pears and a spoonful of yoghurt, if you like.",
+      "amounts": null
+    }
+  ]
+}

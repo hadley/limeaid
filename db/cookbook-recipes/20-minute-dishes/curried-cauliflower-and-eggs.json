@@ -1,0 +1,93 @@
+{
+  "slug": "curried-cauliflower-and-eggs",
+  "name": "Curried Cauliflower & Eggs",
+  "source": "20 Minute Dishes, p. 63",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 30,
+  "ingredients": [
+    { "name": "basmati rice", "quantity": 0.75, "unit": "cup", "display": "¾ cup long grain rice" },
+    { "name": "eggs", "quantity": 2, "unit": "each", "display": "2 large eggs" },
+    { "name": "yellow onion", "quantity": 0.5, "unit": "each", "display": "½ medium onion" },
+    { "name": "yellow potatoes", "quantity": 0.25, "unit": "lb", "display": "¼ lb potato (1 small)" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 cloves garlic" },
+    { "name": "ginger root", "quantity": 1, "unit": "inch", "display": "1 inch ginger" },
+    { "name": "curry powder", "quantity": null, "unit": null, "display": "curry powder" },
+    { "name": "cardamom pods", "quantity": null, "unit": null, "display": "cardamom pods (optional)" },
+    { "name": "whole cloves", "quantity": null, "unit": null, "display": "whole cloves (optional)" },
+    { "name": "cauliflower", "quantity": 1, "unit": "each", "display": "1 small cauliflower" },
+    { "name": "garam masala", "quantity": null, "unit": null, "display": "garam masala" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch coriander" },
+    { "name": "frozen peas", "quantity": 0.5, "unit": "cup", "display": "½ cup frozen peas (optional)" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "canola oil" },
+    { "name": "diced tomatoes", "quantity": 1, "unit": "can (14 oz)", "display": "1 can (14 oz) diced tomatoes" },
+    { "name": "coconut cream", "quantity": 1, "unit": "can (13.5 oz)", "display": "1 can (13.5 oz) coconut cream" }
+  ],
+  "instructions": [
+    {
+      "text": "Add rice and water to a small pot with a tight-fitting lid. Bring to a boil, then cover and reduce heat to low. Cook until rice is tender and water is absorbed; about 15–18 minutes.",
+      "amounts": ["¾ cup long grain rice", "¾ cup water"]
+    },
+    {
+      "text": "Prick a small hole in the blunt end of each egg. Place in a small pot, cover with hot water, bring to a boil and simmer for 12 minutes.",
+      "amounts": ["2 large eggs"]
+    },
+    {
+      "text": "Meanwhile, slice the onion, cut the potato into ½ inch cubes, peel and chop the garlic, and grate the ginger. Place together in a bowl.",
+      "amounts": ["½ medium onion", "¼ lb potato", "2 cloves garlic", "1 Tbsp grated ginger"]
+    },
+    {
+      "text": "In a small bowl, combine the curry powder, cardamom and cloves, if using.",
+      "amounts": ["1 Tbsp curry powder", "2 cardamom pods, crushed", "4–5 whole cloves"]
+    },
+    {
+      "text": "Cut the cauliflower into florets. Place in a bowl and sprinkle with the garam masala.",
+      "amounts": ["½ lb cauliflower", "1 tsp garam masala"]
+    },
+    {
+      "text": "Chop the coriander. Place in a small bowl with the peas, if using, and salt.",
+      "amounts": ["1–2 Tbsp chopped coriander", "½ cup frozen peas", "½ tsp salt"]
+    },
+    {
+      "text": "Heat the oil in a large pan over medium heat. Add the onion mixture and cook, stirring occasionally; 5 minutes.",
+      "amounts": ["1 Tbsp canola oil"]
+    },
+    {
+      "text": "Add the spice mixture and cook, stirring frequently, for 1 minute.",
+      "amounts": null
+    },
+    {
+      "text": "Add the tomatoes and their juice. Cover and simmer gently until the potato is tender; about 5 minutes.",
+      "amounts": ["1 can (14 oz) diced tomatoes"]
+    },
+    {
+      "text": "Drain the eggs and cover with cold water to cool.",
+      "amounts": null
+    },
+    {
+      "text": "Stir the coconut cream and cauliflower into the curry. Simmer uncovered until the cauliflower is tender; about 5 minutes.",
+      "amounts": ["¾ cup coconut cream"]
+    },
+    {
+      "text": "Meanwhile, peel the eggs and cut into quarters.",
+      "amounts": null
+    },
+    {
+      "text": "Mix in the coriander mixture and cook for 1–2 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Gently stir in the eggs and heat through.",
+      "amounts": null
+    },
+    {
+      "text": "Fluff the rice with a fork.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide the rice between bowls and top with the curry.",
+      "amounts": null
+    }
+  ]
+}

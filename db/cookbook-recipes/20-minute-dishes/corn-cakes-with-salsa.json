@@ -1,0 +1,89 @@
+{
+  "slug": "corn-cakes-with-salsa",
+  "name": "Corn Cakes with Salsa",
+  "source": "20 Minute Dishes, p. 61",
+  "servings": 3,
+  "proteins": [],
+  "total_time_minutes": 35,
+  "ingredients": [
+    { "name": "tomatoes", "quantity": 2, "unit": "each", "display": "2 firm ripe tomatoes" },
+    { "name": "avocado", "quantity": 1, "unit": "each", "display": "1 medium avocado" },
+    { "name": "red onion", "quantity": 1, "unit": "each", "display": "1 red onion" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch coriander" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "sweet chili sauce", "quantity": null, "unit": null, "display": "sweet chili sauce" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "green onions (scallions)", "quantity": 2, "unit": "each", "display": "2 spring onions" },
+    { "name": "red bell pepper", "quantity": 1, "unit": "each", "display": "1 medium red bell pepper" },
+    { "name": "frozen corn", "quantity": 2, "unit": "cup", "display": "2 cups frozen corn" },
+    { "name": "eggs", "quantity": 2, "unit": "each", "display": "2 large eggs" },
+    { "name": "beer", "quantity": 0.5, "unit": "cup", "display": "½ cup beer (or soda water or milk)" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "paprika", "quantity": null, "unit": null, "display": "paprika" },
+    { "name": "self-rising flour", "quantity": null, "unit": null, "display": "self-rising flour" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "canola oil" }
+  ],
+  "instructions": [
+    {
+      "text": "Preheat the oven to 200°F, to keep the cakes warm.",
+      "amounts": null
+    },
+    {
+      "text": "Deseed and dice the tomatoes.",
+      "amounts": ["2 firm ripe tomatoes"]
+    },
+    {
+      "text": "Dice the avocado.",
+      "amounts": ["1 medium avocado"]
+    },
+    {
+      "text": "Dice half the red onion.",
+      "amounts": ["½ red onion"]
+    },
+    {
+      "text": "Chop the coriander.",
+      "amounts": ["4–5 Tbsp chopped coriander"]
+    },
+    {
+      "text": "Juice the lemon.",
+      "amounts": ["1 lemon"]
+    },
+    {
+      "text": "In a small bowl, toss the tomatoes, avocado, onion and half the coriander with enough lemon juice and sweet chili sauce to moisten. Season with salt and pepper and set aside.",
+      "amounts": ["2 Tbsp chopped coriander", "1–2 Tbsp lemon juice", "1–2 Tbsp sweet chili sauce", "salt and pepper to taste"]
+    },
+    {
+      "text": "Thinly slice the spring onions and deseed and dice the pepper. Place in a bowl with the corn and remaining coriander.",
+      "amounts": ["2 spring onions", "1 medium red bell pepper", "1½–2 cups frozen corn"]
+    },
+    {
+      "text": "In a medium bowl, whisk the eggs, beer, sweet chili sauce, cumin, paprika and salt.",
+      "amounts": ["2 large eggs", "½ cup beer", "2 Tbsp sweet chili sauce", "1 tsp ground cumin", "1 tsp paprika", "½ tsp salt"]
+    },
+    {
+      "text": "Add the flour and stir to make a smooth batter.",
+      "amounts": ["1 cup self-rising flour"]
+    },
+    {
+      "text": "Add the corn mixture and stir just enough to combine.",
+      "amounts": null
+    },
+    {
+      "text": "Heat oil in a large non-stick frying pan over medium heat.",
+      "amounts": ["1–2 Tbsp canola oil"]
+    },
+    {
+      "text": "Drop spoonfuls of batter into the pan and cook until lightly browned on both sides and firm when pressed in the centre; 2–3 minutes per side.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer to the oven to keep warm, and repeat with the remaining batter, adding more oil as needed.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, stack the corn cakes on plates and top with the salsa.",
+      "amounts": null
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "beef-stroganoff",
+  "name": "Beef Stroganoff",
+  "source": "20 Minute Dishes, p. 50",
+  "servings": 2,
+  "proteins": ["beef"],
+  "total_time_minutes": 20,
+  "ingredients": [
+    { "name": "fettuccine pasta", "quantity": 5, "unit": "oz", "display": "5 oz dried fettuccine or other ribbon pasta" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 large onion" },
+    { "name": "unsalted butter", "quantity": 2, "unit": "Tbsp", "display": "2 Tbsp butter" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "olive oil" },
+    { "name": "portobello mushrooms", "quantity": 8, "unit": "oz", "display": "8 oz large flat mushrooms" },
+    { "name": "white wine", "quantity": 0.25, "unit": "cup", "display": "¼ cup white wine" },
+    { "name": "chicken or vegetable broth", "quantity": 0.5, "unit": "cup", "display": "½ cup beef or chicken stock" },
+    { "name": "tomato paste", "quantity": null, "unit": null, "display": "tomato paste (optional)" },
+    { "name": "brandy", "quantity": 2, "unit": "Tbsp", "display": "2 Tbsp brandy or sherry (optional)" },
+    { "name": "fillet steak", "quantity": 0.5, "unit": "lb", "display": "½ lb fillet steak" },
+    { "name": "all-purpose flour", "quantity": null, "unit": null, "display": "flour" },
+    { "name": "smoked paprika", "quantity": null, "unit": null, "display": "smoked paprika" },
+    { "name": "sour cream", "quantity": 2, "unit": "Tbsp", "display": "2 Tbsp sour cream" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" }
+  ],
+  "instructions": [
+    {
+      "text": "Halve the onion lengthways, then slice crosswise into pencil-width strips.",
+      "amounts": ["1 large onion"]
+    },
+    {
+      "text": "Slice the mushrooms into strips of a similar width.",
+      "amounts": ["8 oz large flat mushrooms"]
+    },
+    {
+      "text": "Pat the steak dry and slice into pencil-thick strips.",
+      "amounts": ["½ lb fillet steak"]
+    },
+    {
+      "text": "In a small bowl, combine the wine, stock, tomato paste and brandy, if using.",
+      "amounts": ["¼ cup white wine",  "½ cup beef or chicken stock",  "1 tsp tomato paste",  "2 Tbsp brandy or sherry"]
+    },
+    {
+      "text": "Place the pasta in a large pot of cold salted water. Bring to a boil over high heat, then cook, stirring occasionally, until al dente; about 2 minutes less than the packet time, counting from when the water boils.",
+      "amounts": ["5 oz dried fettuccine"]
+    },
+    {
+      "text": "Meanwhile, heat half the butter and oil in a large non-stick pan over medium heat. Add the onion and cook until lightly browned; 4–5 minutes.",
+      "amounts": ["1 Tbsp butter",  "1 Tbsp olive oil"]
+    },
+    {
+      "text": "Raise the heat to high, add the mushrooms and cook for 1–2 minutes. They will look dry.",
+      "amounts": null
+    },
+    {
+      "text": "Add the wine mixture. Cover and cook, stirring occasionally, until the mushrooms are tender; 4–5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "While the sauce cooks, toss the steak in the flour and paprika.",
+      "amounts": ["1 Tbsp flour",  "½ tsp smoked paprika"]
+    },
+    {
+      "text": "Heat the remaining butter and oil in a smaller non-stick pan over high heat. Add the steak and cook, turning often, until browned; 1–2 minutes.",
+      "amounts": ["1 Tbsp butter",  "1 Tbsp olive oil"]
+    },
+    {
+      "text": "Drain the pasta.",
+      "amounts": null
+    },
+    {
+      "text": "Stir the steak and half the sour cream into the mushroom mixture and heat through. Add a splash of water if the sauce is too thick.",
+      "amounts": ["1 Tbsp sour cream"]
+    },
+    {
+      "text": "To serve, divide the pasta between plates and spoon the stroganoff over the top. Top with the remaining sour cream and a sprinkle of paprika.",
+      "amounts": ["1 Tbsp sour cream"]
+    }
+  ]
+}
