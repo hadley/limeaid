@@ -1,0 +1,86 @@
+{
+  "slug": "italian-sausage-and-pepper-rolls-with-white-bean-salad",
+  "name": "Italian sausage and pepper rolls with white bean salad",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": ["pork"],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "cannellini (white kidney) beans", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) cannellini beans" },
+    { "name": "grape tomatoes", "quantity": 1, "unit": "cup", "display": "1 cup grape tomatoes" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 bunch Italian parsley" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra virgin olive oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "red bell pepper", "quantity": 1, "unit": "each", "display": "1 red bell pepper" },
+    { "name": "green bell pepper", "quantity": 1, "unit": "each", "display": "1 green bell pepper" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 small yellow onion" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" },
+    { "name": "pork sausages", "quantity": 2, "unit": "each", "display": "2 pork sausages, sweet or hot Italian-style" },
+    { "name": "red wine vinegar", "quantity": null, "unit": null, "display": "red wine vinegar" },
+    { "name": "whole grain buns or rolls", "quantity": 2, "unit": "each", "display": "2 whole grain buns or rolls, preferably long rolls" }
+  ],
+  "instructions": [
+    {
+      "text": "Outdoors, set a charcoal chimney on the grill's charcoal grate and light it. Let the top coals ash at the edges; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, drain and rinse the beans. Tip them into a salad bowl.",
+      "amounts": ["1 can (15 oz) cannellini beans"]
+    },
+    {
+      "text": "Halve the grape tomatoes and chop the parsley leaves. Add both to the bowl with the beans.",
+      "amounts": ["1 cup grape tomatoes", "¼ cup Italian parsley leaves"]
+    },
+    {
+      "text": "Whisk the lemon juice, olive oil, salt and pepper together in a small bowl.",
+      "amounts": ["1 Tbsp juice from the lemon", "1½ Tbsp extra virgin olive oil", "¼ tsp salt", "⅛ tsp black pepper"]
+    },
+    {
+      "text": "Toss the bean salad with the dressing and set it aside while you grill.",
+      "amounts": null
+    },
+    {
+      "text": "Core and slice the peppers into ½-inch strips. Slice the onion into thick half-moons. Place them together in a bowl.",
+      "amounts": ["1 red bell pepper", "1 green bell pepper", "1 small yellow onion"]
+    },
+    {
+      "text": "Toss the peppers and onion with vegetable oil, salt and pepper.",
+      "amounts": ["1 Tbsp neutral vegetable oil", "¼ tsp salt", "⅛ tsp black pepper"]
+    },
+    {
+      "text": "Split the rolls lengthwise, leaving one edge hinged if using long rolls.",
+      "amounts": ["2 whole grain buns or rolls"]
+    },
+    {
+      "text": "Bank the lit coals to one side for direct heat and leave the other side empty for indirect heat. Fit the grate and preheat a grill basket over the coals with the lid closed; about 5 minutes, to about 400°F.",
+      "amounts": null
+    },
+    {
+      "text": "Set the sausages over indirect heat and close the lid. Turn halfway through and cook until the centers reach about 145°F on an instant-read thermometer; 10–14 minutes.",
+      "amounts": ["2 Italian-style pork sausages"]
+    },
+    {
+      "text": "While the sausages cook, add the peppers and onion to the hot grill basket over direct heat. Use a separate spatula to toss every few minutes and close the lid between tosses. Cook until tender with charred edges; 10–14 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the vegetables to a clean bowl and toss with red wine vinegar.",
+      "amounts": ["2 tsp red wine vinegar"]
+    },
+    {
+      "text": "Move the basket off the grill and sear the sausages over direct heat with the lid open, turning to brown all over; 2–4 minutes. If they brown early, finish over indirect heat with the lid closed. Check that each center reaches 160°F before removing the sausages, then transfer with clean tongs to a clean plate.",
+      "amounts": null
+    },
+    {
+      "text": "Set the split rolls cut sides down on a clean section of grate over direct heat. Toast with the lid open until crisp at the edges; 30–60 seconds.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, tuck the sausages, peppers and onion into the rolls and spoon the white bean salad alongside.",
+      "amounts": null
+    }
+  ]
+}

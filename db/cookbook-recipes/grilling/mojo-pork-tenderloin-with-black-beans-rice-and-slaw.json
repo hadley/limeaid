@@ -1,0 +1,92 @@
+{
+  "slug": "mojo-pork-tenderloin-with-black-beans-rice-and-slaw",
+  "name": "Mojo pork tenderloin with black beans, rice and slaw",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": ["pork"],
+  "total_time_minutes": 50,
+  "ingredients": [
+    { "name": "basmati rice", "quantity": 0.5, "unit": "cup", "display": "½ cup basmati rice" },
+    { "name": "orange", "quantity": 1, "unit": "each", "display": "1 orange" },
+    { "name": "limes", "quantity": 3, "unit": "each", "display": "3 limes" },
+    { "name": "garlic", "quantity": 3, "unit": "clove", "display": "3 cloves garlic" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra virgin olive oil" },
+    { "name": "dried oregano", "quantity": null, "unit": null, "display": "dried oregano" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "pork tenderloin", "quantity": 1, "unit": "lb", "display": "1 lb pork tenderloin" },
+    { "name": "red cabbage", "quantity": 1, "unit": "head", "display": "1 small head red cabbage" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch cilantro" },
+    { "name": "black beans", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) black beans" }
+  ],
+  "instructions": [
+    {
+      "text": "Outdoors, set a charcoal chimney on the grill's charcoal grate and light it. Let the top coals ash at the edges; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, bring the rice, water and salt to a boil in a small saucepan. Cover with a tight-fitting lid, reduce the heat to low and cook until the water is absorbed; 15–18 minutes. Take it off the heat and let it stand, covered, until needed.",
+      "amounts": ["½ cup basmati rice", "½ cup water", "⅛ tsp salt"]
+    },
+    {
+      "text": "Juice the orange and some of the limes into a bowl. Grate in the garlic, then whisk in the oil, oregano, cumin and salt to make the mojo.",
+      "amounts": ["1 orange", "2 limes", "2 cloves garlic", "2 Tbsp extra virgin olive oil", "1 tsp dried oregano", "½ tsp ground cumin", "¾ tsp salt"]
+    },
+    {
+      "text": "Pour half the mojo into a clean serving bowl before the pork comes out. Cover and set it aside to spoon over the cooked meat.",
+      "amounts": null
+    },
+    {
+      "text": "Pat the tenderloin dry, trim off the silver skin and turn the meat in the remaining mojo in a separate dish. Cover and refrigerate for 15–20 minutes while you make the sides. Wash your hands and the board and knife before using them again.",
+      "amounts": ["1 lb pork tenderloin"]
+    },
+    {
+      "text": "Thinly slice the cabbage and chop the cilantro leaves. Put them together in a bowl.",
+      "amounts": ["6 oz red cabbage", "2 Tbsp cilantro leaves"]
+    },
+    {
+      "text": "Juice the remaining lime over the cabbage and toss with oil and salt. Let the slaw sit while the pork grills.",
+      "amounts": ["1 lime", "1 tsp extra virgin olive oil", "¼ tsp salt"]
+    },
+    {
+      "text": "Drain and rinse the beans.",
+      "amounts": ["1 can (15 oz) black beans"]
+    },
+    {
+      "text": "Put the beans in a saucepan with water, cumin, oil and salt. Grate in the remaining garlic and simmer until the beans are hot and the liquid has mostly evaporated; 5–7 minutes. Cover and take off the heat.",
+      "amounts": ["¼ cup water", "¼ tsp ground cumin", "1 tsp extra virgin olive oil", "¼ tsp salt", "1 clove garlic"]
+    },
+    {
+      "text": "Bank the lit coals to one side for direct heat and leave the other side empty for indirect heat. Fit the grate and preheat with the lid closed to about 400–425°F; about 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Lift the pork from the marinade and blot the surface dry so it sears rather than steams. Discard the used marinade and paper towels, then wash your hands.",
+      "amounts": null
+    },
+    {
+      "text": "Sear the tenderloin over direct heat with the lid open, turning every couple of minutes to brown all sides; 6–8 minutes total.",
+      "amounts": null
+    },
+    {
+      "text": "Move the tenderloin over indirect heat and close the lid. Cook until an instant-read thermometer reads 145°F in the thickest part before removing the pork from the grill; 10–16 minutes more.",
+      "amounts": null
+    },
+    {
+      "text": "Use clean tongs to transfer the pork to a clean board and rest it for at least 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "While the pork rests, fluff the rice and fold in the warm beans.",
+      "amounts": null
+    },
+    {
+      "text": "Slice the rested pork across the grain.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, spoon the beans and rice onto plates. Add the sliced pork and slaw, then spoon the reserved mojo over the pork.",
+      "amounts": null
+    }
+  ]
+}

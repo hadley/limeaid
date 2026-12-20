@@ -1,0 +1,89 @@
+{
+  "slug": "grilled-fish-tacos-with-black-beans-and-avocado-lime-slaw",
+  "name": "Grilled fish tacos with black beans and avocado-lime slaw",
+  "source": "Inspired by AmazingRibs, The Ultimate Fish Tacos Are Grilled: https://amazingribs.com/tested-recipes/seafood-recipes/ultimate-fish-tacos-are-grilled/",
+  "servings": 2,
+  "proteins": ["seafood"],
+  "total_time_minutes": 40,
+  "ingredients": [
+    { "name": "cod fillet", "quantity": 0.75, "unit": "lb", "display": "¾ lb skinless cod fillet" },
+    { "name": "small corn tortillas", "quantity": 6, "unit": "each", "display": "6 small corn tortillas" },
+    { "name": "black beans", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) black beans" },
+    { "name": "red cabbage", "quantity": 0.5, "unit": "head", "display": "½ head red cabbage" },
+    { "name": "avocado", "quantity": 1, "unit": "each", "display": "1 avocado" },
+    { "name": "lime", "quantity": 1, "unit": "each", "display": "1 lime" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch cilantro" },
+    { "name": "plain greek yogurt", "quantity": 2, "unit": "tbsp", "display": "2 Tbsp plain Greek yogurt" },
+    { "name": "garlic", "quantity": 1, "unit": "clove", "display": "1 clove garlic" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "chipotle chile powder", "quantity": null, "unit": null, "display": "chipotle chile powder" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" }
+  ],
+  "instructions": [
+    {
+      "text": "Light a chimney of charcoal on the charcoal grate of an outdoor grill, clear of structures and overhangs. Let the coals catch until the top ones start to ash over; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "While the coals light, drain and rinse the black beans in a sieve.",
+      "amounts": ["1 can (15 oz) black beans"]
+    },
+    {
+      "text": "Peel and finely chop the garlic.",
+      "amounts": ["1 clove garlic"]
+    },
+    {
+      "text": "Heat oil in a small saucepan over medium heat. Stir in the garlic and cumin and cook until fragrant; about 30 seconds.",
+      "amounts": ["2 tsp neutral vegetable oil", "½ tsp ground cumin"]
+    },
+    {
+      "text": "Add the beans, water and salt. Simmer over medium-low heat, stirring occasionally while you prep the slaw, until the beans are hot and most of the water has cooked away; 6–8 minutes. Take off the heat and cover to keep warm.",
+      "amounts": ["¼ cup water", "¼ tsp salt"]
+    },
+    {
+      "text": "Finely shred the cabbage and chop the cilantro leaves and tender stems. Put them together in a bowl.",
+      "amounts": ["2 cups shredded red cabbage", "¼ cup chopped cilantro"]
+    },
+    {
+      "text": "Cut the lime in half. Squeeze one half into a medium bowl and cut the other half into wedges for serving.",
+      "amounts": ["1 lime"]
+    },
+    {
+      "text": "Scoop the avocado flesh into the bowl with the lime juice. Add the yogurt and salt and mash until mostly smooth.",
+      "amounts": ["1 avocado", "2 Tbsp plain Greek yogurt", "¼ tsp salt"]
+    },
+    {
+      "text": "Toss the cabbage and cilantro with the avocado dressing until evenly coated. Cover and refrigerate until serving.",
+      "amounts": null
+    },
+    {
+      "text": "Bank the lit coals on one side of the grill for direct heat and leave the other side empty for indirect heat. Set the cooking grate in place, open the vents and close the lid. Heat to 400–450°F at the lid; 5–10 minutes. Scrub the grate clean.",
+      "amounts": null
+    },
+    {
+      "text": "While the grill heats, cut the cod into even portions on a separate board and pat dry. Rub with oil, chipotle chile powder and salt. Leave on a separate tray, then wash your hands and clean the board and knife.",
+      "amounts": ["¾ lb skinless cod fillet", "1 Tbsp neutral vegetable oil", "¼ tsp chipotle chile powder", "¼ tsp salt"]
+    },
+    {
+      "text": "Warm the tortillas over direct heat with the lid open until pliable and lightly toasted; 15–30 seconds per side. Stack them in a clean towel to keep warm.",
+      "amounts": ["6 small corn tortillas"]
+    },
+    {
+      "text": "Lay the cod over direct heat and close the lid. Grill until it releases with a gentle nudge from a thin spatula; 3–4 minutes. Flip and grill with the lid closed until lightly marked on the second side; 2–3 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Check each piece with an instant-read thermometer inserted sideways into the thickest part. If it is below 145°F, slide it to indirect heat and close the lid until it reaches 145°F; 1–4 minutes more. Lift the fish onto a clean plate with a clean spatula.",
+      "amounts": null
+    },
+    {
+      "text": "Flake the cooked fish into large pieces with a fork.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, fill the warm tortillas with the cod and avocado-lime slaw. Serve with the warm black beans and lime wedges.",
+      "amounts": null
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "miso-ginger-flank-steak",
+  "name": "Miso ginger flank steak with jasmine rice and bok choy",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": ["beef"],
+  "total_time_minutes": 40,
+  "ingredients": [
+    { "name": "flank steak", "quantity": 0.75, "unit": "lb", "display": "¾ lb flank steak" },
+    { "name": "jasmine rice", "quantity": 0.75, "unit": "cup", "display": "¾ cup jasmine rice" },
+    { "name": "baby bok choy", "quantity": 12, "unit": "oz", "display": "12 oz baby bok choy" },
+    { "name": "ginger root", "quantity": 1, "unit": "inch", "display": "1 inch ginger root" },
+    { "name": "white miso", "quantity": 1, "unit": "pkg", "display": "1 package white miso" },
+    { "name": "honey", "quantity": null, "unit": null, "display": "honey" },
+    { "name": "rice vinegar", "quantity": null, "unit": null, "display": "rice vinegar" },
+    { "name": "soy sauce", "quantity": null, "unit": null, "display": "soy sauce" },
+    { "name": "toasted sesame oil", "quantity": null, "unit": null, "display": "toasted sesame oil" },
+    { "name": "sesame seeds", "quantity": null, "unit": null, "display": "sesame seeds" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" }
+  ],
+  "instructions": [
+    {
+      "text": "Light a chimney of charcoal outdoors on the grill’s charcoal grate. Let the coals heat until the top ones have patches of gray ash; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Rinse and drain the rice well. Put it in a small pot with the water and bring to a boil. Cover tightly, reduce the heat to low and cook until the water is absorbed; 12–15 minutes.",
+      "amounts": ["¾ cup jasmine rice", "¾ cup water"]
+    },
+    {
+      "text": "While the rice cooks, grate the ginger into a small bowl. Whisk in the miso, honey, rice vinegar, sesame oil and warm water until smooth.",
+      "amounts": ["2 tsp grated ginger root", "1 Tbsp white miso", "2 tsp honey", "1 Tbsp rice vinegar", "1 tsp toasted sesame oil", "1 Tbsp warm water"]
+    },
+    {
+      "text": "Pour half the miso mixture into a separate bowl for glazing. Set the other half aside as a clean serving sauce, away from the raw meat.",
+      "amounts": null
+    },
+    {
+      "text": "Halve the bok choy lengthwise, keeping the stems attached. Rinse between the leaves, pat dry and toss with the oil in a bowl.",
+      "amounts": ["12 oz baby bok choy", "2 tsp neutral vegetable oil"]
+    },
+    {
+      "text": "Mix the soy sauce and remaining sesame oil in a small bowl for the grilled bok choy.",
+      "amounts": ["1 tsp soy sauce", "1 tsp toasted sesame oil"]
+    },
+    {
+      "text": "Pat the steak dry on a raw-meat plate. Rub it with oil and salt, then wash your hands.",
+      "amounts": ["¾ lb flank steak", "1 tsp neutral vegetable oil", "¼ tsp salt"]
+    },
+    {
+      "text": "Take the rice off the heat and let it stand, covered, for at least 10 minutes. Keep it covered until serving.",
+      "amounts": null
+    },
+    {
+      "text": "Bank the ready coals on one side for direct heat and leave the other side empty for indirect heat. Set the cooking grate in place, open the vents and preheat with the lid closed for 5 minutes. Scrape the grate clean.",
+      "amounts": null
+    },
+    {
+      "text": "Sear the steak over direct heat with the lid open until browned; about 3 minutes per side. Move it to indirect heat, leaving a clean section in both zones for the bok choy. Close the lid and check after 2–5 minutes. Continue cooking as needed until an instant-read thermometer in the thickest part reads about 140°F.",
+      "amounts": null
+    },
+    {
+      "text": "Spoon the grilling glaze onto both sides of the steak and spread it with a clean brush without dipping the brush into either bowl. Close the lid and finish over indirect heat until the glaze sets; about 1–2 minutes more. Make sure the thickest part reaches 145°F before taking the steak off the grill. Discard any leftover grilling glaze.",
+      "amounts": null
+    },
+    {
+      "text": "Use clean tongs to transfer the steak to a clean board and rest it for at least 3 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "While the steak rests, use clean tongs to grill the bok choy cut side down on the clean section over direct heat, lid open, until charred in spots; 2–3 minutes. Move it to the clean section over indirect heat and close the lid until the stems are crisp-tender; 2–4 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the bok choy to a platter and drizzle with the soy and sesame oil mixture. Scatter the sesame seeds over the top.",
+      "amounts": ["1 tsp sesame seeds"]
+    },
+    {
+      "text": "Fluff the rice and thinly slice the rested steak across the grain.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide the rice, bok choy and steak between plates. Spoon the reserved serving sauce over the steak.",
+      "amounts": null
+    }
+  ]
+}

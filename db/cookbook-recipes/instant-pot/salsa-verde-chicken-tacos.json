@@ -1,0 +1,78 @@
+{
+  "slug": "salsa-verde-chicken-tacos",
+  "name": "Salsa Verde Chicken Tacos (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Salsa Verde Chicken, Sarah DiGregorio. https://cooking.nytimes.com/recipes/1020670-pressure-cooker-salsa-verde-chicken",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "boneless skinless chicken thighs", "quantity": 0.75, "unit": "lb", "display": "¾ lb chicken thighs, boneless skinless" },
+    { "name": "salsa verde", "quantity": 1, "unit": "jar (16 oz)", "display": "1 jar (16 oz) salsa verde" },
+    { "name": "diced green chiles", "quantity": 1, "unit": "can (4 oz)", "display": "1 can (4 oz) mild diced green chiles" },
+    { "name": "garlic", "quantity": 4, "unit": "clove", "display": "4 cloves garlic" },
+    { "name": "jalapeño pepper", "quantity": 1, "unit": "each", "display": "1 jalapeño" },
+    { "name": "garlic powder", "quantity": null, "unit": null, "display": "garlic powder" },
+    { "name": "onion powder", "quantity": null, "unit": null, "display": "onion powder" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "green onions (scallions)", "quantity": 2, "unit": "each", "display": "2 spring onions" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch cilantro" },
+    { "name": "lime", "quantity": 1, "unit": "each", "display": "1 lime" },
+    { "name": "avocado", "quantity": 1, "unit": "each", "display": "1 avocado" },
+    { "name": "small corn tortillas", "quantity": 6, "unit": "each", "display": "6 small corn tortillas" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" }
+  ],
+  "instructions": [
+    {
+      "text": "Peel and finely chop the garlic. Stem, seed and finely dice the jalapeño.",
+      "amounts": ["4 cloves garlic", "½ jalapeño"]
+    },
+    {
+      "text": "Place the chicken, salsa verde, green chiles with their liquid, garlic, jalapeño, garlic powder, onion powder, cumin and water in the Instant Pot. Stir to combine, then scrape the bottom so nothing is stuck. Don't add salt yet, as jarred salsa is often salty.",
+      "amounts": ["¾ lb chicken thighs", "¾ cup salsa verde", "1 can (4 oz) green chiles", "½ tsp garlic powder", "½ tsp onion powder", "½ tsp ground cumin", "¼ cup water"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 8 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, thinly slice the spring onions and finely chop the cilantro leaves and tender stems. Place them together in a bowl.",
+      "amounts": ["2 spring onions", "½ cup cilantro"]
+    },
+    {
+      "text": "Halve the lime. Cut the other half into wedges for serving.",
+      "amounts": ["1 lime"]
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 10 minutes, then quick release the remaining pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Using a slotted spoon, transfer the chicken to a cutting board.",
+      "amounts": null
+    },
+    {
+      "text": "Select Sauté and simmer the sauce, stirring occasionally, until slightly thickened; about 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "While the sauce simmers, shred the chicken with two forks.",
+      "amounts": null
+    },
+    {
+      "text": "Turn off the pot. Return the chicken to the sauce, then stir in the spring onions and cilantro. Season to taste with salt and the juice of half the lime.",
+      "amounts": ["juice of ½ lime"]
+    },
+    {
+      "text": "Halve, pit and dice the avocado.",
+      "amounts": ["1 avocado"]
+    },
+    {
+      "text": "Heat a dry frying pan over medium-high heat. Warm the tortillas one at a time until soft and lightly spotted; about 30 seconds per side. Wrap in a clean towel to keep warm.",
+      "amounts": ["6 small corn tortillas"]
+    },
+    {
+      "text": "To serve, fill the tortillas with the chicken using a slotted spoon, and top with the avocado. Serve with the lime wedges.",
+      "amounts": null
+    }
+  ]
+}

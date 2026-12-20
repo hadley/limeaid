@@ -1,0 +1,64 @@
+{
+  "slug": "khichdi",
+  "name": "Khichdi (Instant Pot)",
+  "source": "NYT Cooking: Instant Pot Khichdi, Samantha Seneviratne. https://cooking.nytimes.com/recipes/1022005-instant-pot-khichdi",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 40,
+  "ingredients": [
+    { "name": "yellow moong dal", "quantity": 0.25, "unit": "cup", "display": "¼ cup petite yellow moong dal" },
+    { "name": "basmati rice", "quantity": 0.25, "unit": "cup", "display": "¼ cup long-grain white rice" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 small yellow onion" },
+    { "name": "ginger root", "quantity": 1, "unit": "inch", "display": "1 inch ginger" },
+    { "name": "tomatoes", "quantity": 1, "unit": "each", "display": "1 small plum tomato" },
+    { "name": "unsalted butter", "quantity": null, "unit": null, "display": "ghee or unsalted butter" },
+    { "name": "cumin seeds", "quantity": null, "unit": null, "display": "cumin seeds" },
+    { "name": "ground coriander", "quantity": null, "unit": null, "display": "ground coriander" },
+    { "name": "ground turmeric", "quantity": null, "unit": null, "display": "ground turmeric" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "plain greek yogurt", "quantity": 1, "unit": "cup", "display": "1 cup plain yogurt" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch cilantro" }
+  ],
+  "instructions": [
+    {
+      "text": "In a medium bowl, combine the dal and rice and cover with water. Set aside to soak while you cook the aromatics.",
+      "amounts": ["¼ cup petite yellow moong dal", "¼ cup long-grain white rice"]
+    },
+    {
+      "text": "Finely chop half the onion. Peel and finely chop the ginger. Place them together in a bowl with the cumin seeds, coriander and turmeric.",
+      "amounts": ["½ small yellow onion", "1½ tsp chopped ginger", "¾ tsp cumin seeds", "½ tsp ground coriander", "¼ tsp ground turmeric"]
+    },
+    {
+      "text": "Chop the tomato.",
+      "amounts": ["1 small plum tomato"]
+    },
+    {
+      "text": "Select Sauté and melt the ghee in the Instant Pot. Add the onion mixture and cook, stirring often, until the onion is translucent; about 5 minutes.",
+      "amounts": ["1 Tbsp ghee or unsalted butter"]
+    },
+    {
+      "text": "Add the tomato and cook, stirring occasionally, until softened; about 4 minutes. Season with salt.",
+      "amounts": ["1 tsp salt"]
+    },
+    {
+      "text": "Drain the dal and rice and add them to the pot with the water. Scrape the bottom of the pot so nothing is stuck. Turn off Sauté.",
+      "amounts": ["2 cups water"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on Low for 15 minutes. The pot takes about 8 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, chop the cilantro and melt a little more ghee for drizzling.",
+      "amounts": ["2 Tbsp cilantro", "1 Tbsp ghee or unsalted butter"]
+    },
+    {
+      "text": "When the cooking time ends, quick release the pressure. Stir and season to taste with salt.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide the khichdi between bowls, drizzle with the melted ghee and top with yogurt and cilantro.",
+      "amounts": ["¼ cup plain yogurt"]
+    }
+  ]
+}

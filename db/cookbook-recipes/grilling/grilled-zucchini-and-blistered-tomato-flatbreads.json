@@ -1,0 +1,75 @@
+{
+  "slug": "grilled-zucchini-and-blistered-tomato-flatbreads",
+  "name": "Grilled zucchini and blistered tomato flatbreads",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 40,
+  "ingredients": [
+    { "name": "zucchini squash", "quantity": 1, "unit": "each", "display": "1 medium zucchini squash" },
+    { "name": "grape tomatoes", "quantity": 0.5, "unit": "pint", "display": "½ pint grape tomatoes" },
+    { "name": "flatbreads or naan", "quantity": 2, "unit": "each", "display": "2 flatbreads or naan" },
+    { "name": "cannellini (white kidney) beans", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) cannellini beans" },
+    { "name": "baby arugula", "quantity": 2, "unit": "oz", "display": "2 oz baby arugula" },
+    { "name": "fresh basil", "quantity": 1, "unit": "bunch", "display": "1 bunch fresh basil" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "garlic", "quantity": null, "unit": null, "display": "garlic" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra virgin olive oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" }
+  ],
+  "instructions": [
+    {
+      "text": "Light a chimney about two-thirds full of charcoal outdoors on the grill’s charcoal grate. Let the top coals start to ash over; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Slice the zucchini lengthwise into ¼-inch planks. Brush both sides with oil and season with salt and pepper.",
+      "amounts": ["1 medium zucchini squash", "2 tsp extra virgin olive oil", "¼ tsp salt", "⅛ tsp black pepper"]
+    },
+    {
+      "text": "Toss the tomatoes with oil and salt in a separate bowl.",
+      "amounts": ["½ pint grape tomatoes", "1 tsp extra virgin olive oil", "⅛ tsp salt"]
+    },
+    {
+      "text": "Drain and rinse the cannellini beans. Zest and juice the lemon, keeping a little juice aside for the arugula.",
+      "amounts": ["1 can (15 oz) cannellini beans", "1 lemon"]
+    },
+    {
+      "text": "Grate the garlic and mash it with the beans, lemon zest, most of the juice, oil and salt. Stir in enough water to make a thick, spreadable paste.",
+      "amounts": ["1 small clove garlic", "1 Tbsp extra virgin olive oil", "¼ tsp salt", "1–2 Tbsp water"]
+    },
+    {
+      "text": "Tear the basil and put it in a bowl with the arugula. Keep the dressing separate until serving.",
+      "amounts": ["¼ cup fresh basil leaves", "2 oz baby arugula"]
+    },
+    {
+      "text": "Bank the hot coals on one side, leaving the other side empty for indirect heat. Put the cooking grate in place, cover with the vents open and preheat to 400–450°F on the grill thermometer; about 5 minutes. Scrape the grate clean.",
+      "amounts": null
+    },
+    {
+      "text": "Grill the zucchini over direct heat until marked and pliable; 2–3 minutes per side. Transfer to a board and slice into short strips.",
+      "amounts": null
+    },
+    {
+      "text": "Grill the tomatoes in a basket directly over the coals, shaking occasionally, until split and juicy; 4–6 minutes. Lift them out with a slotted spoon so excess juice doesn’t soak the bread.",
+      "amounts": null
+    },
+    {
+      "text": "Toast one side of each flatbread over direct heat until just beginning to brown; 30–60 seconds.",
+      "amounts": ["2 flatbreads or naan"]
+    },
+    {
+      "text": "Spread the toasted sides with the bean spread and top with the grilled zucchini and tomatoes. Return to the indirect side, cover and cook until the bottoms crisp and the spread is hot; 3–5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Toss the arugula and basil with the reserved lemon juice, oil and a pinch of salt.",
+      "amounts": ["1 tsp extra virgin olive oil", "1 pinch salt"]
+    },
+    {
+      "text": "To serve, slide the flatbreads onto plates and pile the dressed arugula and basil on top.",
+      "amounts": null
+    }
+  ]
+}

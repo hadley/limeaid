@@ -1,0 +1,80 @@
+{
+  "slug": "ancho-lime-chicken",
+  "name": "Ancho-lime chicken with charred corn, black beans and slaw",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "boneless skinless chicken thighs", "quantity": 0.75, "unit": "lb", "display": "¾ lb boneless skinless chicken thighs" },
+    { "name": "ancho chile powder", "quantity": null, "unit": null, "display": "ancho chile powder" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra virgin olive oil" },
+    { "name": "limes", "quantity": 2, "unit": "each", "display": "2 limes" },
+    { "name": "honey", "quantity": null, "unit": null, "display": "honey" },
+    { "name": "napa cabbage", "quantity": 0.5, "unit": "head", "display": "½ head Napa cabbage" },
+    { "name": "carrot", "quantity": 1, "unit": "each", "display": "1 carrot" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch cilantro" },
+    { "name": "corn", "quantity": 2, "unit": "ear", "display": "2 ears corn" },
+    { "name": "black beans", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) black beans" }
+  ],
+  "instructions": [
+    {
+      "text": "Outdoors, fill a charcoal chimney about three-quarters full. Set it on the grill’s charcoal grate and light it, keeping the grill clear of anything that can burn.",
+      "amounts": null
+    },
+    {
+      "text": "Juice the limes into a small bowl. In a large bowl, whisk some of the lime juice with olive oil, honey and salt for the slaw.",
+      "amounts": ["2 limes", "1½ Tbsp juice from limes", "1 Tbsp extra virgin olive oil", "1 tsp honey", "¼ tsp salt"]
+    },
+    {
+      "text": "Thinly slice the cabbage, grate the carrot and chop the cilantro. Toss the cabbage, carrot and half the cilantro with the slaw dressing. Refrigerate until serving.",
+      "amounts": ["3 cups shredded Napa cabbage", "1 carrot", "¼ cup cilantro leaves"]
+    },
+    {
+      "text": "Husk the corn, pull off the silks and rub the ears with olive oil.",
+      "amounts": ["2 ears corn", "1 tsp extra virgin olive oil"]
+    },
+    {
+      "text": "Drain and rinse the black beans. Put them in a medium bowl with the rest of the chopped cilantro, some lime juice and salt.",
+      "amounts": ["1 can (15 oz) black beans", "1 Tbsp juice from limes", "¼ tsp salt"]
+    },
+    {
+      "text": "Mix the ancho chile powder, cumin, salt and olive oil into a thin paste on a rimmed tray.",
+      "amounts": ["2 tsp ancho chile powder", "½ tsp ground cumin", "½ tsp salt", "2 tsp extra virgin olive oil"]
+    },
+    {
+      "text": "Pat the chicken dry and rub it with the ancho paste. Wash your hands and wash and sanitize any tools that touched the raw chicken.",
+      "amounts": ["¾ lb boneless skinless chicken thighs"]
+    },
+    {
+      "text": "When the top coals are lightly ashed over, about 15–20 minutes, bank all the coals on one side to make direct and indirect zones. Set the cooking grate in place, close the lid with the vent over the empty side, and adjust the vents to hold 375–425°F. Clean the hot grate.",
+      "amounts": null
+    },
+    {
+      "text": "Unfold the thighs over indirect heat and close the lid. Set a timer for 10 minutes and start grilling the corn while the chicken cooks.",
+      "amounts": null
+    },
+    {
+      "text": "During the indirect cook, grill the corn over direct heat using separate vegetable tongs, turning to char all sides; 8–10 minutes total. Close the lid between turns. Transfer the corn to a clean cutting board.",
+      "amounts": null
+    },
+    {
+      "text": "After about 10–14 minutes of indirect cooking, check the chicken with a thermometer. Once the thickest parts reach about 160°F, move it over direct heat. Sear with the lid open, turning once, until browned; 1–2 minutes per side. If it browns early, finish over indirect heat with the lid closed. Check that the thickest parts reach 175–185°F before removing the chicken.",
+      "amounts": null
+    },
+    {
+      "text": "Use clean tongs to transfer the chicken to a clean plate. Drizzle it with the remaining lime juice and let it rest for 5 minutes.",
+      "amounts": ["1 Tbsp juice from limes"]
+    },
+    {
+      "text": "While the chicken rests, slice the kernels off the cobs and toss them with the beans.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide the corn and beans and the slaw between plates and top with the chicken.",
+      "amounts": null
+    }
+  ]
+}

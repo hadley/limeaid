@@ -1,0 +1,92 @@
+{
+  "slug": "beef-pho",
+  "name": "Beef Pho (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Beef Pho, Kim Severson. https://cooking.nytimes.com/recipes/1017521-pressure-cooker-beef-pho",
+  "servings": 2,
+  "proteins": ["beef"],
+  "total_time_minutes": 85,
+  "ingredients": [
+    { "name": "beef soup bones", "quantity": 1.5, "unit": "lb", "display": "1½ lb beef knuckle, marrow or other soup bones" },
+    { "name": "boneless beef chuck roast", "quantity": 0.5, "unit": "lb", "display": "½ lb boneless beef brisket or chuck, in one piece" },
+    { "name": "gala apple", "quantity": 1, "unit": "each", "display": "1 small Fuji or Gala apple" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 medium yellow onion" },
+    { "name": "ginger root", "quantity": 2, "unit": "inch", "display": "2 inch piece fresh ginger (1 oz)" },
+    { "name": "star anise", "quantity": 1, "unit": "each", "display": "1 piece star anise" },
+    { "name": "cinnamon stick", "quantity": 1, "unit": "each", "display": "1 cinnamon stick" },
+    { "name": "whole cloves", "quantity": null, "unit": null, "display": "whole cloves" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "fine sea salt" },
+    { "name": "fish sauce", "quantity": null, "unit": null, "display": "fish sauce" },
+    { "name": "sugar", "quantity": null, "unit": null, "display": "sugar" },
+    { "name": "flat rice (pad thai) noodles", "quantity": 6, "unit": "oz", "display": "6 oz dried narrow rice sticks or pad Thai-style noodles" },
+    { "name": "green onions (scallions)", "quantity": 1, "unit": "each", "display": "1 green onion" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 small bunch cilantro" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "lime", "quantity": 1, "unit": "each", "display": "1 lime (optional)" }
+  ],
+  "instructions": [
+    {
+      "text": "Rinse the bones and the boneless beef.",
+      "amounts": ["1½ lb soup bones", "½ lb beef brisket or chuck"]
+    },
+    {
+      "text": "Peel the apple and cut it into chunks. Halve the onion; cut one half into thick slices and thinly slice the remaining quarter for serving. Keep the thin slices in a bowl of water.",
+      "amounts": ["¼ apple", "½ yellow onion", "¼ yellow onion"]
+    },
+    {
+      "text": "Peel the ginger, halve it lengthwise, cut it into chunks and smash each piece with the side of a knife.",
+      "amounts": ["2 inch piece ginger"]
+    },
+    {
+      "text": "Put the star anise, cinnamon and cloves in the Instant Pot. Select Sauté on Medium and toast, stirring frequently, until fragrant; 2–3 minutes.",
+      "amounts": ["1 piece star anise", "1 cinnamon stick", "2 whole cloves"]
+    },
+    {
+      "text": "Add the thick-sliced onion and the ginger and cook, stirring, for 1–2 minutes. A little browning is fine.",
+      "amounts": null
+    },
+    {
+      "text": "Add the water, then the bones, boneless beef, apple and salt. Turn off Sauté.",
+      "amounts": ["5 cups water", "1¼ tsp fine sea salt"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 30 minutes. The pot takes about 12 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, place the noodles in a bowl and cover with hot tap water. Soak until pliable and opaque; 15–20 minutes. Drain and rinse.",
+      "amounts": ["6 oz rice noodles"]
+    },
+    {
+      "text": "Thinly slice the green onion. Chop the cilantro. Cut the lime into wedges, if using.",
+      "amounts": ["1 green onion", "2 Tbsp cilantro leaves", "1 lime"]
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 15 minutes, then release any remaining pressure manually.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the boneless beef to a cutting board. Strain the broth through a fine mesh strainer into a pot and discard the solids.",
+      "amounts": null
+    },
+    {
+      "text": "Skim off all but about 1 Tbsp of the fat from the broth. Season with the fish sauce, a pinch of sugar and more salt to taste, so the broth is intense, slightly salty and slightly sweet. Bring to a simmer over medium heat.",
+      "amounts": ["2 tsp fish sauce", "pinch sugar"]
+    },
+    {
+      "text": "Meanwhile, bring a pot of water to a rolling boil. Slice the cooked beef very thinly across the grain.",
+      "amounts": null
+    },
+    {
+      "text": "Dunk the noodles into the boiling water for 15–20 seconds. Drain and divide between 2 bowls.",
+      "amounts": null
+    },
+    {
+      "text": "Top the noodles with the sliced beef. Drain the sliced onion and mound it in the center. Scatter over the green onion and cilantro and finish with pepper.",
+      "amounts": ["¼ tsp black pepper"]
+    },
+    {
+      "text": "To serve, ladle about 2 cups of the boiling broth into each bowl. Serve with lime wedges, if using.",
+      "amounts": ["4 cups broth"]
+    }
+  ]
+}

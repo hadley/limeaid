@@ -1,0 +1,76 @@
+{
+  "slug": "lemongrass-chicken-with-rice-noodles",
+  "name": "Lemongrass chicken with rice noodles, cucumber and herbs",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "boneless skinless chicken thighs", "quantity": 0.75, "unit": "lb", "display": "¾ lb boneless skinless chicken thighs" },
+    { "name": "lemongrass", "quantity": 2, "unit": "stalk", "display": "2 stalks lemongrass" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 cloves garlic" },
+    { "name": "fish sauce", "quantity": null, "unit": null, "display": "fish sauce" },
+    { "name": "brown sugar", "quantity": null, "unit": null, "display": "brown sugar" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" },
+    { "name": "lime", "quantity": 1, "unit": "each", "display": "1 large lime" },
+    { "name": "flat rice (pad thai) noodles", "quantity": 5, "unit": "oz", "display": "5 oz flat rice noodles" },
+    { "name": "english cucumber", "quantity": 1, "unit": "each", "display": "1 English cucumber" },
+    { "name": "carrot", "quantity": 1, "unit": "each", "display": "1 carrot" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch cilantro" },
+    { "name": "fresh mint", "quantity": 1, "unit": "bunch", "display": "1 bunch fresh mint" }
+  ],
+  "instructions": [
+    {
+      "text": "Outdoors, fill a charcoal chimney about three-quarters full. Set it on the grill’s charcoal grate and light it, keeping the grill clear of anything that can burn.",
+      "amounts": null
+    },
+    {
+      "text": "Squeeze the lime. Whisk its juice with fish sauce, brown sugar and warm water until the sugar dissolves. Set this dressing away from the raw chicken.",
+      "amounts": ["1 large lime", "2 Tbsp juice from lime", "1 Tbsp fish sauce", "2 tsp brown sugar", "2 Tbsp warm water"]
+    },
+    {
+      "text": "Slice the cucumber into thin half-moons and cut the carrot into matchsticks. Put both in a bowl for serving.",
+      "amounts": ["1 English cucumber", "1 carrot"]
+    },
+    {
+      "text": "Pick the mint and cilantro leaves and tear any large ones. Set them aside together.",
+      "amounts": ["¼ cup fresh mint leaves", "¼ cup cilantro leaves"]
+    },
+    {
+      "text": "Strip off the tough outer layers of the lemongrass and finely mince only the tender pale bases. Mince the garlic and mix it with the lemongrass, fish sauce, brown sugar and oil on a rimmed tray.",
+      "amounts": ["2 stalks lemongrass", "2 cloves garlic", "1 Tbsp fish sauce", "1 tsp brown sugar", "2 tsp neutral vegetable oil"]
+    },
+    {
+      "text": "Pat the chicken dry and toss it with the lemongrass mixture. Wash your hands and wash and sanitize any tools that touched the raw chicken.",
+      "amounts": ["¾ lb boneless skinless chicken thighs"]
+    },
+    {
+      "text": "When the top coals are lightly ashed over, about 15–20 minutes, bank all the coals on one side to make direct and indirect zones. Set the cooking grate in place, close the lid with the vent over the empty side, and adjust the vents to hold 375–425°F. Clean the hot grate.",
+      "amounts": null
+    },
+    {
+      "text": "Unfold the chicken over indirect heat and close the lid. Set a timer for 10 minutes and cook the noodles in the meantime.",
+      "amounts": null
+    },
+    {
+      "text": "During the indirect cook, bring a pot of water to a boil. Add the rice noodles and cook until just tender, following the package timing.",
+      "amounts": ["5 oz flat rice noodles"]
+    },
+    {
+      "text": "Drain the noodles, rinse under cool water and drain well again. Toss with some dressing so they do not stick.",
+      "amounts": ["1 Tbsp lime–fish sauce dressing"]
+    },
+    {
+      "text": "After about 10–14 minutes of indirect cooking, check the chicken with a thermometer. Once the thickest parts reach about 165°F, sear over direct heat with the lid open until lightly charred; 1–2 minutes per side. If needed, move it back to indirect heat and close the lid to finish at 175–185°F.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the chicken with clean tongs to a clean board, rest for 5 minutes and slice across the grain.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide the noodles, vegetables, herbs and chicken between bowls. Spoon over the remaining lime dressing.",
+      "amounts": null
+    }
+  ]
+}

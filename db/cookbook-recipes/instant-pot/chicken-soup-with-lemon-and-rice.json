@@ -1,0 +1,82 @@
+{
+  "slug": "chicken-soup-with-lemon-and-rice",
+  "name": "Chicken Soup With Lemon and Rice (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Chicken Soup With Lemon and Rice, Sarah DiGregorio. https://cooking.nytimes.com/recipes/1020138-pressure-cooker-chicken-soup-with-lemon-and-rice",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 65,
+  "ingredients": [
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 small yellow onion" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 large cloves garlic" },
+    { "name": "fresh dill", "quantity": 1, "unit": "bunch", "display": "1 small bunch dill" },
+    { "name": "green onions (scallions)", "quantity": 1, "unit": "each", "display": "1 scallion (optional)" },
+    { "name": "lemons", "quantity": 1, "unit": "each", "display": "1 large lemon" },
+    { "name": "jasmine rice", "quantity": 0.5, "unit": "cup", "display": "½ cup white rice" },
+    { "name": "unsalted butter", "quantity": null, "unit": null, "display": "unsalted butter" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "boneless skinless chicken thighs", "quantity": 0.75, "unit": "lb", "display": "¾ lb boneless, skinless chicken thighs" },
+    { "name": "chicken or vegetable broth", "quantity": 2, "unit": "cup", "display": "2 cups chicken broth" },
+    { "name": "bay leaves", "quantity": 1, "unit": "each", "display": "1 bay leaf" },
+    { "name": "eggs", "quantity": 2, "unit": "each", "display": "2 large eggs (yolks only)" },
+    { "name": "sour cream", "quantity": 3, "unit": "Tbsp", "display": "3 Tbsp sour cream" }
+  ],
+  "instructions": [
+    {
+      "text": "Place the rice and water in a small pot with a tight-fitting lid. Bring to a boil, then cover, reduce the heat to low and cook until the water is absorbed; about 15 minutes. Remove from the heat and leave covered.",
+      "amounts": ["½ cup white rice", "½ cup water"]
+    },
+    {
+      "text": "Finely chop the onion. Peel and mince the garlic. Keep them in separate piles.",
+      "amounts": ["1 small yellow onion", "2 large cloves garlic"]
+    },
+    {
+      "text": "Chop the dill and thinly slice the scallion. Juice the lemon.",
+      "amounts": ["¼ cup dill", "1 scallion", "2–3 Tbsp lemon juice"]
+    },
+    {
+      "text": "Select Sauté on High and melt the butter in the Instant Pot. Add the onion and a pinch of salt and cook, stirring often, until softened and translucent; about 5 minutes.",
+      "amounts": ["2 tsp unsalted butter", "pinch salt"]
+    },
+    {
+      "text": "Add the garlic and cook, stirring, until fragrant; about 1 minute.",
+      "amounts": null
+    },
+    {
+      "text": "Add the chicken thighs and season with salt. Pour in the broth, add the bay leaf and season generously with pepper. Add a little extra salt only if the broth is low-sodium. Turn off Sauté.",
+      "amounts": ["¾ lb chicken thighs", "2 cups chicken broth", "1 bay leaf", "¼ tsp salt", "½ tsp black pepper"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 15 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, separate the eggs. Whisk the yolks, sour cream and lemon juice in a medium bowl until creamy. Save the whites for another use.",
+      "amounts": ["2 egg yolks", "3 Tbsp sour cream", "2–3 Tbsp lemon juice"]
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 10 minutes, then release the remaining pressure manually.",
+      "amounts": null
+    },
+    {
+      "text": "Remove the bay leaf and skim off any excess fat. Shred the chicken coarsely with two forks. Add the rice and select Sauté.",
+      "amounts": null
+    },
+    {
+      "text": "Dip a measuring cup into the hot broth. Whisking constantly, slowly drizzle about 1 cup of the broth into the egg mixture until smooth.",
+      "amounts": ["1 cup hot broth"]
+    },
+    {
+      "text": "Pour the egg mixture into the pot and simmer, whisking, until slightly thickened and the rice is warmed through; about 5 minutes. Don't let it boil hard. Turn off Sauté.",
+      "amounts": null
+    },
+    {
+      "text": "Stir in the dill, then taste and adjust with more lemon juice, salt and pepper.",
+      "amounts": ["¼ cup dill"]
+    },
+    {
+      "text": "To serve, ladle the soup into bowls and sprinkle with the scallion.",
+      "amounts": ["1 scallion"]
+    }
+  ]
+}

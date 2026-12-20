@@ -1,0 +1,62 @@
+{
+  "slug": "carrot-saffron-risotto",
+  "name": "Carrot-Saffron Risotto (Instant Pot)",
+  "source": "NYT Cooking: Instant Pot Carrot-Saffron Risotto, Samantha Seneviratne. https://cooking.nytimes.com/recipes/1021517-instant-pot-carrot-saffron-risotto",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 40,
+  "ingredients": [
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 small yellow onion" },
+    { "name": "carrots", "quantity": 1, "unit": "each", "display": "1 large carrot" },
+    { "name": "parmesan cheese", "quantity": 2, "unit": "oz", "display": "2 oz Parmesan" },
+    { "name": "unsalted butter", "quantity": 2, "unit": "Tbsp", "display": "2 Tbsp unsalted butter" },
+    { "name": "arborio rice", "quantity": 0.5, "unit": "cup", "display": "½ cup arborio rice" },
+    { "name": "white wine", "quantity": null, "unit": null, "display": "dry white wine" },
+    { "name": "chicken or vegetable broth", "quantity": 1, "unit": "cup", "display": "1 cup vegetable broth" },
+    { "name": "saffron threads", "quantity": null, "unit": null, "display": "saffron threads" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" }
+  ],
+  "instructions": [
+    {
+      "text": "Finely chop the onion. Peel the carrot and shred it on the large holes of a box grater. Place them together in a bowl.",
+      "amounts": ["½ small yellow onion", "1 large carrot"]
+    },
+    {
+      "text": "Grate the Parmesan and set it aside, along with extra for serving. Crush the saffron between your fingers.",
+      "amounts": ["½ cup grated Parmesan", "pinch saffron threads"]
+    },
+    {
+      "text": "Select Sauté and melt the butter in the Instant Pot. Add the onion and carrot and cook, stirring, until the onion is translucent and the carrot has begun to soften; about 5 minutes. Season with salt and pepper.",
+      "amounts": ["1 Tbsp unsalted butter", "¼ tsp salt"]
+    },
+    {
+      "text": "Stir in the rice and cook until lightly toasted; about 2 minutes.",
+      "amounts": ["½ cup arborio rice"]
+    },
+    {
+      "text": "Add the wine and cook, stirring and scraping up any stuck bits, until it has evaporated; about 2 minutes.",
+      "amounts": ["2 Tbsp dry white wine"]
+    },
+    {
+      "text": "Stir in the broth, water and saffron. Turn off Sauté.",
+      "amounts": ["1 cup vegetable broth", "¼ cup water", "pinch saffron threads"]
+    },
+    {
+      "text": "Lock the lid, set the valve to Sealing and cook on High Pressure for 5 minutes. The pot takes about 8 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "When the cooking time ends, immediately quick-release the pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Carefully open the lid and stir in the Parmesan and the remaining butter. Taste and season with salt and pepper.",
+      "amounts": ["½ cup grated Parmesan", "1 Tbsp unsalted butter"]
+    },
+    {
+      "text": "To serve, spoon the risotto into bowls and top with extra Parmesan.",
+      "amounts": ["2 Tbsp grated Parmesan"]
+    }
+  ]
+}

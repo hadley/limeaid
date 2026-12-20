@@ -1,0 +1,68 @@
+{
+  "slug": "chicken-tortellini-tomato-soup",
+  "name": "Chicken Tortellini Tomato Soup (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Chicken Tortellini Tomato Soup, Sarah DiGregorio. https://cooking.nytimes.com/recipes/1020482-pressure-cooker-chicken-tortellini-tomato-soup",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 55,
+  "ingredients": [
+    { "name": "tomato paste", "quantity": null, "unit": null, "display": "tomato paste" },
+    { "name": "chicken or vegetable broth", "quantity": 1.5, "unit": "cup", "display": "1½ cups chicken broth" },
+    { "name": "white wine", "quantity": null, "unit": null, "display": "dry white wine" },
+    { "name": "crushed tomatoes", "quantity": 1, "unit": "can (14 oz)", "display": "1 can (14 oz) crushed tomatoes" },
+    { "name": "balsamic vinegar", "quantity": null, "unit": null, "display": "balsamic vinegar" },
+    { "name": "garlic", "quantity": 3, "unit": "clove", "display": "3 cloves garlic" },
+    { "name": "dried oregano", "quantity": null, "unit": null, "display": "dried oregano" },
+    { "name": "onion powder", "quantity": null, "unit": null, "display": "onion powder" },
+    { "name": "crushed red pepper", "quantity": null, "unit": null, "display": "red pepper flakes" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "boneless skinless chicken thighs", "quantity": 0.75, "unit": "lb", "display": "¾ lb chicken thighs, boneless skinless" },
+    { "name": "baby spinach", "quantity": 2, "unit": "oz", "display": "2 oz baby spinach" },
+    { "name": "cheese tortellini", "quantity": 1, "unit": "package (9 oz)", "display": "1 package (9 oz) refrigerated cheese tortellini" },
+    { "name": "parmesan cheese", "quantity": 1, "unit": "oz", "display": "1 oz Parmesan" },
+    { "name": "fresh basil", "quantity": 1, "unit": "bunch", "display": "1 small bunch basil" }
+  ],
+  "instructions": [
+    {
+      "text": "Finely chop the garlic. Finely grate the Parmesan. Tear or shred the basil.",
+      "amounts": ["3 cloves garlic", "¼ cup grated Parmesan", "¼ cup basil leaves"]
+    },
+    {
+      "text": "In a small bowl, combine the garlic, oregano, onion powder, red pepper flakes and salt.",
+      "amounts": ["½ tsp dried oregano", "¾ tsp onion powder", "¼ tsp red pepper flakes", "¼ tsp salt"]
+    },
+    {
+      "text": "In the Instant Pot, whisk together the tomato paste, broth and wine until the paste dissolves. Stir in the balsamic vinegar and the spice mixture.",
+      "amounts": ["2 tsp tomato paste", "1½ cups chicken broth", "1½ Tbsp dry white wine", "1 tsp balsamic vinegar"]
+    },
+    {
+      "text": "Stir in the chicken, scraping the bottom of the pot. Spoon the crushed tomatoes on top without stirring, to avoid a burn warning.",
+      "amounts": ["¾ lb chicken thighs", "1 can (14 oz) crushed tomatoes"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 10 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 15 minutes, then quick release the remaining pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Select Sauté. Stir the soup well, then stir in the spinach until wilted.",
+      "amounts": ["2 oz baby spinach"]
+    },
+    {
+      "text": "Coarsely shred the chicken with two forks, pressing the pieces against the side of the pot to break them apart.",
+      "amounts": null
+    },
+    {
+      "text": "Stir in the tortellini and cook until al dente and warmed through; about 3 minutes. Season to taste with salt.",
+      "amounts": ["5 oz cheese tortellini"]
+    },
+    {
+      "text": "To serve, ladle the soup into bowls and top with Parmesan, basil and black pepper.",
+      "amounts": ["¼ cup grated Parmesan", "¼ cup basil", "black pepper"]
+    }
+  ]
+}

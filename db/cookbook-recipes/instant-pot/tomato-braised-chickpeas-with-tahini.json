@@ -1,0 +1,81 @@
+{
+  "slug": "tomato-braised-chickpeas-with-tahini",
+  "name": "Tomato-Braised Chickpeas With Tahini (Instant Pot)",
+  "source": "NYT Cooking: Instant Pot Tomato-Braised Chickpeas With Tahini, Melissa Clark. https://cooking.nytimes.com/recipes/1022660-instant-pot-tomato-braised-chickpeas-with-tahini",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 90,
+  "ingredients": [
+    { "name": "garbanzo beans (chickpeas)", "quantity": 0.75, "unit": "cup", "display": "¾ cup dried chickpeas" },
+    { "name": "red onion", "quantity": 1, "unit": "each", "display": "1 small red onion" },
+    { "name": "garlic", "quantity": 3, "unit": "clove", "display": "3 cloves garlic" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra-virgin olive oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "diced tomatoes", "quantity": 1, "unit": "can (14.5 oz)", "display": "1 can (14.5 oz) diced tomatoes" },
+    { "name": "ground cinnamon", "quantity": null, "unit": null, "display": "ground cinnamon" },
+    { "name": "bay leaves", "quantity": null, "unit": null, "display": "bay leaf" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "ground turmeric", "quantity": null, "unit": null, "display": "ground turmeric" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch cilantro, mint or parsley" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "tahini", "quantity": null, "unit": null, "display": "tahini" }
+  ],
+  "instructions": [
+    {
+      "text": "Rinse the chickpeas in a sieve and pick out any stones. There's no need to soak them.",
+      "amounts": ["¾ cup dried chickpeas"]
+    },
+    {
+      "text": "Thinly slice the onion. Peel and grate 2 cloves of the garlic.",
+      "amounts": ["1 small red onion", "2 cloves garlic"]
+    },
+    {
+      "text": "Select Sauté and heat the oil in the Instant Pot. Add the onion and a pinch of salt and cook, stirring often, until lightly golden; 10–12 minutes.",
+      "amounts": ["1 Tbsp extra-virgin olive oil"]
+    },
+    {
+      "text": "Stir in the grated garlic and cook until fragrant; about 1 minute.",
+      "amounts": null
+    },
+    {
+      "text": "Add the tomatoes with their juice, the cinnamon and bay leaf, scraping up any browned bits from the bottom of the pot. Simmer until slightly thickened; 2–3 minutes.",
+      "amounts": ["¾ cup diced tomatoes with juice", "¼ tsp ground cinnamon", "1 bay leaf"]
+    },
+    {
+      "text": "Stir in the chickpeas, cumin, turmeric, salt and water. The water should cover the chickpeas by about 1 inch; add a little more if needed. Turn off Sauté.",
+      "amounts": ["⅓ tsp ground cumin", "⅛ tsp ground turmeric", "¾ tsp salt", "1½ cups water"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 35 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, make the tahini sauce. Juice the lemon. Grate the remaining garlic into a small bowl and stir in the lemon juice and a pinch of salt.",
+      "amounts": ["1 clove garlic", "1 tsp lemon juice"]
+    },
+    {
+      "text": "Whisk in the tahini, then whisk in the oil a few drops at a time until emulsified. Whisk in enough ice water to make a thin, pourable sauce. Taste and add more lemon juice if needed.",
+      "amounts": ["2 Tbsp tahini", "2 Tbsp extra-virgin olive oil", "1–2 Tbsp ice water"]
+    },
+    {
+      "text": "Chop the herbs.",
+      "amounts": ["¼ cup cilantro, mint or parsley"]
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 20 minutes, then quick release the remaining pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Check that the chickpeas are creamy all the way through. If not, pressure cook on High for 5 minutes more with a quick release.",
+      "amounts": null
+    },
+    {
+      "text": "Discard the bay leaf. Stir in most of the herbs and season to taste with salt.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, ladle the chickpeas into bowls, drizzle generously with the tahini sauce and top with the remaining herbs.",
+      "amounts": null
+    }
+  ]
+}

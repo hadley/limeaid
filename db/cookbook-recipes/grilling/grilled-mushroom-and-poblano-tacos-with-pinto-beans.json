@@ -1,0 +1,77 @@
+{
+  "slug": "grilled-mushroom-and-poblano-tacos-with-pinto-beans",
+  "name": "Grilled mushroom and poblano tacos with pinto beans",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "cremini mushrooms", "quantity": 8, "unit": "oz", "display": "8 oz cremini mushrooms" },
+    { "name": "poblano pepper", "quantity": 2, "unit": "each", "display": "2 poblano peppers" },
+    { "name": "red onion", "quantity": 1, "unit": "each", "display": "1 small red onion" },
+    { "name": "pinto beans", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) pinto beans" },
+    { "name": "small corn tortillas", "quantity": 6, "unit": "each", "display": "6 small corn tortillas" },
+    { "name": "plain greek yogurt", "quantity": 0.25, "unit": "cup", "display": "¼ cup plain Greek yogurt" },
+    { "name": "limes", "quantity": 2, "unit": "each", "display": "2 limes" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch cilantro" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" },
+    { "name": "garlic", "quantity": null, "unit": null, "display": "garlic" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "smoked paprika", "quantity": null, "unit": null, "display": "smoked paprika" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" }
+  ],
+  "instructions": [
+    {
+      "text": "Light a chimney about two-thirds full of charcoal outdoors on the grill’s charcoal grate. Let the top coals start to ash over; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Trim and halve the mushrooms. Slice the onion into thick half-moons and put them together in a bowl.",
+      "amounts": ["8 oz cremini mushrooms", "1 small red onion"]
+    },
+    {
+      "text": "Toss the mushrooms and onion with oil, smoked paprika and salt.",
+      "amounts": ["1 Tbsp neutral vegetable oil", "½ tsp smoked paprika", "¼ tsp salt"]
+    },
+    {
+      "text": "Drain and rinse the beans. Mince the garlic and put it by the stove with the beans and cumin.",
+      "amounts": ["1 can (15 oz) pinto beans", "1 clove garlic", "½ tsp ground cumin"]
+    },
+    {
+      "text": "Juice one lime into the yogurt, stir in the salt and cut the other lime into wedges. Chop the cilantro for serving.",
+      "amounts": ["2 limes", "¼ cup plain Greek yogurt", "⅛ tsp salt", "¼ cup cilantro leaves"]
+    },
+    {
+      "text": "Bank the hot coals on one side, leaving the other side empty for indirect heat. Put the cooking grate in place, cover with the vents open and preheat to 400–450°F on the grill thermometer; about 5 minutes. Scrape the grate clean.",
+      "amounts": null
+    },
+    {
+      "text": "Grill the whole poblanos directly over the coals, turning until blistered all over and starting to collapse; 7–10 minutes. Transfer to a bowl and cover to steam for 5 minutes.",
+      "amounts": ["2 poblano peppers"]
+    },
+    {
+      "text": "While the poblanos steam, set a grill basket over the direct side. Cook the mushrooms and onion, tossing occasionally, until the mushrooms brown and the onion softens; 6–9 minutes. Move them to indirect heat if they brown before softening.",
+      "amounts": null
+    },
+    {
+      "text": "Warm the oil in a small saucepan over medium heat. Stir in the minced garlic and cumin until fragrant; about 30 seconds.",
+      "amounts": ["1 tsp neutral vegetable oil"]
+    },
+    {
+      "text": "Add the beans, water and salt. Simmer until hot, then lightly crush some beans with the back of a spoon to thicken; 4–5 minutes.",
+      "amounts": ["¼ cup water", "⅛ tsp salt"]
+    },
+    {
+      "text": "Peel the loose skins from the poblanos, cut out the stems and seeds and slice the flesh into strips. Toss with the mushrooms and onion.",
+      "amounts": null
+    },
+    {
+      "text": "Warm the tortillas over indirect heat, turning once, until pliable; about 1 minute. Stack and wrap in a clean towel.",
+      "amounts": ["6 small corn tortillas"]
+    },
+    {
+      "text": "To serve, fill each tortilla with some pinto beans, mushrooms and poblanos. Spoon on the lime yogurt and finish with cilantro and lime wedges. Serve any extra beans alongside.",
+      "amounts": null
+    }
+  ]
+}

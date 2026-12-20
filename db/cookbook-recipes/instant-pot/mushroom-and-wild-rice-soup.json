@@ -1,0 +1,77 @@
+{
+  "slug": "mushroom-and-wild-rice-soup",
+  "name": "Mushroom and Wild Rice Soup (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Mushroom and Wild Rice Soup, Sarah DiGregorio. https://cooking.nytimes.com/recipes/1021942-pressure-cooker-mushroom-and-wild-rice-soup",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 65,
+  "ingredients": [
+    { "name": "unsalted butter", "quantity": null, "unit": null, "display": "unsalted butter" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 small yellow onion" },
+    { "name": "cremini mushrooms", "quantity": 8, "unit": "oz", "display": "8 oz cremini mushrooms" },
+    { "name": "celery", "quantity": 1, "unit": "stalk", "display": "1 celery stalk" },
+    { "name": "carrots", "quantity": 1, "unit": "each", "display": "1 small carrot" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 cloves garlic" },
+    { "name": "dried thyme", "quantity": null, "unit": null, "display": "dried thyme" },
+    { "name": "garlic powder", "quantity": null, "unit": null, "display": "garlic powder" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "all-purpose flour", "quantity": null, "unit": null, "display": "all-purpose flour" },
+    { "name": "chicken or vegetable broth", "quantity": 2, "unit": "cup", "display": "2 cups vegetable broth" },
+    { "name": "white wine", "quantity": 2, "unit": "Tbsp", "display": "2 Tbsp dry white wine" },
+    { "name": "wild rice", "quantity": 0.25, "unit": "cup", "display": "¼ cup wild rice" },
+    { "name": "sour cream", "quantity": 2, "unit": "Tbsp", "display": "2 Tbsp sour cream" },
+    { "name": "green onions (scallions)", "quantity": 1, "unit": "each", "display": "1 spring onion" },
+    { "name": "fresh dill", "quantity": 1, "unit": "bunch", "display": "1 small bunch dill" }
+  ],
+  "instructions": [
+    {
+      "text": "Mince the onion. Chop the mushrooms into ½–1 inch pieces. Chop the celery and carrot. Peel and chop the garlic.",
+      "amounts": ["1 small yellow onion", "8 oz cremini mushrooms", "1 celery stalk", "1 small carrot", "2 cloves garlic"]
+    },
+    {
+      "text": "Slice the spring onion and chop the dill, for serving.",
+      "amounts": ["1 spring onion", "1 Tbsp chopped dill"]
+    },
+    {
+      "text": "Select Sauté and melt the butter in the Instant Pot. Add the onion and cook, stirring occasionally, until translucent; about 5 minutes.",
+      "amounts": ["1 Tbsp unsalted butter", "1 small yellow onion"]
+    },
+    {
+      "text": "Add the mushrooms and salt. Cook, stirring occasionally, until they release their liquid and shrink; about 8 minutes.",
+      "amounts": ["8 oz cremini mushrooms", "¼ tsp salt"]
+    },
+    {
+      "text": "Add the celery, carrot, garlic, thyme, garlic powder and several grinds of pepper. Stir to combine.",
+      "amounts": ["1 celery stalk", "1 small carrot", "2 cloves garlic", "¼ tsp dried thyme", "¼ tsp garlic powder"]
+    },
+    {
+      "text": "Add the flour and stir until the vegetables are evenly coated and no white spots remain.",
+      "amounts": ["1 Tbsp all-purpose flour"]
+    },
+    {
+      "text": "Pour in the broth and wine and turn off Sauté. Scrape the bottom of the pot very well to dissolve the flour and browned bits; this prevents a burn warning. Stir in the wild rice.",
+      "amounts": ["2 cups vegetable broth", "2 Tbsp dry white wine", "¼ cup wild rice"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 12 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 10 minutes, then quick release the remaining pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Stir the soup and check the rice. If it's still firm, pressure cook for 2 more minutes and quick release. For a thicker soup, select Sauté and simmer to reduce. Turn off the heat.",
+      "amounts": null
+    },
+    {
+      "text": "Put the sour cream in a small bowl and slowly whisk in a few spoonfuls of the warm soup until smooth. Stir the mixture back into the pot, then season with salt and pepper.",
+      "amounts": ["2 Tbsp sour cream"]
+    },
+    {
+      "text": "To serve, ladle into bowls and top with spring onion and dill.",
+      "amounts": ["1 spring onion", "1 Tbsp chopped dill"]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "blackened-swordfish-with-zucchini-and-white-beans",
+  "name": "Blackened swordfish with zucchini and white beans",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": ["seafood"],
+  "total_time_minutes": 40,
+  "ingredients": [
+    { "name": "swordfish steak", "quantity": 0.75, "unit": "lb", "display": "¾ lb swordfish steaks, about 1 inch thick" },
+    { "name": "zucchini squash", "quantity": 2, "unit": "each", "display": "2 small zucchini squash" },
+    { "name": "cannellini (white kidney) beans", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) cannellini beans" },
+    { "name": "garlic", "quantity": 1, "unit": "clove", "display": "1 clove garlic" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 bunch flat-leaf parsley" },
+    { "name": "paprika", "quantity": null, "unit": null, "display": "paprika" },
+    { "name": "dried thyme", "quantity": null, "unit": null, "display": "dried thyme" },
+    { "name": "garlic powder", "quantity": null, "unit": null, "display": "garlic powder" },
+    { "name": "cayenne pepper", "quantity": null, "unit": null, "display": "cayenne pepper" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra virgin olive oil" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" }
+  ],
+  "instructions": [
+    {
+      "text": "Light a chimney of charcoal on the charcoal grate of an outdoor grill, clear of structures and overhangs. Let the coals catch until the top ones start to ash over; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "While the coals light, drain and rinse the cannellini beans in a sieve.",
+      "amounts": ["1 can (15 oz) cannellini beans"]
+    },
+    {
+      "text": "Peel and mince the garlic.",
+      "amounts": ["1 clove garlic"]
+    },
+    {
+      "text": "Grate the lemon zest into a small bowl. Cut the lemon in half and juice one half into the bowl; cut the rest into wedges for serving.",
+      "amounts": ["1 lemon"]
+    },
+    {
+      "text": "Finely chop the parsley and add it to the bowl with the lemon zest and juice.",
+      "amounts": ["¼ cup chopped flat-leaf parsley"]
+    },
+    {
+      "text": "Trim the zucchini and slice lengthwise into ½-inch planks.",
+      "amounts": ["2 small zucchini squash"]
+    },
+    {
+      "text": "Stir together the paprika, thyme, garlic powder, cayenne, black pepper and salt in a small bowl for the fish.",
+      "amounts": ["2 tsp paprika", "½ tsp dried thyme", "½ tsp garlic powder", "⅛ tsp cayenne pepper", "¼ tsp black pepper", "½ tsp salt"]
+    },
+    {
+      "text": "Warm the olive oil in a small saucepan over medium heat. Stir in the minced garlic and cook until fragrant but not browned; about 30 seconds.",
+      "amounts": ["1 Tbsp extra virgin olive oil"]
+    },
+    {
+      "text": "Stir the beans, water and salt into the garlic oil. Simmer over medium-low heat until the beans are hot; 5–7 minutes. Crush some of the beans against the side of the pan with a spoon to thicken the cooking liquid.",
+      "amounts": ["¼ cup water", "¼ tsp salt"]
+    },
+    {
+      "text": "Take the beans off the heat and stir in the lemon and parsley mixture. Cover to keep warm.",
+      "amounts": null
+    },
+    {
+      "text": "Bank the lit coals on one side of the grill for direct heat and leave the other side empty for indirect heat. Set the cooking grate in place, open the vents and close the lid. Heat to 400–450°F at the lid; 5–10 minutes. Scrub the grate clean.",
+      "amounts": null
+    },
+    {
+      "text": "While the grate heats, brush the zucchini planks with oil and sprinkle with salt.",
+      "amounts": ["2 tsp neutral vegetable oil", "¼ tsp salt"]
+    },
+    {
+      "text": "On a separate tray, pat the swordfish dry. Rub both sides with oil and coat evenly with the spice mix. Wash your hands after handling the fish.",
+      "amounts": ["¾ lb swordfish steaks", "2 tsp neutral vegetable oil"]
+    },
+    {
+      "text": "Lay the zucchini over direct heat. Close the lid and grill, flipping halfway through, until marked on both sides and just tender; 5–7 minutes total. Transfer to a clean plate with clean tongs and cover loosely to keep warm.",
+      "amounts": null
+    },
+    {
+      "text": "Set the swordfish over direct heat and close the lid. Grill until the spice rub forms a dark crust; 2–3 minutes per side. Use a fish spatula to flip the steaks.",
+      "amounts": null
+    },
+    {
+      "text": "Slide the swordfish to indirect heat and close the lid. Cook until each steak reaches 145°F; about 2–5 minutes more. Check with an instant-read thermometer inserted sideways into the thickest part, then transfer to a clean plate with a clean spatula.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, spoon the lemony white beans onto plates and add the swordfish, grilled zucchini and lemon wedges.",
+      "amounts": null
+    }
+  ]
+}

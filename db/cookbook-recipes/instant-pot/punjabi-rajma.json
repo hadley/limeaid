@@ -1,0 +1,73 @@
+{
+  "slug": "punjabi-rajma",
+  "name": "Punjabi Rajma (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Punjabi Rajma (Indian Spiced Kidney Beans), Melissa Clark. https://cooking.nytimes.com/recipes/1019635-pressure-cooker-punjabi-rajma-indian-spiced-kidney-beans",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 80,
+  "ingredients": [
+    { "name": "kidney beans", "quantity": 0.5, "unit": "cup", "display": "½ cup dried red kidney beans" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 small yellow onion" },
+    { "name": "tomatoes", "quantity": 1, "unit": "each", "display": "1 small tomato" },
+    { "name": "ginger root", "quantity": 1, "unit": "inch", "display": "1 inch ginger" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 cloves garlic" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "peanut or vegetable oil" },
+    { "name": "cayenne pepper", "quantity": null, "unit": null, "display": "cayenne pepper" },
+    { "name": "ground coriander", "quantity": null, "unit": null, "display": "ground coriander" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "garam masala", "quantity": null, "unit": null, "display": "garam masala" },
+    { "name": "ground turmeric", "quantity": null, "unit": null, "display": "ground turmeric" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "basmati rice", "quantity": 0.5, "unit": "cup", "display": "½ cup basmati rice" }
+  ],
+  "instructions": [
+    {
+      "text": "Rinse the beans; there is no need to soak.",
+      "amounts": ["½ cup dried red kidney beans"]
+    },
+    {
+      "text": "Dice the onion and tomato. Peel and mince the ginger and garlic.",
+      "amounts": ["¾ cup diced onion", "½ cup diced tomato", "1½ tsp minced ginger", "2 cloves garlic"]
+    },
+    {
+      "text": "Place the ginger, garlic, cayenne, coriander, cumin, garam masala and turmeric together in a small bowl.",
+      "amounts": ["½ tsp cayenne pepper", "½ tsp ground coriander", "½ tsp ground cumin", "½ tsp garam masala", "½ tsp ground turmeric"]
+    },
+    {
+      "text": "Select Sauté and heat the oil in the Instant Pot. Add the onion and cook, stirring, until softened; about 4 minutes.",
+      "amounts": ["1½ tsp oil"]
+    },
+    {
+      "text": "Add the spice mixture and cook until fragrant; about 1 minute. Add the tomato and salt and cook until it begins to break down; about 2 minutes.",
+      "amounts": ["½ tsp salt"]
+    },
+    {
+      "text": "Add the beans and water and scrape the bottom of the pot so nothing is stuck. Turn off Sauté.",
+      "amounts": ["½ cup dried red kidney beans", "1¾ cups water"]
+    },
+    {
+      "text": "Lock the lid, set the valve to Sealing and cook on High Pressure for 30 minutes. The pot takes about 12 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "While the beans cook, combine the rice and water in a small lidded pot. Bring to a boil, cover and cook over low heat until the water is absorbed; about 15 minutes. Let it stand covered for 5 minutes.",
+      "amounts": ["½ cup basmati rice", "½ cup water"]
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 10 minutes, then quick-release any remaining pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Open the lid and lightly mash about half of the beans against the side of the pot.",
+      "amounts": null
+    },
+    {
+      "text": "Select Sauté on High and cook, stirring occasionally, for 5 minutes to let the flavors meld. Taste and add more salt if needed.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, spoon the rajma over the rice.",
+      "amounts": null
+    }
+  ]
+}

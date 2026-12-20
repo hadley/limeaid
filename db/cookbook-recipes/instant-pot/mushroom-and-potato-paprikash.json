@@ -1,0 +1,89 @@
+{
+  "slug": "mushroom-and-potato-paprikash",
+  "name": "Mushroom and Potato Paprikash (Instant Pot)",
+  "source": "NYT Cooking: Instant Pot Mushroom and Potato Paprikash, Sarah DiGregorio. https://cooking.nytimes.com/recipes/1022762-instant-pot-mushroom-and-potato-paprikash",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 35,
+  "ingredients": [
+    { "name": "cremini mushrooms", "quantity": 0.75, "unit": "lb", "display": "¾ lb cremini mushrooms" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 small yellow onion" },
+    { "name": "garlic", "quantity": 3, "unit": "clove", "display": "3 cloves garlic" },
+    { "name": "yukon gold potatoes", "quantity": 0.75, "unit": "lb", "display": "¾ lb Yukon Gold potatoes" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "vegetable oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "unsalted butter", "quantity": null, "unit": null, "display": "unsalted butter" },
+    { "name": "paprika", "quantity": null, "unit": null, "display": "sweet paprika, preferably Hungarian" },
+    { "name": "smoked paprika", "quantity": null, "unit": null, "display": "smoked paprika" },
+    { "name": "white wine", "quantity": null, "unit": null, "display": "dry white wine" },
+    { "name": "chicken or vegetable broth", "quantity": 0.75, "unit": "cup", "display": "¾ cup vegetable stock" },
+    { "name": "sour cream", "quantity": 1, "unit": "cup", "display": "1 cup sour cream" },
+    { "name": "all-purpose flour", "quantity": null, "unit": null, "display": "all-purpose flour" },
+    { "name": "crushed tomatoes", "quantity": 1, "unit": "can (14.5 oz)", "display": "1 can (14.5 oz) crushed tomatoes" },
+    { "name": "fresh dill", "quantity": 1, "unit": "bunch", "display": "1 bunch dill" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 bunch parsley" }
+  ],
+  "instructions": [
+    {
+      "text": "Trim the tough mushroom stems, and halve any mushrooms larger than 2 inches.",
+      "amounts": ["¾ lb cremini mushrooms"]
+    },
+    {
+      "text": "Chop the onion. Peel, smash and chop the garlic.",
+      "amounts": ["1 small yellow onion", "3 cloves garlic"]
+    },
+    {
+      "text": "Scrub the potatoes and cut into 1–2 inch pieces.",
+      "amounts": ["¾ lb Yukon Gold potatoes"]
+    },
+    {
+      "text": "Chop the dill and parsley, and place them together in a bowl.",
+      "amounts": ["3 Tbsp dill", "3 Tbsp parsley"]
+    },
+    {
+      "text": "Take the sour cream out of the fridge so it can come to room temperature.",
+      "amounts": ["⅓ cup sour cream"]
+    },
+    {
+      "text": "Select Sauté on High and heat the oil in the Instant Pot. Add the mushrooms, season with salt and brown, stirring once or twice; about 5 minutes. Transfer to a plate.",
+      "amounts": ["1½ Tbsp vegetable oil"]
+    },
+    {
+      "text": "Add the butter and onion to the pot, season with salt and cook, stirring, until the onion begins to soften; about 2 minutes. Add the garlic and cook until fragrant; about 1 minute.",
+      "amounts": ["1 tsp unsalted butter"]
+    },
+    {
+      "text": "Stir in the sweet and smoked paprika. Add the wine and scrape up all the browned bits from the bottom of the pot.",
+      "amounts": ["2 tsp sweet paprika", "¼ tsp smoked paprika", "2 Tbsp dry white wine"]
+    },
+    {
+      "text": "Add the stock, then the potatoes, the mushrooms and any juices from the plate. Season generously with black pepper. Turn off Sauté.",
+      "amounts": ["¾ cup vegetable stock"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 2 minutes. The pot takes about 8 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "When the cooking time ends, quick release the pressure.",
+      "amounts": null
+    },
+    {
+      "text": "While the steam releases, whisk the sour cream and flour together in a medium bowl.",
+      "amounts": ["1 Tbsp all-purpose flour"]
+    },
+    {
+      "text": "Open the lid and stir in the crushed tomatoes. Whisk a few ladlefuls of the hot liquid into the sour cream mixture so it doesn't curdle.",
+      "amounts": ["½ cup crushed tomatoes"]
+    },
+    {
+      "text": "Stir the sour cream mixture and the herbs into the pot. Thin with a little water if it's too thick, then season to taste with salt and pepper.",
+      "amounts": ["up to ¼ cup water (optional)"]
+    },
+    {
+      "text": "To serve, ladle the paprikash into bowls.",
+      "amounts": null
+    }
+  ]
+}

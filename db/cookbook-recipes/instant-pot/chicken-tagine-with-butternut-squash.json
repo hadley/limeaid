@@ -1,0 +1,101 @@
+{
+  "slug": "chicken-tagine-with-butternut-squash",
+  "name": "Chicken Tagine With Butternut Squash (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Chicken Tagine With Butternut Squash, Sarah DiGregorio. https://cooking.nytimes.com/recipes/1020149-pressure-cooker-chicken-tagine-with-butternut-squash",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 65,
+  "ingredients": [
+    { "name": "butternut squash", "quantity": 1, "unit": "each", "display": "1 small butternut squash (about 1½ lb)" },
+    { "name": "red onion", "quantity": 1, "unit": "each", "display": "1 small red onion" },
+    { "name": "ginger root", "quantity": 2, "unit": "inch", "display": "2 inches ginger" },
+    { "name": "garlic", "quantity": 3, "unit": "clove", "display": "3 large cloves garlic" },
+    { "name": "ground cinnamon", "quantity": null, "unit": null, "display": "ground cinnamon" },
+    { "name": "paprika", "quantity": null, "unit": null, "display": "sweet paprika" },
+    { "name": "ground turmeric", "quantity": null, "unit": null, "display": "ground turmeric" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "smoked paprika", "quantity": null, "unit": null, "display": "hot smoked paprika" },
+    { "name": "ground ginger", "quantity": null, "unit": null, "display": "ground ginger" },
+    { "name": "cayenne pepper", "quantity": null, "unit": null, "display": "cayenne pepper" },
+    { "name": "ground cloves", "quantity": null, "unit": null, "display": "ground cloves" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "canola oil" },
+    { "name": "tomato paste", "quantity": null, "unit": null, "display": "tomato paste" },
+    { "name": "chicken or vegetable broth", "quantity": 0.75, "unit": "cup", "display": "¾ cup chicken stock" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "boneless skinless chicken thighs", "quantity": 1, "unit": "lb", "display": "1 lb chicken thighs, boneless skinless" },
+    { "name": "pitted medjool dates", "quantity": 4, "unit": "each", "display": "4 Medjool dates" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 small bunch flat-leaf parsley" },
+    { "name": "green onions (scallions)", "quantity": 2, "unit": "each", "display": "2 spring onions" },
+    { "name": "whole wheat couscous", "quantity": 0.75, "unit": "cup", "display": "¾ cup couscous" },
+    { "name": "plain greek yogurt", "quantity": 1, "unit": "cup", "display": "1 cup plain yogurt (optional)" },
+    { "name": "almonds", "quantity": 0.25, "unit": "cup", "display": "¼ cup toasted almonds (optional)" }
+  ],
+  "instructions": [
+    {
+      "text": "Peel the squash, halve it lengthwise and scoop out the seeds. Cut into 1 by 3 inch wedges.",
+      "amounts": ["1 lb butternut squash, prepared weight"]
+    },
+    {
+      "text": "Finely chop the onion. Peel and mince the ginger, and peel and chop the garlic. Place the ginger and garlic together in a small bowl.",
+      "amounts": ["1 small red onion", "2 Tbsp minced ginger", "3 large cloves garlic"]
+    },
+    {
+      "text": "In another small bowl, combine the cinnamon, paprika, turmeric, cumin, smoked paprika, ground ginger, cayenne, cloves and a generous grind of black pepper.",
+      "amounts": ["¼ tsp ground cinnamon", "1 tsp sweet paprika", "½ tsp ground turmeric", "⅓ tsp ground cumin", "¼ tsp hot smoked paprika", "¼ tsp ground ginger", "⅛ tsp cayenne pepper", "1 pinch ground cloves"]
+    },
+    {
+      "text": "Juice the lemon. Pit and halve the dates.",
+      "amounts": ["2 Tbsp lemon juice", "4 Medjool dates"]
+    },
+    {
+      "text": "Select Sauté and heat the oil in the Instant Pot. Add the onion and a pinch of salt and cook, stirring occasionally, until softened and translucent; about 5 minutes.",
+      "amounts": ["1 Tbsp canola oil"]
+    },
+    {
+      "text": "Add the ginger and garlic and cook, stirring, until fragrant; about 2 minutes. Stir in the spice mix.",
+      "amounts": null
+    },
+    {
+      "text": "Add the tomato paste and stir until brick-red and fragrant; about 1 minute.",
+      "amounts": ["1½ tsp tomato paste"]
+    },
+    {
+      "text": "Add the stock and lemon juice, scraping up all the browned bits from the bottom of the pot. Turn off Sauté.",
+      "amounts": ["¾ cup chicken stock"]
+    },
+    {
+      "text": "Stir in the chicken and dates. Lay the squash wedges on top without stirring, and season them generously with salt and pepper.",
+      "amounts": ["1 lb chicken thighs"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 16 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, chop the parsley and thinly slice the spring onions. Place them together in a bowl.",
+      "amounts": ["½ cup parsley", "2 spring onions"]
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 10 minutes, then quick release the remaining pressure.",
+      "amounts": null
+    },
+    {
+      "text": "While the pressure releases, bring the water and a pinch of salt to a boil in a small pot. Stir in the couscous, cover, remove from the heat and let stand for 5 minutes.",
+      "amounts": ["¾ cup couscous", "1 cup water"]
+    },
+    {
+      "text": "Gently fold in the parsley and spring onions; the squash will break up a little and thicken the sauce. Season to taste with salt and more lemon juice.",
+      "amounts": null
+    },
+    {
+      "text": "Fluff the couscous with a fork.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide the couscous between bowls and top with the tagine. Add yogurt and almonds, if using.",
+      "amounts": ["¼ cup plain yogurt (optional)", "2 Tbsp toasted almonds (optional)"]
+    }
+  ]
+}

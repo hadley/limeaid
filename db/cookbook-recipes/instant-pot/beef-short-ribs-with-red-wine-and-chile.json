@@ -1,0 +1,74 @@
+{
+  "slug": "beef-short-ribs-with-red-wine-and-chile",
+  "name": "Beef Short Ribs With Red Wine and Chile (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Beef Short Ribs With Red Wine and Chile, Melissa Clark. https://cooking.nytimes.com/recipes/1018553-pressure-cooker-beef-short-ribs-with-red-wine-and-chile",
+  "servings": 2,
+  "proteins": ["beef"],
+  "total_time_minutes": 85,
+  "ingredients": [
+    { "name": "bone-in beef short ribs", "quantity": 1.25, "unit": "lb", "display": "1¼ lb bone-in beef short ribs" },
+    { "name": "leek", "quantity": 1, "unit": "each", "display": "1 leek" },
+    { "name": "fennel bulb", "quantity": 1, "unit": "each", "display": "1 small fennel bulb, with fronds" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 cloves garlic" },
+    { "name": "prunes", "quantity": 3, "unit": "Tbsp", "display": "3 Tbsp pitted prunes" },
+    { "name": "green onions (scallions)", "quantity": 1, "unit": "each", "display": "1 scallion (optional)" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "kosher salt" },
+    { "name": "ground coriander", "quantity": null, "unit": null, "display": "ground coriander" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "olive oil" },
+    { "name": "chipotle chile powder", "quantity": null, "unit": null, "display": "chipotle chile powder" },
+    { "name": "tomato paste", "quantity": null, "unit": null, "display": "tomato paste" },
+    { "name": "red wine", "quantity": 0.5, "unit": "cup", "display": "½ cup dry red wine" },
+    { "name": "chicken or vegetable broth", "quantity": 0.5, "unit": "cup", "display": "½ cup beef or chicken broth" }
+  ],
+  "instructions": [
+    {
+      "text": "In a small bowl, combine the salt, coriander and pepper. Pat the short ribs dry and rub the mixture all over them.",
+      "amounts": ["¾ tsp kosher salt", "⅓ tsp ground coriander", "⅓ tsp black pepper", "1¼ lb short ribs"]
+    },
+    {
+      "text": "Chop the white part of the leek and dice the fennel, saving a few fronds for serving. Place them together in a bowl.",
+      "amounts": ["1 leek, white part", "1 small fennel bulb"]
+    },
+    {
+      "text": "Mince the garlic. Dice the prunes. Slice the scallion, if using.",
+      "amounts": ["2 cloves garlic", "3 Tbsp prunes", "1 scallion"]
+    },
+    {
+      "text": "Select Sauté on High and heat the oil in the Instant Pot. Sear the short ribs in a single layer, about 2 minutes per side, working in batches if needed. Transfer to a plate as they brown.",
+      "amounts": ["1 Tbsp olive oil"]
+    },
+    {
+      "text": "Add the leek, fennel and a pinch of salt to the hot pot and cook, stirring, until soft; about 8 minutes.",
+      "amounts": ["pinch salt"]
+    },
+    {
+      "text": "Add the garlic, chile powder and tomato paste and cook until fragrant; 1–2 minutes.",
+      "amounts": ["1 tsp chipotle chile powder", "1 tsp tomato paste"]
+    },
+    {
+      "text": "Pour in the wine and broth and scrape up all the browned bits from the bottom of the pot. Add the prunes and nestle the short ribs on top. Turn off Sauté.",
+      "amounts": ["½ cup red wine", "½ cup broth"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 35 minutes. The pot takes about 12 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "When the cooking time ends, release the pressure manually.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the short ribs to a plate and skim off the excess fat from the sauce.",
+      "amounts": null
+    },
+    {
+      "text": "If the sauce seems thin, select Sauté and simmer until reduced and slightly thickened; about 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, spoon the vegetables and sauce into shallow bowls, top with the short ribs and sprinkle with fennel fronds and scallion.",
+      "amounts": null
+    }
+  ]
+}

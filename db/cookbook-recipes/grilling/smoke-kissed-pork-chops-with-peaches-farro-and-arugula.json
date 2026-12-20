@@ -1,0 +1,74 @@
+{
+  "slug": "smoke-kissed-pork-chops-with-peaches-farro-and-arugula",
+  "name": "Smoke-kissed pork chops with peaches, farro and arugula",
+  "source": "Inspired by AmazingRibs, Here's The Secret To Juicy Not Dry Smoked and Grilled Pork Chops (https://amazingribs.com/tested-recipes/pork-recipes/smoked-and-grilled-pork-chop-recipe/)",
+  "servings": 2,
+  "proteins": ["pork"],
+  "total_time_minutes": 60,
+  "ingredients": [
+    { "name": "pearled farro", "quantity": 0.75, "unit": "cup", "display": "¾ cup pearled farro" },
+    { "name": "peaches", "quantity": 2, "unit": "each", "display": "2 firm-ripe peaches" },
+    { "name": "baby arugula", "quantity": 2, "unit": "oz", "display": "2 oz baby arugula" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra virgin olive oil" },
+    { "name": "balsamic vinegar", "quantity": null, "unit": null, "display": "balsamic vinegar" },
+    { "name": "dijon mustard", "quantity": null, "unit": null, "display": "dijon mustard" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "bone-in pork chops", "quantity": 2, "unit": "each", "display": "2 thick-cut bone-in pork chops (1¼–1½ inches thick)" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" }
+  ],
+  "instructions": [
+    {
+      "text": "Outdoors, set a half-full charcoal chimney on the grill's charcoal grate and light it. Let the top coals ash at the edges; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, bring the farro, water and salt to a boil in a saucepan. Reduce to a simmer and cook until the farro is tender but still chewy; 20–30 minutes.",
+      "amounts": ["¾ cup pearled farro", "3 cups water", "½ tsp salt"]
+    },
+    {
+      "text": "Halve and pit the peaches. Brush the cut sides with vegetable oil and set them on a plate for grilling.",
+      "amounts": ["2 peaches", "1 tsp neutral vegetable oil"]
+    },
+    {
+      "text": "Whisk the olive oil, balsamic vinegar, mustard, salt and pepper in a bowl large enough for the salad.",
+      "amounts": ["2 Tbsp extra virgin olive oil", "1 Tbsp balsamic vinegar", "1 tsp dijon mustard", "¼ tsp salt", "⅛ tsp black pepper"]
+    },
+    {
+      "text": "Pat the chops dry on a plate reserved for raw meat. Rub them with the remaining vegetable oil, salt and pepper. Wash your hands before handling anything else.",
+      "amounts": ["2 bone-in pork chops, 1¼–1½ inches thick", "1 tsp neutral vegetable oil", "¾ tsp salt", "¼ tsp black pepper"]
+    },
+    {
+      "text": "Bank the lit coals to one side for direct heat, leaving the other side empty for indirect heat. If you want a light smoke flavor, set one small applewood chunk on the coals. Fit the grate and close the lid with its vent over the empty side. Adjust the vents until the indirect side holds at 250–275°F.",
+      "amounts": null
+    },
+    {
+      "text": "Set the chops over indirect heat and close the lid. Smoke until an instant-read thermometer in the center, away from the bone, reads 125–130°F; 20–35 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "While the chops smoke, drain the cooked farro and toss it with the vinaigrette. Let it stand uncovered so it cools slightly.",
+      "amounts": null
+    },
+    {
+      "text": "Move the chops over direct heat. Sear with the lid open, flipping to brown both sides; 1–2 minutes per side. If needed, finish over indirect heat with the lid closed. Use a clean thermometer to check that the center of each chop reaches 145°F before taking it off the grill.",
+      "amounts": null
+    },
+    {
+      "text": "Use clean tongs to transfer the chops to clean plates. Let the chops rest for at least 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "While the chops rest, set the peaches cut sides down on a clean section of grate over direct heat. Grill with the lid open until marked and just softened; 2–3 minutes. Transfer to a clean board and cut into wedges.",
+      "amounts": null
+    },
+    {
+      "text": "Fold the arugula and grilled peaches into the dressed farro.",
+      "amounts": ["2 oz baby arugula"]
+    },
+    {
+      "text": "To serve, spoon the peach, farro and arugula salad alongside the chops.",
+      "amounts": null
+    }
+  ]
+}

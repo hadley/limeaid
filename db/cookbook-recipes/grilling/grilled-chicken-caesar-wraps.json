@@ -1,0 +1,81 @@
+{
+  "slug": "grilled-chicken-caesar-wraps",
+  "name": "Grilled chicken Caesar wraps with white beans",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "boneless skinless chicken breasts", "quantity": 0.75, "unit": "lb", "display": "¾ lb boneless skinless chicken breasts" },
+    { "name": "large flour tortillas", "quantity": 2, "unit": "each", "display": "2 large flour tortillas" },
+    { "name": "romaine lettuce", "quantity": 1, "unit": "head", "display": "1 head romaine lettuce" },
+    { "name": "cannellini (white kidney) beans", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) cannellini beans" },
+    { "name": "packed in oil anchovy fillets", "quantity": 1, "unit": "can (2 oz)", "display": "1 can (2 oz) packed-in-oil anchovy fillets" },
+    { "name": "mayonnaise", "quantity": 2, "unit": "tbsp", "display": "2 Tbsp mayonnaise" },
+    { "name": "parmesan cheese", "quantity": null, "unit": null, "display": "parmesan cheese" },
+    { "name": "garlic", "quantity": 1, "unit": "clove", "display": "1 clove garlic" },
+    { "name": "dijon mustard", "quantity": null, "unit": null, "display": "dijon mustard" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra virgin olive oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" }
+  ],
+  "instructions": [
+    {
+      "text": "Outdoors, fill a charcoal chimney about three-quarters full. Set it on the grill’s charcoal grate and light it, keeping the grill clear of anything that can burn.",
+      "amounts": null
+    },
+    {
+      "text": "Thinly slice the romaine and chill it in a large bowl.",
+      "amounts": ["1½ cups sliced romaine lettuce"]
+    },
+    {
+      "text": "Finely grate the garlic and mince the anchovies. Mash them together with a fork in a small bowl.",
+      "amounts": ["1 clove garlic", "2 packed-in-oil anchovy fillets"]
+    },
+    {
+      "text": "Squeeze the lemon and finely grate the Parmesan. Whisk the lemon juice, Parmesan, mayonnaise, mustard and pepper into the anchovy paste.",
+      "amounts": ["1 lemon", "1½ Tbsp juice from lemon", "2 Tbsp grated Parmesan cheese", "2 Tbsp mayonnaise", "½ tsp Dijon mustard", "¼ tsp black pepper"]
+    },
+    {
+      "text": "Drain and rinse the beans. Coarsely mash the beans with half the dressing in a medium bowl, then cover and refrigerate. Keep the remaining dressing for the lettuce.",
+      "amounts": ["¾ cup cannellini beans from the can"]
+    },
+    {
+      "text": "On a separate board, cut the chicken horizontally into even cutlets. Pat dry and rub with oil and salt. Wash your hands and wash and sanitize any surfaces and tools that touched the raw chicken.",
+      "amounts": ["¾ lb boneless skinless chicken breasts", "2 tsp extra virgin olive oil", "½ tsp salt"]
+    },
+    {
+      "text": "When the top coals are lightly ashed over, about 15–20 minutes, bank all the coals on one side to make direct and indirect zones. Set the cooking grate in place, close the lid with the vent over the empty side, and adjust the vents to hold 375–425°F. Clean the hot grate.",
+      "amounts": null
+    },
+    {
+      "text": "Grill the cutlets over direct heat with the lid open until browned and easy to lift; 2–3 minutes per side.",
+      "amounts": null
+    },
+    {
+      "text": "Move the cutlets to indirect heat and close the lid. Cook until a thermometer inserted sideways into the thickest part of each cutlet reads at least 165°F; 3–7 minutes more.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the cutlets with clean tongs to a clean cutting board and let them rest for 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "While the chicken rests, warm the tortillas over a clean part of the indirect zone with the lid open until pliable; about 30 seconds per side. Stack and cover with a clean towel.",
+      "amounts": ["2 large flour tortillas"]
+    },
+    {
+      "text": "Toss the romaine with the remaining dressing, then slice the chicken across the grain.",
+      "amounts": null
+    },
+    {
+      "text": "Spread the white bean mash over the middle of the tortillas. Add the dressed lettuce and sliced chicken. Fold the sides in and roll the tortillas up tightly.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, cut each wrap in half and plate seam side down.",
+      "amounts": null
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "spaghetti-and-meatballs",
+  "name": "Spaghetti and Meatballs (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Spaghetti and Meatballs, Melissa Clark. https://cooking.nytimes.com/recipes/1019870-pressure-cooker-spaghetti-and-meatballs",
+  "servings": 2,
+  "proteins": ["beef"],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 cloves garlic" },
+    { "name": "fresh basil", "quantity": 1, "unit": "bunch", "display": "1 small bunch basil" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra-virgin olive oil" },
+    { "name": "crushed red pepper", "quantity": null, "unit": null, "display": "red-pepper flakes" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "crushed tomatoes", "quantity": 1, "unit": "can (14.5 oz)", "display": "1 can (14.5 oz) crushed tomatoes" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "spaghetti pasta", "quantity": 4, "unit": "oz", "display": "4 oz spaghetti (not thin)" },
+    { "name": "parmesan cheese", "quantity": 2, "unit": "oz", "display": "2 oz Parmesan" },
+    { "name": "ricotta cheese", "quantity": 0.5, "unit": "cup", "display": "½ cup ricotta (optional)" },
+    { "name": "lean ground beef", "quantity": 0.5, "unit": "lb", "display": "½ lb ground beef" },
+    { "name": "panko bread crumbs", "quantity": 2, "unit": "Tbsp", "display": "2 Tbsp panko bread crumbs" },
+    { "name": "egg", "quantity": 1, "unit": "each", "display": "1 egg" }
+  ],
+  "instructions": [
+    {
+      "text": "Thinly slice 1 garlic clove and finely grate the other. Keep them separate.",
+      "amounts": ["2 cloves garlic"]
+    },
+    {
+      "text": "Finely chop 1 Tbsp of basil, thinly slice a little more for serving, and keep 1 whole sprig. Grate the Parmesan.",
+      "amounts": ["1 Tbsp chopped basil", "1 basil sprig", "½ cup grated Parmesan"]
+    },
+    {
+      "text": "Break the spaghetti in half.",
+      "amounts": ["4 oz spaghetti"]
+    },
+    {
+      "text": "Select Sauté on High and heat 1 Tbsp of the oil in the Instant Pot. Add the sliced garlic, red-pepper flakes and black pepper and cook until fragrant; about 1 minute.",
+      "amounts": ["1 Tbsp olive oil", "1 clove garlic, sliced", "⅛ tsp red-pepper flakes", "⅛ tsp black pepper"]
+    },
+    {
+      "text": "Stir in the tomatoes, salt and basil sprig. Cook, stirring occasionally, for 10 minutes. Lower the Sauté heat if the sauce splatters.",
+      "amounts": ["1 can (14.5 oz) crushed tomatoes", "½ tsp salt", "1 basil sprig"]
+    },
+    {
+      "text": "Meanwhile, in a large bowl, mix the beef, panko, 2 Tbsp of the Parmesan, chopped basil, egg, grated garlic and salt. Roll into 1¼ inch balls; you should get about 10.",
+      "amounts": ["½ lb ground beef", "2 Tbsp panko", "2 Tbsp Parmesan", "1 Tbsp chopped basil", "1 egg", "1 clove garlic, grated", "½ tsp salt"]
+    },
+    {
+      "text": "Turn off Sauté. Pour 1 cup of water into the sauce, scraping up any browned bits from the bottom of the pot so the burn warning doesn't come on.",
+      "amounts": ["1 cup water"]
+    },
+    {
+      "text": "Scatter the spaghetti over the sauce, making sure it is mostly submerged. Drizzle with the remaining oil, then top with the meatballs without stirring.",
+      "amounts": ["4 oz spaghetti", "1 Tbsp olive oil"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 5 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "When the cooking time ends, release the pressure manually.",
+      "amounts": null
+    },
+    {
+      "text": "Remove the lid and stir to separate the spaghetti. Stir in 2 Tbsp of the Parmesan.",
+      "amounts": ["2 Tbsp Parmesan"]
+    },
+    {
+      "text": "Set the lid back on loosely and let it sit until the sauce thickens and the spaghetti is al dente; 3–10 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide among bowls and top with the ricotta, sliced basil and the remaining Parmesan.",
+      "amounts": ["½ cup ricotta", "sliced basil", "remaining Parmesan"]
+    }
+  ]
+}

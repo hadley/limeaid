@@ -1,0 +1,79 @@
+{
+  "slug": "portobello-burgers-with-sweet-potato-wedges-and-slaw",
+  "name": "Portobello burgers with sweet potato wedges and slaw",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "portobello mushrooms", "quantity": 2, "unit": "cap", "display": "2 large portobello mushroom caps" },
+    { "name": "sweet potato", "quantity": 1, "unit": "each", "display": "1 large sweet potato" },
+    { "name": "whole grain buns or rolls", "quantity": 2, "unit": "each", "display": "2 whole grain buns or rolls" },
+    { "name": "cheddar cheese", "quantity": 2, "unit": "slice", "display": "2 slices cheddar cheese" },
+    { "name": "red cabbage", "quantity": 1, "unit": "head", "display": "1 small head red cabbage" },
+    { "name": "carrot", "quantity": 1, "unit": "each", "display": "1 carrot" },
+    { "name": "plain greek yogurt", "quantity": 0.25, "unit": "cup", "display": "¼ cup plain Greek yogurt" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra virgin olive oil" },
+    { "name": "balsamic vinegar", "quantity": null, "unit": null, "display": "balsamic vinegar" },
+    { "name": "apple cider vinegar", "quantity": null, "unit": null, "display": "apple cider vinegar" },
+    { "name": "dijon mustard", "quantity": null, "unit": null, "display": "dijon mustard" },
+    { "name": "smoked paprika", "quantity": null, "unit": null, "display": "smoked paprika" },
+    { "name": "garlic powder", "quantity": null, "unit": null, "display": "garlic powder" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" }
+  ],
+  "instructions": [
+    {
+      "text": "Light a chimney about two-thirds full of charcoal outdoors on the grill’s charcoal grate. Let the top coals start to ash over; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Scrub the sweet potato and cut it into wedges about ¾ inch thick. In a small saucepan, cover the wedges with water and add the salt.",
+      "amounts": ["1 large sweet potato", "½ tsp salt"]
+    },
+    {
+      "text": "Bring the wedges to a boil and simmer until just barely tender at the edges; 4–6 minutes. Drain and spread on a towel to steam dry.",
+      "amounts": null
+    },
+    {
+      "text": "While the potato cooks, shred the cabbage and grate the carrot. Put them together in a bowl.",
+      "amounts": ["2 cups red cabbage", "1 carrot"]
+    },
+    {
+      "text": "Stir together the yogurt, cider vinegar, mustard, salt and pepper. Toss with the cabbage and carrot and set aside.",
+      "amounts": ["¼ cup plain Greek yogurt", "2 tsp apple cider vinegar", "½ tsp Dijon mustard", "¼ tsp salt", "⅛ tsp black pepper"]
+    },
+    {
+      "text": "Wipe the mushroom caps clean and twist off the stems. Whisk the oil, balsamic, garlic powder, salt and pepper together and brush it over both sides of the caps.",
+      "amounts": ["2 portobello mushroom caps", "1 Tbsp extra virgin olive oil", "2 tsp balsamic vinegar", "¼ tsp garlic powder", "¼ tsp salt", "⅛ tsp black pepper"]
+    },
+    {
+      "text": "Toss the dry wedges in the oil, paprika and salt.",
+      "amounts": ["2 tsp extra virgin olive oil", "½ tsp smoked paprika", "⅛ tsp salt"]
+    },
+    {
+      "text": "Bank the hot coals on one side, leaving the other side empty for indirect heat. Put the cooking grate in place, cover with the vents open and preheat to 400–450°F on the grill thermometer; about 5 minutes. Scrape the grate clean.",
+      "amounts": null
+    },
+    {
+      "text": "Grill the wedges over direct heat, turning once, until browned and crisp at the edges; 5–8 minutes. Hold them on the indirect side in a single layer while the mushrooms cook.",
+      "amounts": null
+    },
+    {
+      "text": "Grill the mushroom caps over direct heat until they start to soften, 4–5 minutes per side. Finish with the gill side up; move them to indirect heat if they darken before they soften.",
+      "amounts": null
+    },
+    {
+      "text": "Set the mushrooms over indirect heat, top each with cheddar and cover until the cheese melts; 1–2 minutes.",
+      "amounts": ["2 slices cheddar cheese"]
+    },
+    {
+      "text": "Split the buns and toast them cut-side down over direct heat; 30–60 seconds.",
+      "amounts": ["2 whole grain buns or rolls"]
+    },
+    {
+      "text": "To serve, put a mushroom cap on each bun, top with a little slaw and serve with the sweet potato wedges and remaining slaw.",
+      "amounts": null
+    }
+  ]
+}

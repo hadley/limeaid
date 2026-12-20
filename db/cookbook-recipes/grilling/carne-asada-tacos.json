@@ -1,0 +1,90 @@
+{
+  "slug": "carne-asada-tacos",
+  "name": "Carne asada tacos with pinto beans and fresh salsa",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": ["beef"],
+  "total_time_minutes": 40,
+  "ingredients": [
+    { "name": "flank steak", "quantity": 0.75, "unit": "lb", "display": "¾ lb flank steak" },
+    { "name": "small corn tortillas", "quantity": 6, "unit": "each", "display": "6 small corn tortillas" },
+    { "name": "pinto beans", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) pinto beans" },
+    { "name": "orange", "quantity": 1, "unit": "each", "display": "1 orange" },
+    { "name": "limes", "quantity": 2, "unit": "each", "display": "2 limes" },
+    { "name": "garlic", "quantity": 3, "unit": "clove", "display": "3 cloves garlic" },
+    { "name": "tomatoes", "quantity": 2, "unit": "each", "display": "2 tomatoes" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 small yellow onion" },
+    { "name": "jalapeño pepper", "quantity": 1, "unit": "each", "display": "1 jalapeño pepper" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch cilantro" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "smoked paprika", "quantity": null, "unit": null, "display": "smoked paprika" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" }
+  ],
+  "instructions": [
+    {
+      "text": "Light a charcoal chimney outdoors on the grill’s charcoal grate. Let the coals burn until the top ones are flecked with gray ash; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Mince the garlic and set some aside for the beans. In a shallow dish, whisk the rest with the orange juice, lime juice, oil, cumin, smoked paprika and salt.",
+      "amounts": ["3 cloves garlic (reserve 1 for the beans)", "2 Tbsp orange juice", "1½ Tbsp lime juice", "1 Tbsp neutral vegetable oil", "½ tsp ground cumin", "½ tsp smoked paprika", "½ tsp salt"]
+    },
+    {
+      "text": "Turn the steak in the citrus marinade to coat. Cover and refrigerate for 20–30 minutes while you make the sides. Wash your hands and set the raw-meat utensils aside for washing.",
+      "amounts": ["¾ lb flank steak"]
+    },
+    {
+      "text": "Dice the tomatoes and onion. Seed and finely chop the jalapeño, then chop the cilantro. Put them together in a bowl for the salsa.",
+      "amounts": ["2 tomatoes", "¼ yellow onion", "½ jalapeño pepper", "¼ cup chopped cilantro"]
+    },
+    {
+      "text": "Stir the lime juice and salt into the salsa and set it aside for serving.",
+      "amounts": ["1½ Tbsp lime juice", "¼ tsp salt"]
+    },
+    {
+      "text": "Drain and rinse the pinto beans.",
+      "amounts": ["1 can (15 oz) pinto beans"]
+    },
+    {
+      "text": "Warm the oil in a small saucepan over medium heat. Stir in the reserved garlic and cumin and cook until fragrant; about 30 seconds.",
+      "amounts": ["1 tsp neutral vegetable oil", "¼ tsp ground cumin"]
+    },
+    {
+      "text": "Add the beans, water and salt and bring to a simmer. Cook uncovered until the beans are hot and the liquid has reduced slightly; 6–8 minutes.",
+      "amounts": ["¼ cup water", "⅛ tsp salt"]
+    },
+    {
+      "text": "While the beans simmer, bank the ready coals on one side for direct heat and leave the other side empty for indirect heat. Set the cooking grate in place, open the vents and preheat with the lid closed for 5 minutes. Scrape the grate clean.",
+      "amounts": null
+    },
+    {
+      "text": "Mash some of the beans against the side of the pan to thicken the broth. Stir in the lime juice, cover and take the pan off the heat.",
+      "amounts": ["1 tsp lime juice"]
+    },
+    {
+      "text": "Lift the steak from the marinade and blot it dry with paper towels. Discard the marinade and wash your hands.",
+      "amounts": null
+    },
+    {
+      "text": "Sear the steak over direct heat with the lid open until browned; 3–4 minutes per side. Leave a clean section of the grate for the tortillas. If needed, move the steak to indirect heat and close the lid for 2–6 minutes more. Check the thickest part with an instant-read thermometer and cook until it reaches 145°F before taking the steak off the grill.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the steak to a clean board with clean tongs. Rest it for at least 3 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "While the steak rests, use clean tongs to warm the tortillas on a clean section of the grate over direct heat, lid open, until pliable; 20–30 seconds per side. Stack them in a clean towel to keep them warm.",
+      "amounts": ["6 small corn tortillas"]
+    },
+    {
+      "text": "Slice the rested steak thinly across the grain, then cut the slices into bite-size strips.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, fill the warm tortillas with steak and fresh salsa and spoon the pinto beans onto the plates alongside.",
+      "amounts": null
+    }
+  ]
+}

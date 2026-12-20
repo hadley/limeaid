@@ -1,0 +1,85 @@
+{
+  "slug": "thai-pork-satay-burgers-with-cucumber-slaw",
+  "name": "Thai pork satay burgers with cucumber slaw",
+  "source": "Inspired by AmazingRibs, Pork Satay Burgers Put A Thai Twist On Backyard BBQ (https://amazingribs.com/tested-recipes/hamburger-sloppy-joe-salisbury-steak-recipes/thai-style-pork-satay-burger-sliders/)",
+  "servings": 2,
+  "proteins": ["pork"],
+  "total_time_minutes": 40,
+  "ingredients": [
+    { "name": "english cucumber", "quantity": 1, "unit": "each", "display": "1 English cucumber" },
+    { "name": "red cabbage", "quantity": 1, "unit": "head", "display": "1 small head red cabbage" },
+    { "name": "carrot", "quantity": 1, "unit": "each", "display": "1 carrot" },
+    { "name": "rice vinegar", "quantity": null, "unit": null, "display": "rice vinegar" },
+    { "name": "sugar", "quantity": null, "unit": null, "display": "sugar" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "natural peanut butter", "quantity": null, "unit": null, "display": "natural peanut butter" },
+    { "name": "lime", "quantity": 1, "unit": "each", "display": "1 lime" },
+    { "name": "soy sauce", "quantity": null, "unit": null, "display": "soy sauce" },
+    { "name": "red curry paste", "quantity": 1, "unit": "jar", "display": "1 jar red curry paste, preferably Thai-style" },
+    { "name": "honey", "quantity": null, "unit": null, "display": "honey" },
+    { "name": "whole grain buns or rolls", "quantity": 2, "unit": "each", "display": "2 whole grain buns or rolls, preferably burger buns" },
+    { "name": "green onions (scallions)", "quantity": 1, "unit": "bunch", "display": "1 bunch green onions (scallions)" },
+    { "name": "ginger root", "quantity": 1, "unit": "inch", "display": "1 inch ginger root" },
+    { "name": "lean ground pork", "quantity": 0.75, "unit": "lb", "display": "¾ lb lean ground pork" },
+    { "name": "fish sauce", "quantity": null, "unit": null, "display": "fish sauce" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" }
+  ],
+  "instructions": [
+    {
+      "text": "Outdoors, set a charcoal chimney on the grill's charcoal grate and light it. Let the top coals ash at the edges; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, cut the cucumber into thin half-moons. Thinly slice the cabbage and coarsely grate the carrot. Place them together in a bowl.",
+      "amounts": ["½ English cucumber", "4 oz red cabbage", "1 carrot"]
+    },
+    {
+      "text": "Stir the vinegar, sugar and salt in a small bowl until the sugar dissolves.",
+      "amounts": ["2 Tbsp rice vinegar", "1 tsp sugar", "¼ tsp salt"]
+    },
+    {
+      "text": "Toss the slaw with the dressing and refrigerate it while you make the burgers.",
+      "amounts": null
+    },
+    {
+      "text": "Whisk the peanut butter with the lime juice, soy sauce, curry paste and honey in a clean bowl. Whisk in the warm water a little at a time until spreadable. Set the peanut sauce aside for serving only.",
+      "amounts": ["3 Tbsp natural peanut butter", "1 Tbsp juice from the lime", "1 tsp soy sauce", "½ tsp red curry paste", "1 tsp honey", "1–2 Tbsp warm water"]
+    },
+    {
+      "text": "Split the buns and set them on a clean plate for toasting.",
+      "amounts": ["2 whole grain buns or rolls"]
+    },
+    {
+      "text": "Finely chop the green onions and peel and grate the ginger. Put them together in a mixing bowl.",
+      "amounts": ["2 green onions", "1 inch ginger root"]
+    },
+    {
+      "text": "Add the pork, fish sauce and curry paste to the bowl. Mix gently just until the seasonings are evenly distributed.",
+      "amounts": ["¾ lb lean ground pork", "1 tsp fish sauce", "2 tsp red curry paste"]
+    },
+    {
+      "text": "Shape into equal patties slightly wider than the buns. Press a shallow dimple into the centers, lightly oil both sides and set the patties on a plate for raw meat. Wash your hands.",
+      "amounts": ["1 tsp neutral vegetable oil"]
+    },
+    {
+      "text": "Bank the lit coals to one side for direct heat and leave the other side empty for indirect heat. Fit the grate and preheat with the lid closed to about 400°F; about 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Grill the patties over direct heat until browned, flipping once and closing the lid between turns; 4–5 minutes per side. If they brown before they are cooked through, move them to indirect heat and close the lid for a few minutes more. Check from the side with an instant-read thermometer: the center of each patty must reach 160°F before it comes off the grill.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the patties to a clean plate with a clean spatula.",
+      "amounts": null
+    },
+    {
+      "text": "Set the buns cut sides down on a clean section of grate over direct heat. Toast with the lid open until crisp at the edges; 30–60 seconds.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, put the cooked patties on the bottom buns and pile on some slaw. Spread the peanut sauce on the top buns, close the burgers and serve with the remaining cucumber slaw.",
+      "amounts": null
+    }
+  ]
+}

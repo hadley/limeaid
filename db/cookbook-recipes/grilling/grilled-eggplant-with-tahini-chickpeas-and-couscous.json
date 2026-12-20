@@ -1,0 +1,72 @@
+{
+  "slug": "grilled-eggplant-with-tahini-chickpeas-and-couscous",
+  "name": "Grilled eggplant with tahini, chickpeas and couscous",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "eggplant", "quantity": 1, "unit": "each", "display": "1 large eggplant" },
+    { "name": "garbanzo beans (chickpeas)", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) chickpeas" },
+    { "name": "whole wheat couscous", "quantity": 0.5, "unit": "cup", "display": "½ cup whole wheat couscous" },
+    { "name": "tahini", "quantity": 3, "unit": "Tbsp", "display": "3 Tbsp tahini" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 bunch flat-leaf parsley" },
+    { "name": "garlic", "quantity": null, "unit": null, "display": "garlic" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra virgin olive oil" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "smoked paprika", "quantity": null, "unit": null, "display": "smoked paprika" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" }
+  ],
+  "instructions": [
+    {
+      "text": "Light a chimney about two-thirds full of charcoal outdoors on the grill’s charcoal grate. Let the top coals start to ash over; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Halve the eggplant lengthwise and score shallow diamonds on the cut faces without piercing the skin.",
+      "amounts": ["1 large eggplant"]
+    },
+    {
+      "text": "Brush the cut faces with oil and season with cumin, paprika, salt and pepper.",
+      "amounts": ["1½ Tbsp extra virgin olive oil", "½ tsp ground cumin", "¼ tsp smoked paprika", "¼ tsp salt", "⅛ tsp black pepper"]
+    },
+    {
+      "text": "Drain and rinse the chickpeas. Chop the parsley and set it aside for serving.",
+      "amounts": ["1 can (15 oz) chickpeas", "¼ cup flat-leaf parsley leaves"]
+    },
+    {
+      "text": "Juice the lemon and grate the garlic. Whisk both with tahini and salt, then add cold water gradually until it pours in a thick ribbon.",
+      "amounts": ["1 lemon", "1 clove garlic", "3 Tbsp tahini", "¼ tsp salt", "2–4 Tbsp cold water"]
+    },
+    {
+      "text": "Bank the hot coals on one side, leaving the other side empty for indirect heat. Put the cooking grate in place, cover with the vents open and preheat to 400–450°F on the grill thermometer; about 5 minutes. Scrape the grate clean.",
+      "amounts": null
+    },
+    {
+      "text": "Place the eggplant cut-side down directly over the coals until browned and striped; 4–6 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Flip the eggplant onto the indirect side, cover and cook until the flesh yields easily to a knife; 12–18 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "While the eggplant finishes, bring the water, oil and salt to a boil in a lidded saucepan.",
+      "amounts": ["¾ cup water", "1 tsp extra virgin olive oil", "⅛ tsp salt"]
+    },
+    {
+      "text": "Stir in the couscous and drained chickpeas, return to a simmer, then take the pan off the heat. Cover until the water is absorbed and the couscous is tender; 5–7 minutes.",
+      "amounts": ["½ cup whole wheat couscous"]
+    },
+    {
+      "text": "Fluff the couscous and fold in most of the parsley.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, spoon the chickpea couscous onto plates and top each with an eggplant half. Drizzle with tahini sauce and scatter over the remaining parsley.",
+      "amounts": null
+    }
+  ]
+}

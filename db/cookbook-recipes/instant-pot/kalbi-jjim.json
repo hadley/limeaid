@@ -1,0 +1,77 @@
+{
+  "slug": "kalbi-jjim",
+  "name": "Kalbi Jjim (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Kalbi Jjim, Kay Chun. https://cooking.nytimes.com/recipes/1021855-pressure-cooker-kalbi-jjim",
+  "servings": 2,
+  "proteins": ["beef"],
+  "total_time_minutes": 90,
+  "ingredients": [
+    { "name": "soy sauce", "quantity": null, "unit": null, "display": "low-sodium soy sauce" },
+    { "name": "green onions (scallions)", "quantity": 1, "unit": "each", "display": "1 spring onion" },
+    { "name": "sugar", "quantity": null, "unit": null, "display": "sugar" },
+    { "name": "garlic", "quantity": 3, "unit": "clove", "display": "3 cloves garlic" },
+    { "name": "ginger root", "quantity": 1, "unit": "inch", "display": "1 inch ginger" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "bone-in beef short ribs", "quantity": 2, "unit": "lb", "display": "2 lb English-cut beef short ribs" },
+    { "name": "daikon", "quantity": 0.5, "unit": "lb", "display": "½ lb daikon radish" },
+    { "name": "russet potatoes", "quantity": 1, "unit": "each", "display": "1 small russet potato" },
+    { "name": "carrots", "quantity": 2, "unit": "each", "display": "2 carrots" },
+    { "name": "jasmine rice", "quantity": 1, "unit": "cup", "display": "1 cup jasmine rice" },
+    { "name": "kimchi", "quantity": 1, "unit": "jar (16 oz)", "display": "1 jar (16 oz) kimchi" }
+  ],
+  "instructions": [
+    {
+      "text": "Finely chop the spring onion. Peel and mince the garlic and ginger.",
+      "amounts": ["1 spring onion", "3 cloves garlic", "1 Tbsp minced ginger"]
+    },
+    {
+      "text": "Peel the daikon, potato and carrots, and cut them all into 2 inch pieces. Place them together in a bowl.",
+      "amounts": ["½ lb daikon radish", "1 small russet potato", "2 carrots"]
+    },
+    {
+      "text": "In the Instant Pot, stir together the soy sauce, water, spring onion, sugar, garlic, ginger and black pepper.",
+      "amounts": ["6 Tbsp low-sodium soy sauce", "½ cup water", "1½ Tbsp sugar", "½ tsp black pepper"]
+    },
+    {
+      "text": "Lightly season the short ribs with salt and pepper. Add them to the pot and toss in the sauce, then arrange in an even layer. Top with the vegetables without stirring.",
+      "amounts": ["2 lb English-cut beef short ribs"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 30 minutes. The pot takes about 12 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally; about 20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the short ribs and vegetables to a plate and cover loosely with foil.",
+      "amounts": null
+    },
+    {
+      "text": "Pour the cooking liquid into a fat separator or bowl and skim off the fat. Return the liquid to the pot.",
+      "amounts": null
+    },
+    {
+      "text": "Select Sauté and simmer the liquid until reduced by about half and slightly thickened; 10–15 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, place the rice and water in a small pot with a tight-fitting lid. Bring to a boil, then cover, reduce the heat to low and cook until the water is absorbed; about 15 minutes.",
+      "amounts": ["1 cup jasmine rice", "1 cup water"]
+    },
+    {
+      "text": "Return the short ribs to the sauce and simmer, turning, until warmed through and glazed; about 2 minutes. Transfer to shallow bowls.",
+      "amounts": null
+    },
+    {
+      "text": "Add the vegetables to the pot and simmer until warmed through; about 2 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, add the vegetables to the bowls and spoon the sauce over the top. Serve with the rice and kimchi.",
+      "amounts": ["½ cup kimchi"]
+    }
+  ]
+}

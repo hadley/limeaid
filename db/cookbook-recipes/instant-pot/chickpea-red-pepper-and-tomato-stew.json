@@ -1,0 +1,65 @@
+{
+  "slug": "chickpea-red-pepper-and-tomato-stew",
+  "name": "Chickpea, Red Pepper and Tomato Stew (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Chickpea, Red Pepper and Tomato Stew, Sarah DiGregorio. https://cooking.nytimes.com/recipes/1021907-pressure-cooker-chickpea-red-pepper-and-tomato-stew",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 40,
+  "ingredients": [
+    { "name": "red onion", "quantity": 1, "unit": "each", "display": "1 small red onion" },
+    { "name": "oil-packed sun-dried tomatoes", "quantity": 1, "unit": "jar (6 oz)", "display": "1 jar (6 oz) oil-packed sun-dried tomatoes" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 cloves garlic" },
+    { "name": "garbanzo beans (chickpeas)", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) chickpeas" },
+    { "name": "roasted red peppers", "quantity": 1, "unit": "jar (12 oz)", "display": "1 jar (12 oz) roasted red peppers" },
+    { "name": "crushed tomatoes", "quantity": 1, "unit": "can (14 oz)", "display": "1 can (14 oz) crushed tomatoes" },
+    { "name": "red wine vinegar", "quantity": null, "unit": null, "display": "red wine vinegar" },
+    { "name": "smoked paprika", "quantity": null, "unit": null, "display": "smoked paprika" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "olive oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "crushed red pepper", "quantity": null, "unit": null, "display": "crushed red pepper" },
+    { "name": "almonds", "quantity": 0.25, "unit": "cup", "display": "¼ cup smoked almonds" }
+  ],
+  "instructions": [
+    {
+      "text": "Chop the onion. Drain the sun-dried tomatoes, saving the oil, and chop them. Smash and finely chop the garlic.",
+      "amounts": ["1 small red onion", "⅓ cup sun-dried tomatoes", "2 cloves garlic"]
+    },
+    {
+      "text": "Drain the roasted red peppers and finely chop them. Coarsely chop the almonds.",
+      "amounts": ["⅔ cup roasted red peppers", "¼ cup smoked almonds"]
+    },
+    {
+      "text": "Select Sauté and heat the oil in the Instant Pot. Add the onion and cook, stirring occasionally, until translucent; about 5 minutes.",
+      "amounts": ["1 tsp olive oil"]
+    },
+    {
+      "text": "Stir in the sun-dried tomatoes with their oil, the garlic and smoked paprika. Cook, stirring, until fragrant; about 3 minutes.",
+      "amounts": ["1 Tbsp sun-dried tomato oil", "¼ tsp smoked paprika"]
+    },
+    {
+      "text": "Stir in the chickpeas with their liquid, the roasted red peppers and the crushed tomatoes. Scrape the bottom of the pot so nothing sticks and cook until combined; about 1 minute.",
+      "amounts": ["1 can (15 oz) chickpeas", "⅔ cup roasted red peppers", "½ can (14 oz) crushed tomatoes"]
+    },
+    {
+      "text": "Stir in the vinegar, salt, pepper and water. Turn off Sauté.",
+      "amounts": ["1 tsp red wine vinegar", "½ tsp salt", "black pepper", "¼ cup water"]
+    },
+    {
+      "text": "Lock the lid, set the valve to Sealing and cook on High Pressure for 5 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 10 minutes, then quick-release any remaining pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Taste and add more salt, pepper or vinegar if you like.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, ladle the stew into bowls and top with a drizzle of olive oil, crushed red pepper and the almonds.",
+      "amounts": ["1 Tbsp olive oil", "pinch crushed red pepper", "¼ cup smoked almonds"]
+    }
+  ]
+}

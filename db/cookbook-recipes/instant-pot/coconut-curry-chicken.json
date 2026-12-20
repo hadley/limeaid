@@ -1,0 +1,96 @@
+{
+  "slug": "coconut-curry-chicken",
+  "name": "Coconut Curry Chicken (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Coconut Curry Chicken, Melissa Clark. https://cooking.nytimes.com/recipes/1018857-pressure-cooker-coconut-curry-chicken",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 75,
+  "ingredients": [
+    { "name": "tomatoes", "quantity": 2, "unit": "each", "display": "2 large ripe tomatoes" },
+    { "name": "unsalted butter", "quantity": null, "unit": null, "display": "unsalted butter or ghee" },
+    { "name": "virgin coconut oil", "quantity": null, "unit": null, "display": "virgin coconut oil" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 large yellow onion" },
+    { "name": "garlic", "quantity": 3, "unit": "clove", "display": "3 cloves garlic" },
+    { "name": "ginger root", "quantity": 1, "unit": "inch", "display": "1 inch ginger" },
+    { "name": "cumin seeds", "quantity": null, "unit": null, "display": "cumin seeds" },
+    { "name": "ground cinnamon", "quantity": null, "unit": null, "display": "ground cinnamon" },
+    { "name": "cardamom pods", "quantity": null, "unit": null, "display": "cardamom pods" },
+    { "name": "ground coriander", "quantity": null, "unit": null, "display": "ground coriander" },
+    { "name": "ground turmeric", "quantity": null, "unit": null, "display": "ground turmeric" },
+    { "name": "crushed red pepper", "quantity": null, "unit": null, "display": "red pepper flakes" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "boneless skinless chicken thighs", "quantity": 1.25, "unit": "lb", "display": "1¼ lb chicken thighs, boneless skinless" },
+    { "name": "garam masala", "quantity": null, "unit": null, "display": "garam masala" },
+    { "name": "coconut milk", "quantity": 1, "unit": "can (13.5 oz)", "display": "1 can (13.5 oz) coconut milk" },
+    { "name": "basmati rice", "quantity": 1, "unit": "cup", "display": "1 cup basmati rice" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch cilantro" },
+    { "name": "plain greek yogurt", "quantity": 1, "unit": "cup", "display": "1 cup plain yogurt (optional)" }
+  ],
+  "instructions": [
+    {
+      "text": "Halve the tomatoes through their equators. Grate the cut sides on the large holes of a box grater set over a bowl, and discard the skins.",
+      "amounts": ["2 large ripe tomatoes (about 1 cup purée)"]
+    },
+    {
+      "text": "Finely chop the onion. Peel and grate the garlic and ginger, and place them in a small bowl with the cumin seeds.",
+      "amounts": ["1 large yellow onion", "3 cloves garlic", "1 Tbsp grated ginger", "½ tsp cumin seeds"]
+    },
+    {
+      "text": "Lightly crush the cardamom pods with the flat of a knife. In a small bowl, combine them with the cinnamon.",
+      "amounts": ["4 cardamom pods", "¼ tsp ground cinnamon"]
+    },
+    {
+      "text": "In another small bowl, combine the coriander, salt, turmeric, red pepper flakes and black pepper.",
+      "amounts": ["1 tsp ground coriander", "1½ tsp salt", "½ tsp ground turmeric", "⅛ tsp red pepper flakes", "⅛ tsp black pepper"]
+    },
+    {
+      "text": "Cut the chicken into 1 inch chunks.",
+      "amounts": ["1¼ lb chicken thighs"]
+    },
+    {
+      "text": "Select Sauté and heat the butter and coconut oil in the Instant Pot. Add the onion and cook, stirring often, until deeply browned; 12–18 minutes.",
+      "amounts": ["1½ Tbsp unsalted butter", "1½ Tbsp virgin coconut oil"]
+    },
+    {
+      "text": "Meanwhile, place the rice and water in a small pot with a tight-fitting lid. Bring to a boil, then cover, reduce the heat to low and cook until the water is absorbed; about 15 minutes. Remove from the heat and keep covered.",
+      "amounts": ["1 cup basmati rice", "1 cup water"]
+    },
+    {
+      "text": "Add the garlic mixture to the onions and cook until fragrant; about 2 minutes. Stir in the cardamom and cinnamon and cook for 1 minute more.",
+      "amounts": null
+    },
+    {
+      "text": "Stir in the coriander mixture, then the tomato purée and water. Scrape the bottom of the pot well so nothing is stuck, or the pot may show a burn warning.",
+      "amounts": ["¼ cup water"]
+    },
+    {
+      "text": "Stir in the chicken. Lock the lid, set the valve to Seal and pressure cook on Low for 4 minutes. The pot takes about 8 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, chop the cilantro.",
+      "amounts": ["2 Tbsp cilantro"]
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally; about 10 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "If the sauce is thin, transfer the chicken to a bowl with a slotted spoon. Select Sauté and simmer the sauce until thickened; about 5 minutes. Return the chicken to the pot and turn off Sauté.",
+      "amounts": null
+    },
+    {
+      "text": "Stir in the garam masala and coconut milk. Let the curry sit for 20 minutes so the flavors meld.",
+      "amounts": ["½–1 tsp garam masala", "¼ cup coconut milk"]
+    },
+    {
+      "text": "Fluff the rice with a fork.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide the rice between bowls, top with the curry and sprinkle with the cilantro. Add a spoonful of yogurt, if using.",
+      "amounts": ["¼ cup plain yogurt (optional)"]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "black-bean-soup",
+  "name": "Black Bean Soup (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Black Bean Soup, Mark Bittman. https://cooking.nytimes.com/recipes/1015847-pressure-cooker-black-bean-soup",
+  "servings": 2,
+  "proteins": ["pork"],
+  "total_time_minutes": 75,
+  "ingredients": [
+    { "name": "black beans", "quantity": 4, "unit": "oz", "display": "4 oz dried black beans" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 small yellow onion" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 cloves garlic" },
+    { "name": "chili powder", "quantity": null, "unit": null, "display": "chili powder" },
+    { "name": "cumin seeds", "quantity": null, "unit": null, "display": "cumin seeds" },
+    { "name": "dried oregano", "quantity": null, "unit": null, "display": "dried oregano" },
+    { "name": "spanish chorizo", "quantity": 3, "unit": "oz", "display": "3 oz Spanish chorizo" },
+    { "name": "bay leaves", "quantity": null, "unit": null, "display": "bay leaf" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "olive oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "avocado", "quantity": 1, "unit": "each", "display": "1 small avocado" },
+    { "name": "tomatoes", "quantity": 1, "unit": "each", "display": "1 plum tomato" },
+    { "name": "red onion", "quantity": 1, "unit": "each", "display": "1 small red onion" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch cilantro" },
+    { "name": "jalapeño pepper", "quantity": 1, "unit": "each", "display": "1 jalapeño (optional)" },
+    { "name": "lime", "quantity": 1, "unit": "each", "display": "1 lime" }
+  ],
+  "instructions": [
+    {
+      "text": "Pick over the beans and rinse them. There is no need to soak.",
+      "amounts": ["4 oz dried black beans"]
+    },
+    {
+      "text": "Chop the yellow onion. Peel and mince the garlic. Dice the chorizo.",
+      "amounts": ["¼ cup chopped yellow onion", "2 cloves garlic", "1½ oz Spanish chorizo"]
+    },
+    {
+      "text": "Select Sauté and heat the oil in the Instant Pot. Add the onion, chili powder, cumin seeds and oregano and cook, stirring, until the onion begins to soften; about 1 minute.",
+      "amounts": ["1 tsp olive oil", "1 tsp chili powder", "½ tsp cumin seeds", "½ tsp dried oregano"]
+    },
+    {
+      "text": "Add the water, beans, chorizo, garlic and bay leaf. Turn off Sauté.",
+      "amounts": ["1¾ cups water", "4 oz dried black beans", "1 bay leaf"]
+    },
+    {
+      "text": "Lock the lid, set the valve to Sealing and cook on High Pressure for 30 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "While the soup cooks, seed and dice the plum tomato. Finely chop the red onion. Chop the cilantro, and seed and dice the jalapeño, if using. Place them together in a bowl with the avocado, diced.",
+      "amounts": ["1 plum tomato", "2 Tbsp red onion", "2 Tbsp cilantro", "½ jalapeño (optional)", "1 small avocado"]
+    },
+    {
+      "text": "Add the lime juice and a pinch of salt to the salsa and toss gently.",
+      "amounts": ["1 Tbsp lime juice", "pinch salt"]
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally; about 15 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Open the lid, tilting it away from you. Discard the bay leaf, stir well and season with salt. The soup thickens as it stands.",
+      "amounts": ["½ tsp salt"]
+    },
+    {
+      "text": "To serve, ladle the soup into bowls and top with a large spoonful of the avocado salsa.",
+      "amounts": null
+    }
+  ]
+}

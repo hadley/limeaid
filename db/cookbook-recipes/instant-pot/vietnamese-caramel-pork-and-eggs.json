@@ -1,0 +1,88 @@
+{
+  "slug": "vietnamese-caramel-pork-and-eggs",
+  "name": "Vietnamese Caramel Pork and Eggs (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Vietnamese Caramel Pork and Eggs, Andrea Nguyen. https://cooking.nytimes.com/recipes/1021840-pressure-cooker-vietnamese-caramel-pork-and-eggs",
+  "servings": 2,
+  "proteins": ["pork"],
+  "total_time_minutes": 75,
+  "ingredients": [
+    { "name": "eggs", "quantity": 2, "unit": "each", "display": "2 large eggs" },
+    { "name": "sugar", "quantity": null, "unit": null, "display": "sugar" },
+    { "name": "rice vinegar", "quantity": null, "unit": null, "display": "rice vinegar" },
+    { "name": "boneless pork shoulder", "quantity": 0.75, "unit": "lb", "display": "¾ lb boneless pork shoulder" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 small yellow onion" },
+    { "name": "garlic", "quantity": 3, "unit": "clove", "display": "3 cloves garlic" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "canola oil" },
+    { "name": "fish sauce", "quantity": null, "unit": null, "display": "fish sauce" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black peppercorns" },
+    { "name": "coconut water", "quantity": 1, "unit": "cup", "display": "1 cup unsweetened coconut water" },
+    { "name": "red chili peppers", "quantity": 1, "unit": "each", "display": "1 Thai chile (optional)" },
+    { "name": "jasmine rice", "quantity": 1, "unit": "cup", "display": "1 cup jasmine rice" }
+  ],
+  "instructions": [
+    {
+      "text": "Place the eggs in a small pot and cover with cold water. Bring to a boil, then cover, remove from the heat and let stand for 10 minutes. Transfer to a bowl of cold water.",
+      "amounts": ["2 large eggs"]
+    },
+    {
+      "text": "Meanwhile, make the caramel. In a small saucepan over medium heat, stir together the sugar, vinegar and water until the sugar nearly dissolves; 60–90 seconds.",
+      "amounts": ["2 Tbsp sugar", "1 small pinch rice vinegar", "½ Tbsp water"]
+    },
+    {
+      "text": "Cook without stirring, swirling the pan often, until the caramel is a dark tea color and faintly smoking; 4–5 minutes. Turn off the heat and leave the pan on the burner until it turns burgundy; 1–2 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Move the pan off the heat and carefully stir in the water to dissolve the caramel. Set aside.",
+      "amounts": ["1½ Tbsp water"]
+    },
+    {
+      "text": "Cut the pork into pieces about 1 inch thick and 2–3 inches long, making sure each piece has both lean meat and fat.",
+      "amounts": ["¾ lb boneless pork shoulder"]
+    },
+    {
+      "text": "Thinly slice half the onion. Peel and smash the garlic.",
+      "amounts": ["½ small yellow onion", "3 cloves garlic"]
+    },
+    {
+      "text": "Select Sauté on High and heat the oil in the Instant Pot. Brown the pork on all sides in 2 batches; about 2 minutes per side. Transfer to a plate.",
+      "amounts": ["1 Tbsp canola oil"]
+    },
+    {
+      "text": "Return the pork and its juices to the pot. Add the caramel, fish sauce, onion, garlic, peppercorns and coconut water, and scrape up any browned bits. Turn off Sauté.",
+      "amounts": ["1¼ Tbsp fish sauce", "¾ tsp black peppercorns", "1 cup unsweetened coconut water"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 12 minutes. The pot takes about 8 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, peel the eggs. Thinly slice the chile, if using.",
+      "amounts": ["1 Thai chile (optional)"]
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 10 minutes, then quick release the remaining pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the pork to a bowl with tongs and cover loosely. Strain the cooking liquid through a sieve into a bowl and spoon off the fat.",
+      "amounts": null
+    },
+    {
+      "text": "Place the rice and water in a small pot with a tight-fitting lid. Bring to a boil, then cover, reduce the heat to low and cook until the water is absorbed; about 15 minutes.",
+      "amounts": ["1 cup jasmine rice", "1 cup water"]
+    },
+    {
+      "text": "Meanwhile, return the liquid to the Instant Pot. Select Sauté on High and boil until reduced to about ½ cup; 10–15 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Add the pork and eggs and simmer, stirring gently, until heated through and coated in the dark sauce; 3–5 minutes. Turn off the pot and let rest for 5 minutes. Taste and add a little more fish sauce or sugar if needed.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide the rice between bowls and top with the pork, halved eggs and sauce. Mash the chile into a little sauce in a small dish for dipping, if using.",
+      "amounts": null
+    }
+  ]
+}
