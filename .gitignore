@@ -7,5 +7,5 @@
 db/seed/*-batch.json
 db/seed/*.batch.json
 db/mealime.sqlite
-mealime-catalog.json
+db/seed/mealime-catalog.json
 /backups/

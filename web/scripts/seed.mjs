@@ -34,7 +34,7 @@ async function assertEmptyDatabase(client, { lock = false } = {}) {
 // Bootstrap historical Mealime ratings only on a new database. They have no
 // dates or associated cook, so use the seed timestamp and leave entry_id null.
 async function seedRatings(client, root) {
-  const file = path.join(root, "user-ratings.csv");
+  const file = path.join(root, "db/seed/user-ratings.csv");
   if (!fs.existsSync(file)) return null;
   const ratingMap = { 2: "disliked", 3: "disliked", 4: "liked", 5: "loved" };
   const ratings = fs

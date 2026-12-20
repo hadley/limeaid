@@ -77,7 +77,7 @@ create index if not exists grocery_items_meal_plan_idx on grocery_items (meal_pl
 
 -- Grocery-store department per canonical ingredient name. Populated from
 -- db/seed/ingredient-classifications.csv, produced by
--- scrape-recipes/classify-ingredients.R (LLM classification).
+-- db/seed/classify-ingredients.R (LLM classification).
 create table if not exists ingredient_departments (
   name       text primary key,   -- canonical ingredient name
   department text not null
@@ -86,7 +86,7 @@ create table if not exists ingredient_departments (
 -- Kitchen storage location per canonical ingredient name (Fridge, Freezer,
 -- Pantry, Spice Rack, Bench). Used to group the cook page's ingredient
 -- list. Populated from db/seed/ingredient-classifications.csv, produced by
--- scrape-recipes/classify-ingredients.R (LLM classification).
+-- db/seed/classify-ingredients.R (LLM classification).
 create table if not exists ingredient_locations (
   name     text primary key,   -- canonical ingredient name
   location text not null

@@ -14,7 +14,7 @@
 # after changing the prompt/departments/locations.
 #
 # NOTE: this costs money. Check with the user before running.
-# Run from the repo root: Rscript scrape-recipes/classify-ingredients.R
+# Run from the repo root: Rscript db/seed/classify-ingredients.R
 library(ellmer)
 library(jsonlite)
 

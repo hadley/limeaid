@@ -1,6 +1,6 @@
 // Kitchen storage locations. pg-free so client components can import this.
 // Classifications come from the ingredient_locations table (see
-// scrape-recipes/classify-ingredients.R); this is just display order.
+// db/seed/classify-ingredients.R); this is just display order.
 export const LOCATION_ORDER = [
   "Fridge",
   "Freezer",

@@ -19,7 +19,7 @@ recipe catalog and personalized with my own ratings and cooking history.
 
 - Next.js + React in `web/`, deployed on Vercel
 - Postgres (schema in `db/schema.sql`), seeded from `db/seed/`
-- Scraping and data-prep scripts (R) in `scrape-recipes/`
+- Scraping and data-prep scripts (R) in `db/seed/`
 
 ## Development
 

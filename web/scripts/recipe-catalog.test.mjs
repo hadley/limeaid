@@ -46,7 +46,7 @@ const edit = (root, slug, data) =>
 
 function fixture(root) {
   fs.mkdirSync(path.join(root, "db/seed"), { recursive: true });
-  fs.mkdirSync(path.join(root, "db/recipe-edits"));
+  fs.mkdirSync(path.join(root, "db/recipe-edits"), { recursive: true });
   updateBase(root, [recipe("weeknight", { mealime_id: 42 }), recipe("older")]);
   updateClasses(root, [
     '"lime","Produce","Fridge"',
@@ -259,7 +259,7 @@ describe(
       const { client, root } = await dbFixture(t);
       edit(root, "weeknight", { name: "Edited in seed" });
       fs.writeFileSync(
-        path.join(root, "user-ratings.csv"),
+        path.join(root, "db/seed/user-ratings.csv"),
         "slug,name,rating,is_pro,in_catalog,variant_id,recipe_id\nweeknight,Example,5,False,yes,42,42\n",
       );
       const firstSeed = await seedDatabase(client, root);

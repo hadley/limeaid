@@ -45,7 +45,7 @@ filtering, pantry tracking, serving scaling, multi-user.
   To-buy items group by department (alphabetical within) from
   `ingredient_departments`, seeded from
   `db/seed/ingredient-classifications.csv` (297 names; produced by
-  `scrape-recipes/classify-ingredients.R`, LLM batch classification —
+  `db/seed/classify-ingredients.R`, LLM batch classification —
   department + kitchen location in one job).
   Department "Pantry Staples" in that CSV (garlic, broth, eggs, basmati
   rice, tomato paste, frozen peas/corn) routes items into the staples
@@ -139,7 +139,7 @@ The cook mode ingredients page groups by kitchen *storage location* —
 Fridge / Freezer / Spice Rack / Pantry / Bench — from the
 `ingredient_locations` table, seeded from
 `db/seed/ingredient-classifications.csv` (one LLM batch job,
-`scrape-recipes/classify-ingredients.R`, classifies both grocery
+`db/seed/classify-ingredients.R`, classifies both grocery
 department and kitchen location per ingredient).
 
 ## Architecture

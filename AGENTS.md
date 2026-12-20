@@ -8,12 +8,12 @@ below is the seed catalog.
 Scraping stage: complete. Full recipe JSON (2-servings US variant) saved to
 `recipes-full/<slug>.json` alongside images `recipes-full/<slug>.<jpeg|jpg>`;
 both gitignored. Corpus: 2,791 recipes — the COMPLETE app catalog (2,764
-recipes incl. all 793 Pro, per `mealime-catalog.json`) plus 27 website-only
+recipes incl. all 793 Pro, per `db/seed/mealime-catalog.json`) plus 27 website-only
 delisted extras. The website index covers only ~60% of the catalog: it
 excludes ALL Pro recipes and other unlisted ones, and the sitemap excludes
 Pro too, but Pro recipe PAGES are still live on the website (just orphaned).
 
-Full catalog: `mealime-catalog.json` = dump of the authenticated app API
+Full catalog: `db/seed/mealime-catalog.json` = dump of the authenticated app API
 endpoint `POST https://api.mealime.com/api/v2/get_builder_data` (auth:
 `authorization: Token token=...`, body `{"source":"my-web","client_id":...}`;
 captured from the my.mealime.com "Start a New Meal Plan" flow via Chrome
@@ -29,9 +29,9 @@ endpoint: `POST /api/v2/get_user` (whole account: recipe_ratings keyed by
 recipe_id, favourites, history of meal plans with is_cooked flags). There is
 NO recipe-catalog REST endpoint.
 
-User data (Hadley's account, extracted 2026-09): `user-ratings.csv` (149
-ratings, slug/name/rating/is_pro/recipe_id), `user-favourites.csv` (4),
-`user-cooked-history.csv` (times-cooked per recipe, 1 unresolved variant id).
+User data (Hadley's account, extracted 2026-09): `db/seed/user-ratings.csv` (149
+ratings, slug/name/rating/is_pro/recipe_id), `db/seed/user-favourites.csv` (4),
+`db/seed/user-cooked-history.csv` (times-cooked per recipe, 1 unresolved variant id).
 Raw dump with auth token was in /tmp (not committed).
 
 ## Site structure
@@ -67,7 +67,7 @@ Raw dump with auth token was in /tmp (not committed).
 
 ## Scripts
 
-- `scrape-recipes/scrape-catalog.R`: scrapes catalog recipes missing from the
+- `db/seed/scrape-catalog.R`: scrapes catalog recipes missing from the
   corpus (Pro + unlisted — invisible to the index). Pass 1 derives the slug
   from the name (drop stopwords with/a/an/and/of, apostrophe→hyphen,
   stringi transliteration; ~99.9% accurate) and fetches the website page,
@@ -76,7 +76,7 @@ Raw dump with auth token was in /tmp (not committed).
   ruleset, community rating from variant_meta) so import-recipes.R consumes
   it unchanged; caveat: CDN files' altVariants list only the 2-servings US
   variant (no metric/4/6-serving). Resumable; idempotent.
-- `scrape-recipes/import-recipes.R`: reads `recipes-full/*.json`, filters to
+- `db/seed/import-recipes.R`: reads `recipes-full/*.json`, filters to
   `schemaMetadata$category == "Dinner"` (2148 of 2791), writes
   `db/seed/recipes.jsonl` matching the `recipes` table in db/schema.sql.
   Emits structured JSONB shapes: `ingredients` = [{name, quantity, unit,
@@ -99,7 +99,7 @@ Raw dump with auth token was in /tmp (not committed).
   (broth, fish sauce, anchovy) don't classify. bacon/prosciutto are
   pork. Known coverage gaps fixed by spot-checking: lamb, prosciutto,
   sole.
-- `scrape-recipes/classify-ingredients.R`: one LLM batch job (OpenAI Batch
+- `db/seed/classify-ingredients.R`: one LLM batch job (OpenAI Batch
   API via ellmer, gpt-6-luna) classifying every canonical ingredient name
   into a grocery department AND a kitchen location; writes
   `db/seed/ingredient-classifications.csv` (name, department, location),
