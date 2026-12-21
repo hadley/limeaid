@@ -1,0 +1,80 @@
+{
+  "slug": "gochujang-chicken",
+  "name": "Gochujang chicken with jasmine rice and sesame cucumber",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "boneless skinless chicken thighs", "quantity": 0.75, "unit": "lb", "display": "¾ lb boneless skinless chicken thighs" },
+    { "name": "jasmine rice", "quantity": 0.75, "unit": "cup", "display": "¾ cup jasmine rice" },
+    { "name": "english cucumber", "quantity": 1, "unit": "each", "display": "1 English cucumber" },
+    { "name": "green onions (scallions)", "quantity": 2, "unit": "each", "display": "2 green onions (scallions)" },
+    { "name": "sesame seeds", "quantity": 1, "unit": "tbsp", "display": "1 Tbsp sesame seeds" },
+    { "name": "gochujang", "quantity": 1, "unit": "tbsp", "display": "1 Tbsp gochujang" },
+    { "name": "honey", "quantity": null, "unit": null, "display": "honey" },
+    { "name": "soy sauce", "quantity": null, "unit": null, "display": "soy sauce" },
+    { "name": "rice vinegar", "quantity": null, "unit": null, "display": "rice vinegar" },
+    { "name": "toasted sesame oil", "quantity": null, "unit": null, "display": "toasted sesame oil" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" }
+  ],
+  "instructions": [
+    {
+      "text": "Outdoors, fill a charcoal chimney about three-quarters full. Set it on the grill’s charcoal grate and light it, keeping the grill clear of anything that can burn.",
+      "amounts": null
+    },
+    {
+      "text": "Trim and slice the cucumber into thin half-moons. Toss with salt in a colander and let drain while you prepare the glaze.",
+      "amounts": ["1 English cucumber", "¼ tsp salt"]
+    },
+    {
+      "text": "Thinly slice the scallions and put them in a bowl with the sesame seeds for the cucumber.",
+      "amounts": ["2 green onions", "1 Tbsp sesame seeds"]
+    },
+    {
+      "text": "Whisk the gochujang, honey, soy sauce, rice vinegar and water in a small bowl. Reserve the glaze away from the raw chicken and set out a clean brush.",
+      "amounts": ["1 Tbsp gochujang", "1 Tbsp honey", "2 tsp soy sauce", "1 tsp rice vinegar", "1 Tbsp water"]
+    },
+    {
+      "text": "Drain and blot the cucumber. Toss it with the scallions, sesame seeds, rice vinegar and sesame oil. Refrigerate until serving.",
+      "amounts": ["1 Tbsp rice vinegar", "1 tsp toasted sesame oil"]
+    },
+    {
+      "text": "Rinse the rice and drain well. Add it and the water to a lidded pot, bring to a boil, then cover and reduce the heat to low. Cook until the water is absorbed and the rice is tender; 15–18 minutes.",
+      "amounts": ["¾ cup jasmine rice", "¾ cup water"]
+    },
+    {
+      "text": "While the rice cooks, pat the chicken dry on a separate tray and rub with vegetable oil and salt. Wash your hands and wash and sanitize any tools that touched the raw chicken.",
+      "amounts": ["¾ lb boneless skinless chicken thighs", "1 tsp neutral vegetable oil", "¼ tsp salt"]
+    },
+    {
+      "text": "When the top coals are lightly ashed over, about 15–20 minutes, bank all the coals on one side to make direct and indirect zones. Set the cooking grate in place, close the lid with the vent over the empty side, and adjust the vents to hold 375–425°F. Clean the hot grate.",
+      "amounts": null
+    },
+    {
+      "text": "Unfold the thighs over indirect heat, close the lid and set a timer for 10 minutes. Check the rice while the chicken cooks.",
+      "amounts": null
+    },
+    {
+      "text": "Take the rice off the heat once tender and leave it covered until serving.",
+      "amounts": null
+    },
+    {
+      "text": "After about 10–14 minutes of indirect cooking, check the chicken with a thermometer. Once the thickest parts reach at least 165°F, move it over direct heat with the lid open. Sear until browned, turning once; 1–2 minutes per side.",
+      "amounts": null
+    },
+    {
+      "text": "Move the chicken back to indirect heat and use the clean brush to coat both sides with the reserved glaze. Close the lid until glossy and the thickest parts reach 175–185°F; about 2–4 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the chicken with clean tongs to a clean plate and let it rest for 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, fluff the rice and divide it between bowls. Add the glazed chicken and sesame cucumber.",
+      "amounts": null
+    }
+  ]
+}

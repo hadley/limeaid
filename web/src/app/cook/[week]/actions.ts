@@ -1,14 +1,10 @@
 "use server";
 
 import { refresh } from "next/cache";
-import type { Rating } from "@/lib/ratings";
+import type { Rating, RecipeRating } from "@/lib/ratings";
 import { setNote, type RecipeNote } from "@/lib/notes";
-import {
-  getCookEntries,
-  setCooked,
-  setRating,
-  type CookEntry,
-} from "@/lib/cook";
+import { setRating } from "@/lib/recipe-ratings";
+import { getCookEntries, setCooked, type CookEntry } from "@/lib/cook";
 
 export async function toggleCooked(
   weekStart: string,
@@ -22,12 +18,12 @@ export async function toggleCooked(
 
 export async function rate(
   weekStart: string,
-  recipeId: number,
+  entryId: number,
   rating: Rating | null,
-): Promise<CookEntry[]> {
-  await setRating(recipeId, rating);
+): Promise<RecipeRating[]> {
+  const ratings = await setRating(weekStart, entryId, rating);
   refresh();
-  return getCookEntries(weekStart);
+  return ratings;
 }
 
 // Save (or, with an empty note, remove) this cook's note. Returns the

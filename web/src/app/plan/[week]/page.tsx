@@ -1,7 +1,13 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { ensurePlan, getPicks, hasCookedPlan, suggestionPage } from "@/lib/plan";
+import {
+  ensurePlan,
+  getPicks,
+  hasCookedPlan,
+  suggestionPage,
+  weekWeather,
+} from "@/lib/plan";
 import { getNovelty } from "@/lib/settings";
 import { isDate, today } from "@/lib/week";
 import { Filters } from "@/app/recipes/filters";
@@ -19,9 +25,9 @@ export default async function PlanWeekPage({
   if (!isDate(week)) notFound();
 
   await ensurePlan(week);
-  const novelty = await getNovelty();
+  const [novelty, weather] = await Promise.all([getNovelty(), weekWeather(week)]);
   const [page, picks] = await Promise.all([
-    suggestionPage(week, novelty, 0, q, protein),
+    suggestionPage(week, novelty, weather, 0, q, protein),
     getPicks(week),
   ]);
 
@@ -49,7 +55,8 @@ export default async function PlanWeekPage({
         <Filters />
       </Suspense>
       <Picker
-        key={`${q}|${protein}|${novelty}`}
+        key={JSON.stringify([week, q, protein, novelty, weather])}
+        weather={weather}
         week={week}
         novelty={novelty}
         q={q}

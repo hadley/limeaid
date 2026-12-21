@@ -1,0 +1,88 @@
+{
+  "slug": "cheeseburgers-with-corn-and-pickle-slaw",
+  "name": "Cheeseburgers with grilled corn and pickle slaw",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": ["beef"],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "lean ground beef", "quantity": 0.75, "unit": "lb", "display": "¾ lb lean ground beef" },
+    { "name": "whole grain buns or rolls", "quantity": 2, "unit": "each", "display": "2 whole grain buns or rolls" },
+    { "name": "cheddar cheese", "quantity": 2, "unit": "oz", "display": "2 oz cheddar cheese" },
+    { "name": "corn", "quantity": 2, "unit": "ear", "display": "2 ears corn" },
+    { "name": "broccoli slaw", "quantity": 1, "unit": "bag (12 oz)", "display": "1 bag (12 oz) broccoli slaw" },
+    { "name": "dill pickles", "quantity": 1, "unit": "jar", "display": "1 jar dill pickles" },
+    { "name": "mayonnaise", "quantity": null, "unit": null, "display": "mayonnaise" },
+    { "name": "dijon mustard", "quantity": null, "unit": null, "display": "dijon mustard" },
+    { "name": "unsalted butter", "quantity": 1, "unit": "tbsp", "display": "1 Tbsp unsalted butter" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" }
+  ],
+  "instructions": [
+    {
+      "text": "Light a charcoal chimney outdoors on the grill’s charcoal grate. Let the coals heat until the top ones are beginning to ash over; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Whisk the mayonnaise, pickle brine, mustard and pepper in a medium bowl.",
+      "amounts": ["2 Tbsp mayonnaise", "1 Tbsp dill pickle brine", "1 tsp dijon mustard", "⅛ tsp black pepper"]
+    },
+    {
+      "text": "Finely chop the pickles and toss them and the broccoli slaw with the dressing. Refrigerate the slaw until serving.",
+      "amounts": ["¼ cup chopped dill pickles", "6 oz broccoli slaw"]
+    },
+    {
+      "text": "Shuck the corn, pull off the silk and rub the ears lightly with oil.",
+      "amounts": ["2 ears corn", "2 tsp neutral vegetable oil"]
+    },
+    {
+      "text": "Split the buns and set them aside for toasting.",
+      "amounts": ["2 whole grain buns"]
+    },
+    {
+      "text": "Slice the cheddar thinly so it melts quickly on the burgers.",
+      "amounts": ["2 oz cheddar cheese"]
+    },
+    {
+      "text": "When the coals are ready, bank them on one side for direct heat and leave the other side empty for indirect heat. Set the cooking grate in place, open the vents and preheat with the lid closed for 5 minutes. Scrape the grate clean.",
+      "amounts": null
+    },
+    {
+      "text": "Start the corn on the indirect side. Close the lid and cook, turning halfway, until the kernels are tender when pierced; 8–10 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "While the corn cooks, divide the beef into two portions and gently shape into ¾-inch-thick patties a little wider than the buns. Press a shallow dimple into the center of each, then wash your hands.",
+      "amounts": ["¾ lb lean ground beef"]
+    },
+    {
+      "text": "Season the patties on both sides with salt and pepper. Keep them on a raw-meat plate until the corn is off the grill.",
+      "amounts": ["½ tsp salt", "¼ tsp black pepper"]
+    },
+    {
+      "text": "Roll the corn over direct heat, lid open, until the kernels are lightly charred in spots; 3–5 minutes. Transfer to a platter, rub with butter, sprinkle with salt and cover loosely to keep warm.",
+      "amounts": ["1 Tbsp unsalted butter", "¼ tsp salt"]
+    },
+    {
+      "text": "Toast the buns cut side down over direct heat, lid open, until lightly browned; 30–60 seconds. Move them to clean plates.",
+      "amounts": null
+    },
+    {
+      "text": "Sear the patties over direct heat with the lid open until well browned on both sides; 3–4 minutes per side. Move them to indirect heat.",
+      "amounts": null
+    },
+    {
+      "text": "Top the patties with cheddar and close the lid. Cook until the cheese melts and an instant-read thermometer inserted sideways into each center reads 160°F; start checking after about 1 minute.",
+      "amounts": null
+    },
+    {
+      "text": "Use a clean spatula to move the burgers onto the toasted buns.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, add a spoonful of pickle slaw to each cheeseburger and serve the rest alongside the grilled corn.",
+      "amounts": null
+    }
+  ]
+}

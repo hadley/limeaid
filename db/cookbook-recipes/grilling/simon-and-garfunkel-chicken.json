@@ -1,0 +1,80 @@
+{
+  "slug": "simon-and-garfunkel-chicken",
+  "name": "Simon & Garfunkel chicken with grilled zucchini and lemon couscous",
+  "source": "Inspired by AmazingRibs’ Simon & Garfunkel Grilled Chicken: https://amazingribs.com/tested-recipes/chicken-recipes/simon-garfunkel-chicken-recipe/",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 55,
+  "ingredients": [
+    { "name": "bone-in skin-on chicken thighs", "quantity": 1, "unit": "lb", "display": "1 lb bone-in skin-on chicken thighs" },
+    { "name": "parsley flakes", "quantity": null, "unit": null, "display": "parsley flakes" },
+    { "name": "dried sage", "quantity": null, "unit": null, "display": "dried sage" },
+    { "name": "dried rosemary", "quantity": null, "unit": null, "display": "dried rosemary" },
+    { "name": "dried thyme", "quantity": null, "unit": null, "display": "dried thyme" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra virgin olive oil" },
+    { "name": "zucchini squash", "quantity": 2, "unit": "each", "display": "2 zucchini squash" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 bunch Italian flat-leaf parsley" },
+    { "name": "whole wheat couscous", "quantity": 0.75, "unit": "cup", "display": "¾ cup whole wheat couscous" }
+  ],
+  "instructions": [
+    {
+      "text": "Outdoors, fill a charcoal chimney about three-quarters full. Set it on the grill’s charcoal grate and light it, keeping the grill clear of anything that can burn.",
+      "amounts": null
+    },
+    {
+      "text": "Cut the zucchini lengthwise into broad planks. Toss them with olive oil, salt and pepper on a tray.",
+      "amounts": ["2 zucchini squash", "2 tsp extra virgin olive oil", "¼ tsp salt", "⅛ tsp black pepper"]
+    },
+    {
+      "text": "Zest the lemon and squeeze its juice into a small bowl. Chop the parsley leaves and set them beside the bowl.",
+      "amounts": ["1 lemon", "¼ cup Italian flat-leaf parsley leaves"]
+    },
+    {
+      "text": "Crush the rosemary between your fingers. Stir it together with the parsley flakes, sage, thyme, salt and pepper in a small bowl.",
+      "amounts": ["½ tsp dried rosemary", "1 tsp parsley flakes", "½ tsp dried sage", "½ tsp dried thyme", "¾ tsp salt", "¼ tsp black pepper"]
+    },
+    {
+      "text": "Pat the chicken dry on a separate tray. Rub it with olive oil and the herb mixture. Wash your hands and wash and sanitize any tools that touched the raw chicken.",
+      "amounts": ["1 lb bone-in skin-on chicken thighs", "1 tsp extra virgin olive oil"]
+    },
+    {
+      "text": "When the top coals are lightly ashed over, about 15–20 minutes, bank all the coals on one side to make direct and indirect zones. Set the cooking grate in place, close the lid with the vent over the empty side, and adjust the vents to hold 350–375°F. Clean the hot grate.",
+      "amounts": null
+    },
+    {
+      "text": "Put the chicken skin side up over indirect heat. Close the lid and set a timer for 25 minutes. Start the couscous and zucchini during the last few minutes of this first cook.",
+      "amounts": null
+    },
+    {
+      "text": "After the chicken has cooked for about 20 minutes, bring the water and salt to a boil in a small saucepan.",
+      "amounts": ["¾ cup water", "¼ tsp salt"]
+    },
+    {
+      "text": "Stir the couscous into the boiling water. Take the pan off the heat, cover and let it stand until tender; about 5 minutes.",
+      "amounts": ["¾ cup whole wheat couscous"]
+    },
+    {
+      "text": "While the couscous steeps, grill the zucchini over direct heat with the lid open until marked and tender; 2–3 minutes per side. Use separate vegetable tongs and transfer the zucchini to a clean plate.",
+      "amounts": null
+    },
+    {
+      "text": "Check the chicken with a thermometer. When the thickest parts reach about 165°F, away from the bone, move it skin side down over direct heat with the lid open. Turn as needed until the skin crisps; 2–4 minutes. If it browns early, move it back to indirect heat and close the lid. Finish at 175–185°F, away from the bone.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the chicken with clean tongs to a clean plate and let it rest for 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Fluff the couscous with a fork and fold in the lemon zest, lemon juice, parsley and remaining olive oil.",
+      "amounts": ["1 Tbsp juice from lemon", "2 tsp extra virgin olive oil"]
+    },
+    {
+      "text": "To serve, divide the lemon couscous and zucchini between plates and add the herb-grilled chicken.",
+      "amounts": null
+    }
+  ]
+}

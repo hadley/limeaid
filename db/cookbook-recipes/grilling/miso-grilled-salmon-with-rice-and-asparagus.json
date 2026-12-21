@@ -1,0 +1,96 @@
+{
+  "slug": "miso-grilled-salmon-with-rice-and-asparagus",
+  "name": "Miso grilled salmon with rice and asparagus",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": ["seafood"],
+  "total_time_minutes": 40,
+  "ingredients": [
+    { "name": "salmon fillet", "quantity": 0.75, "unit": "lb", "display": "¾ lb skin-on salmon fillet" },
+    { "name": "jasmine rice", "quantity": 0.75, "unit": "cup", "display": "¾ cup jasmine rice" },
+    { "name": "asparagus", "quantity": 0.5, "unit": "lb", "display": "½ lb asparagus" },
+    { "name": "green onions (scallions)", "quantity": 2, "unit": "each", "display": "2 scallions" },
+    { "name": "white miso", "quantity": 1, "unit": "tbsp", "display": "1 Tbsp white miso" },
+    { "name": "ginger root", "quantity": 0.5, "unit": "inch", "display": "½ inch ginger root" },
+    { "name": "honey", "quantity": null, "unit": null, "display": "honey" },
+    { "name": "rice vinegar", "quantity": null, "unit": null, "display": "rice vinegar" },
+    { "name": "soy sauce", "quantity": null, "unit": null, "display": "soy sauce" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" },
+    { "name": "toasted sesame oil", "quantity": null, "unit": null, "display": "toasted sesame oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" }
+  ],
+  "instructions": [
+    {
+      "text": "Light a chimney of charcoal on the charcoal grate of an outdoor grill, clear of structures and overhangs. Let the coals catch until the top ones start to ash over; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Rinse the rice in a fine-mesh sieve under cool water until the water runs mostly clear. Drain well.",
+      "amounts": ["¾ cup jasmine rice"]
+    },
+    {
+      "text": "Combine the rice and water in a small pot with a tight-fitting lid. Bring to a boil, then cover and reduce the heat to low. Cook until the rice is tender and the water is absorbed; 12–15 minutes.",
+      "amounts": ["¾ cup water"]
+    },
+    {
+      "text": "While the rice cooks, trim the woody ends off the asparagus. Toss the spears with oil and salt on a tray.",
+      "amounts": ["½ lb asparagus", "2 tsp neutral vegetable oil", "¼ tsp salt"]
+    },
+    {
+      "text": "Thinly slice the scallions and set them aside for the rice.",
+      "amounts": ["2 scallions"]
+    },
+    {
+      "text": "Peel and finely grate the ginger into a small bowl. Whisk in the miso, honey, vinegar, soy sauce and water until the glaze is smooth.",
+      "amounts": ["½ inch ginger root", "1 Tbsp white miso", "2 tsp honey", "2 tsp rice vinegar", "1 tsp soy sauce", "1 tsp water"]
+    },
+    {
+      "text": "Spoon some glaze into a separate bowl for serving. Keep that bowl and its spoon away from the fish while it cooks.",
+      "amounts": null
+    },
+    {
+      "text": "On a separate board, cut the salmon into equal portions and pat them dry. Rub the skin with oil and refrigerate the fish on its own tray until the grill is ready. Wash your hands and clean the board and knife.",
+      "amounts": ["¾ lb skin-on salmon fillet", "1 tsp neutral vegetable oil"]
+    },
+    {
+      "text": "Bank the lit coals on one side of the grill for direct heat and leave the other side empty for indirect heat. Set the cooking grate in place, open the vents and close the lid. Heat to 400–450°F at the lid; 5–10 minutes. Scrub the grate clean.",
+      "amounts": null
+    },
+    {
+      "text": "While the grill heats, take the rice off the heat once it is tender. Let it stand, covered, for at least 5 minutes and keep it covered until serving.",
+      "amounts": null
+    },
+    {
+      "text": "Set the salmon skin-side down over direct heat, leaving a clean section for the asparagus. Close the lid and grill until the skin is crisp and releases easily; 3–4 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Slide the salmon to the indirect side without flipping it. Close the lid between tasks and let the salmon cook while you grill the asparagus.",
+      "amounts": null
+    },
+    {
+      "text": "Lay the asparagus across the clean section of grate over direct heat and close the lid. When the undersides start to char, after 2–3 minutes, turn the spears with tongs that have not touched the fish.",
+      "amounts": null
+    },
+    {
+      "text": "While the asparagus finishes, check the salmon with an instant-read thermometer inserted sideways into the thickest part of each piece. When a piece reaches about 135°F, usually after 3–6 minutes on indirect heat, use a clean brush to coat the top thinly with glaze from the brushing bowl. Close the lid and cook on indirect heat until the glaze is glossy and each piece reaches 145°F; 1–3 minutes more. Discard any glaze left in the brushing bowl.",
+      "amounts": null
+    },
+    {
+      "text": "As soon as the asparagus is bright green, lightly charred and just tender, after 4–6 minutes total, lift it onto a clean plate with the asparagus tongs. Let the salmon finish if it needs longer.",
+      "amounts": null
+    },
+    {
+      "text": "Lift the salmon onto a clean plate with a clean spatula.",
+      "amounts": null
+    },
+    {
+      "text": "Fluff the rice with a fork and fold in the scallions and sesame oil.",
+      "amounts": ["1 tsp toasted sesame oil"]
+    },
+    {
+      "text": "To serve, divide the rice and asparagus between plates, add the salmon and spoon the reserved glaze over the fish.",
+      "amounts": null
+    }
+  ]
+}

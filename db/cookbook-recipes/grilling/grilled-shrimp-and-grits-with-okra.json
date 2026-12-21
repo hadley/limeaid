@@ -1,0 +1,98 @@
+{
+  "slug": "grilled-shrimp-and-grits-with-okra",
+  "name": "Grilled shrimp and grits with okra",
+  "source": "Inspired by AmazingRibs, Grilled Shrimp and Grits: https://amazingribs.com/tested-recipes/seafood-recipes/grilled-shrimp-and-grits-recipe/",
+  "servings": 2,
+  "proteins": ["seafood"],
+  "total_time_minutes": 50,
+  "ingredients": [
+    { "name": "fresh or frozen raw peeled shrimp", "quantity": 0.75, "unit": "lb", "display": "¾ lb fresh or frozen raw peeled shrimp, large and deveined" },
+    { "name": "stone-ground grits", "quantity": 0.5, "unit": "cup", "display": "½ cup stone-ground grits" },
+    { "name": "chicken or vegetable broth", "quantity": 2, "unit": "cup", "display": "2 cups low-sodium chicken or vegetable broth" },
+    { "name": "cheddar cheese", "quantity": 2, "unit": "oz", "display": "2 oz sharp cheddar cheese" },
+    { "name": "unsalted butter", "quantity": 2, "unit": "tbsp", "display": "2 Tbsp unsalted butter" },
+    { "name": "green onions (scallions)", "quantity": 2, "unit": "each", "display": "2 scallions" },
+    { "name": "okra", "quantity": 0.5, "unit": "lb", "display": "½ lb fresh okra" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 bunch flat-leaf parsley" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" },
+    { "name": "smoked paprika", "quantity": null, "unit": null, "display": "smoked paprika" },
+    { "name": "garlic powder", "quantity": null, "unit": null, "display": "garlic powder" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" }
+  ],
+  "instructions": [
+    {
+      "text": "Light a chimney of charcoal on the charcoal grate of an outdoor grill, clear of structures and overhangs. Let the coals catch until the top ones start to ash over; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Bring the broth to a boil in a small saucepan.",
+      "amounts": ["2 cups low-sodium chicken or vegetable broth"]
+    },
+    {
+      "text": "Whisk the grits gradually into the boiling broth. Reduce the heat to low and simmer gently, stirring every few minutes while you prep and heat the grill, until thick and tender; 25–40 minutes, depending on the grind.",
+      "amounts": ["½ cup stone-ground grits"]
+    },
+    {
+      "text": "Grate the cheddar and thinly slice the scallions. Put them together in a bowl for the grits.",
+      "amounts": ["½ cup grated sharp cheddar cheese", "2 scallions"]
+    },
+    {
+      "text": "Chop the parsley and cut the butter into small pieces. Put them together in a clean bowl and squeeze in the juice from half the lemon. Keep the bowl away from the raw shrimp and cut the remaining lemon into wedges.",
+      "amounts": ["2 Tbsp chopped flat-leaf parsley", "1 Tbsp unsalted butter", "1 lemon, for juice and wedges"]
+    },
+    {
+      "text": "Dry the okra well and trim the dry stem tips without cutting into the pods. Toss the whole pods with oil and salt.",
+      "amounts": ["½ lb fresh okra", "2 tsp neutral vegetable oil", "¼ tsp salt"]
+    },
+    {
+      "text": "Pat the shrimp dry on a separate tray. If starting with frozen shrimp, thaw them in the refrigerator beforehand.",
+      "amounts": ["¾ lb fresh or frozen raw peeled shrimp, large and deveined"]
+    },
+    {
+      "text": "Toss the shrimp with oil, smoked paprika, garlic powder and salt.",
+      "amounts": ["2 tsp neutral vegetable oil", "½ tsp smoked paprika", "¼ tsp garlic powder", "¼ tsp salt"]
+    },
+    {
+      "text": "Thread the shrimp through the head and tail ends onto metal skewers, leaving a little room between them. Refrigerate on their tray until the grill is ready. Wash your hands after handling the shrimp.",
+      "amounts": null
+    },
+    {
+      "text": "Bank the lit coals on one side of the grill for direct heat and leave the other side empty for indirect heat. Set the cooking grate in place, open the vents and close the lid. Heat to 400–450°F at the lid; 5–10 minutes. Scrub the grate clean.",
+      "amounts": null
+    },
+    {
+      "text": "Once the grits are tender, take them off the heat. Stir in the cheddar, scallions, butter and pepper. Cover to keep warm; stir in hot water if the grits thicken too much before serving.",
+      "amounts": ["1 Tbsp unsalted butter", "¼ tsp black pepper", "1–2 Tbsp hot water (as needed)"]
+    },
+    {
+      "text": "Lay the okra across the grate over direct heat. Close the lid and grill until the undersides start to blister; about 3 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Turn the okra with clean tongs. Set the shrimp skewers alongside over direct heat, using a separate utensil to handle them. Close the lid and grill until the shrimp start to turn pink around the edges; 1–2 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Flip the shrimp skewers and close the lid. Grill until the second side is lightly charred; 1–2 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "When the okra is browned in spots and tender at the stem end, transfer it to a clean plate with the okra tongs; 5–7 minutes total.",
+      "amounts": null
+    },
+    {
+      "text": "Insert an instant-read thermometer sideways into the thickest part of the largest shrimp on each skewer, avoiding the metal. Check that the shrimp are opaque throughout and reach 145°F. If needed, move them to indirect heat and close the lid until they meet both checks; 1–2 minutes more. Transfer to a clean plate with clean tongs.",
+      "amounts": null
+    },
+    {
+      "text": "Slide the hot shrimp off the skewers into the clean parsley and lemon butter bowl. Toss until the butter melts and coats the shrimp.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, spoon the grits into shallow bowls and top with the shrimp and any lemon butter from the bowl. Serve with the grilled okra and lemon wedges.",
+      "amounts": null
+    }
+  ]
+}

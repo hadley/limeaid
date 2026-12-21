@@ -1,0 +1,79 @@
+{
+  "slug": "lentil-soup-with-sausage",
+  "name": "Lentil Soup With Sausage (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Lentil Soup With Sausage, Sarah DiGregorio. https://cooking.nytimes.com/recipes/1020078-pressure-cooker-lentil-soup-with-sausage",
+  "servings": 2,
+  "proteins": ["pork"],
+  "total_time_minutes": 60,
+  "ingredients": [
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 small yellow onion" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 cloves garlic" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "olive oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "pork sausage", "quantity": 0.5, "unit": "lb", "display": "½ lb Italian sausage, casings removed" },
+    { "name": "onion powder", "quantity": null, "unit": null, "display": "onion powder" },
+    { "name": "garlic powder", "quantity": null, "unit": null, "display": "garlic powder" },
+    { "name": "dried thyme", "quantity": null, "unit": null, "display": "dried thyme" },
+    { "name": "dried oregano", "quantity": null, "unit": null, "display": "dried oregano" },
+    { "name": "crushed red pepper", "quantity": null, "unit": null, "display": "red-pepper flakes" },
+    { "name": "white wine", "quantity": 0.25, "unit": "cup", "display": "¼ cup dry white wine" },
+    { "name": "diced tomatoes", "quantity": 1, "unit": "can (14 oz)", "display": "1 can (14 oz) diced tomatoes" },
+    { "name": "chicken or vegetable broth", "quantity": 3, "unit": "cup", "display": "3 cups chicken broth" },
+    { "name": "dried brown lentils", "quantity": 0.75, "unit": "cup", "display": "¾ cup dried brown lentils" },
+    { "name": "baby spinach", "quantity": 2, "unit": "oz", "display": "2 oz baby spinach" },
+    { "name": "red wine vinegar", "quantity": null, "unit": null, "display": "red wine vinegar" },
+    { "name": "fresh basil", "quantity": 1, "unit": "bunch", "display": "1 small bunch basil" },
+    { "name": "parmesan cheese", "quantity": 1, "unit": "oz", "display": "1 oz parmesan" }
+  ],
+  "instructions": [
+    {
+      "text": "Chop the onion. Peel and chop the garlic.",
+      "amounts": ["1 small yellow onion", "2 cloves garlic"]
+    },
+    {
+      "text": "Rinse the lentils and drain well. Roughly chop the spinach. Chop the basil and grate the parmesan for serving.",
+      "amounts": ["¾ cup dried brown lentils", "2 oz baby spinach", "2 Tbsp chopped basil", "¼ cup grated parmesan"]
+    },
+    {
+      "text": "Select Sauté and cover the bottom of the Instant Pot with a thin layer of olive oil. Add the onion with a pinch of salt and cook, stirring constantly, until softened and translucent; about 5 minutes.",
+      "amounts": ["1 Tbsp olive oil", "1 small yellow onion"]
+    },
+    {
+      "text": "Add the sausage and cook, breaking it into small pieces, until it starts to brown; about 5 minutes.",
+      "amounts": ["½ lb Italian sausage"]
+    },
+    {
+      "text": "Add the garlic, onion powder, garlic powder, thyme, oregano, red-pepper flakes and several grinds of pepper. Cook until fragrant; about 1 minute.",
+      "amounts": ["2 cloves garlic", "⅓ tsp onion powder", "⅓ tsp garlic powder", "⅓ tsp dried thyme", "⅓ tsp dried oregano", "1 pinch red-pepper flakes"]
+    },
+    {
+      "text": "Add the wine, scraping up any browned bits from the bottom. Simmer until reduced by half; about 3 minutes.",
+      "amounts": ["¼ cup dry white wine"]
+    },
+    {
+      "text": "Add the tomatoes with their juices, crushing any whole tomatoes with your hands. Add the broth and lentils, season with pepper, and stir. Turn off Sauté.",
+      "amounts": ["1 can (14 oz) diced tomatoes", "3 cups chicken broth", "¾ cup dried brown lentils"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 10 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 5 minutes, then quick release the remaining pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Open the lid. Select Sauté, add the spinach and cook until wilted; 2–3 minutes.",
+      "amounts": ["2 oz baby spinach"]
+    },
+    {
+      "text": "Stir in the vinegar. Taste and season with salt and pepper.",
+      "amounts": ["1 tsp red wine vinegar"]
+    },
+    {
+      "text": "To serve, ladle the soup into bowls and top with basil and parmesan.",
+      "amounts": ["2 Tbsp chopped basil", "¼ cup grated parmesan"]
+    }
+  ]
+}

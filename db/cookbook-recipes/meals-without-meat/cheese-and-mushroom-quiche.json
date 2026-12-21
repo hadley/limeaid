@@ -1,0 +1,78 @@
+{
+  "slug": "cheese-and-mushroom-quiche",
+  "name": "Cheese and Mushroom Quiche",
+  "source": "Meals Without Meat (Pies & Pastry), p. 67",
+  "servings": 4,
+  "proteins": [],
+  "total_time_minutes": 55,
+  "ingredients": [
+    { "name": "pie crust", "quantity": 1, "unit": "each", "display": "1 unbaked 9 inch pie crust" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 medium onion" },
+    { "name": "cremini mushrooms", "quantity": 4, "unit": "oz", "display": "4 oz mushrooms" },
+    { "name": "cheddar cheese", "quantity": 6, "unit": "oz", "display": "6 oz cheddar or gruyère cheese" },
+    { "name": "eggs", "quantity": 2, "unit": "each", "display": "2 large eggs" },
+    { "name": "sour cream", "quantity": 0.5, "unit": "cup", "display": "½ cup sour cream" },
+    { "name": "whole milk", "quantity": 0.25, "unit": "cup", "display": "¼ cup milk" },
+    { "name": "all-purpose flour", "quantity": null, "unit": null, "display": "flour" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "mustard powder", "quantity": null, "unit": null, "display": "mustard powder" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "dried thyme", "quantity": null, "unit": null, "display": "dried thyme" },
+    { "name": "unsalted butter", "quantity": 2, "unit": "Tbsp", "display": "2 Tbsp butter" },
+    { "name": "paprika", "quantity": null, "unit": null, "display": "paprika" }
+  ],
+  "instructions": [
+    {
+      "text": "Preheat the oven to 425°F.",
+      "amounts": null
+    },
+    {
+      "text": "Line an 8–10 inch flan tin or pie plate with the pastry.",
+      "amounts": ["1 unbaked 9 inch pie crust"]
+    },
+    {
+      "text": "Chop the onion and slice the mushrooms. Place together in a bowl.",
+      "amounts": ["1 medium onion", "4 oz mushrooms"]
+    },
+    {
+      "text": "Grate the cheese.",
+      "amounts": ["1½ cups grated cheddar or gruyère cheese"]
+    },
+    {
+      "text": "In a medium bowl, beat the eggs, sour cream, milk, flour, salt, mustard powder and pepper.",
+      "amounts": ["2 large eggs", "½ cup sour cream", "¼ cup milk", "1 Tbsp flour", "¼ tsp salt", "½ tsp mustard powder", "black pepper to taste"]
+    },
+    {
+      "text": "Melt the butter in a frying pan over medium heat. Add the onion, mushrooms and thyme and cook until soft; 5–7 minutes.",
+      "amounts": ["2 Tbsp butter", "pinch of dried thyme"]
+    },
+    {
+      "text": "Sprinkle the cheese over the bottom of the pastry.",
+      "amounts": null
+    },
+    {
+      "text": "Spread the onion and mushroom mixture over the cheese.",
+      "amounts": null
+    },
+    {
+      "text": "Pour the egg mixture over the top.",
+      "amounts": null
+    },
+    {
+      "text": "Sprinkle with paprika.",
+      "amounts": ["paprika"]
+    },
+    {
+      "text": "Bake until the filling is set in the centre; about 30 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Let stand for 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, cut into wedges. It's good warm or cold.",
+      "amounts": null
+    }
+  ]
+}

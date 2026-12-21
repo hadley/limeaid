@@ -1,0 +1,83 @@
+{
+  "slug": "harissa-chicken-with-pearl-couscous",
+  "name": "Harissa chicken with pearl couscous and grilled peppers",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 50,
+  "ingredients": [
+    { "name": "boneless skinless chicken thighs", "quantity": 0.75, "unit": "lb", "display": "¾ lb boneless skinless chicken thighs" },
+    { "name": "harissa paste", "quantity": 1, "unit": "tbsp", "display": "1 Tbsp harissa paste" },
+    { "name": "pearl couscous", "quantity": 0.75, "unit": "cup", "display": "¾ cup pearl couscous" },
+    { "name": "red bell pepper", "quantity": 1, "unit": "each", "display": "1 red bell pepper" },
+    { "name": "yellow bell pepper", "quantity": 1, "unit": "each", "display": "1 yellow bell pepper" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 bunch Italian flat-leaf parsley" },
+    { "name": "plain greek yogurt", "quantity": 0.5, "unit": "cup", "display": "½ cup plain Greek yogurt" },
+    { "name": "garlic", "quantity": 1, "unit": "clove", "display": "1 clove garlic" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra virgin olive oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" }
+  ],
+  "instructions": [
+    {
+      "text": "Outdoors, fill a charcoal chimney about three-quarters full. Set it on the grill’s charcoal grate and light it, keeping the grill clear of anything that can burn.",
+      "amounts": null
+    },
+    {
+      "text": "Seed the peppers and cut them into broad panels that will not fall through the grate. Toss with olive oil and salt on a tray.",
+      "amounts": ["1 red bell pepper", "1 yellow bell pepper", "2 tsp extra virgin olive oil", "¼ tsp salt"]
+    },
+    {
+      "text": "Zest and juice the lemon. Chop the parsley and set it aside with the zest for the couscous.",
+      "amounts": ["1 lemon", "¼ cup Italian flat-leaf parsley leaves"]
+    },
+    {
+      "text": "Grate the garlic into a bowl and stir in the yogurt, some of the lemon juice and salt. Refrigerate this sauce until serving.",
+      "amounts": ["1 clove garlic", "½ cup plain Greek yogurt", "1 Tbsp juice from lemon", "⅛ tsp salt"]
+    },
+    {
+      "text": "Mix the harissa, olive oil and salt on a separate rimmed tray. Pat the chicken dry and coat it with the harissa mixture. Wash your hands and wash and sanitize any tools that touched the raw chicken.",
+      "amounts": ["1 Tbsp harissa paste", "2 tsp extra virgin olive oil", "¼ tsp salt", "¾ lb boneless skinless chicken thighs"]
+    },
+    {
+      "text": "When the top coals are lightly ashed over, about 15–20 minutes, bank all the coals on one side to make direct and indirect zones. Set the cooking grate in place, close the lid with the vent over the empty side, and adjust the vents to hold 375–425°F. Clean the hot grate.",
+      "amounts": null
+    },
+    {
+      "text": "Heat olive oil in a small saucepan over medium heat. Add the pearl couscous and stir until lightly toasted; about 2 minutes.",
+      "amounts": ["1 tsp extra virgin olive oil", "¾ cup pearl couscous"]
+    },
+    {
+      "text": "Add the water and salt and bring to a boil, then cover and reduce the heat to low. Set a timer for 10 minutes and start grilling the chicken while the couscous simmers.",
+      "amounts": ["1 cup water", "¼ tsp salt"]
+    },
+    {
+      "text": "Unfold the chicken over indirect heat, close the lid and set a timer for 10 minutes. Start the peppers while the chicken cooks.",
+      "amounts": null
+    },
+    {
+      "text": "During the indirect cook, grill the pepper panels over direct heat with separate vegetable tongs. Close the lid between turns and cook until tender and charred in spots; 3–4 minutes per side. Transfer to a clean board.",
+      "amounts": null
+    },
+    {
+      "text": "When the couscous is tender and the water is absorbed, about 10–12 minutes, take it off the heat and leave it covered.",
+      "amounts": null
+    },
+    {
+      "text": "After about 10–14 minutes of indirect cooking, check the chicken with a thermometer. Once the thickest parts reach about 165°F, sear over direct heat with the lid open until lightly charred; 1–2 minutes per side. Return it to indirect heat with the lid closed if needed to reach 175–185°F.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the chicken with clean tongs to a clean plate and let it rest for 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Slice the peppers into strips and fold them into the couscous with the parsley, lemon zest and remaining lemon juice.",
+      "amounts": ["1 Tbsp juice from lemon"]
+    },
+    {
+      "text": "To serve, spoon the pepper couscous onto plates and top with the harissa chicken and lemon yogurt.",
+      "amounts": null
+    }
+  ]
+}

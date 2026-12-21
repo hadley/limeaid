@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { getWeeks } from "@/lib/plan";
 import { getNovelty } from "@/lib/settings";
 import { today } from "@/lib/week";
@@ -23,12 +24,16 @@ export default async function RootLayout({
         <header className="navbar">
           <StageNav thisWeek={thisWeek} />
           <span className="nav-right">
+            {!process.env.VERCEL && (
+              <span className="local-preview">Local preview</span>
+            )}
             <WeekMenu weeks={weeks} thisWeek={thisWeek} />
             <SettingsMenu novelty={novelty} />
           </span>
         </header>
         {children}
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );

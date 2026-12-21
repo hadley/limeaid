@@ -1,0 +1,94 @@
+{
+  "slug": "sticky-jamaican-drumsticks",
+  "name": "Sticky Jamaican drumsticks with rice and peas and pineapple slaw",
+  "source": "Inspired by AmazingRibs’ Jamaican Sticky Drumsticks: https://amazingribs.com/tested-recipes/chicken-recipes/jamaican-sticky-drumsticks-recipe/",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 65,
+  "ingredients": [
+    { "name": "chicken drumsticks", "quantity": 1.25, "unit": "lb", "display": "1¼ lb chicken drumsticks" },
+    { "name": "jasmine rice", "quantity": 0.75, "unit": "cup", "display": "¾ cup jasmine rice" },
+    { "name": "coconut milk", "quantity": 1, "unit": "can (13.5 oz)", "display": "1 can (13.5 oz) coconut milk" },
+    { "name": "kidney beans", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) kidney beans" },
+    { "name": "green onions (scallions)", "quantity": 2, "unit": "each", "display": "2 green onions (scallions)" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 cloves garlic" },
+    { "name": "ground allspice", "quantity": null, "unit": null, "display": "ground allspice" },
+    { "name": "cayenne pepper", "quantity": null, "unit": null, "display": "cayenne pepper" },
+    { "name": "ground cinnamon", "quantity": null, "unit": null, "display": "ground cinnamon" },
+    { "name": "dried thyme", "quantity": null, "unit": null, "display": "dried thyme" },
+    { "name": "ginger root", "quantity": 1, "unit": "inch", "display": "1 inch ginger root" },
+    { "name": "brown sugar", "quantity": null, "unit": null, "display": "brown sugar" },
+    { "name": "soy sauce", "quantity": null, "unit": null, "display": "soy sauce" },
+    { "name": "limes", "quantity": 2, "unit": "each", "display": "2 limes" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "napa cabbage", "quantity": 1, "unit": "head", "display": "1 small head Napa cabbage" },
+    { "name": "pineapple", "quantity": 1, "unit": "each", "display": "1 small pineapple" }
+  ],
+  "instructions": [
+    {
+      "text": "Outdoors, fill a charcoal chimney about three-quarters full. Set it on the grill’s charcoal grate and light it, keeping the grill clear of anything that can burn.",
+      "amounts": null
+    },
+    {
+      "text": "Shred the cabbage and dice the pineapple. Toss them in a bowl with lime juice, a little oil and salt. Refrigerate until serving.",
+      "amounts": ["3 cups shredded Napa cabbage", "1 cup diced pineapple", "1 Tbsp juice from limes", "1 tsp neutral vegetable oil", "¼ tsp salt"]
+    },
+    {
+      "text": "Thinly slice the scallions, keeping the green tops separate, and mince the garlic. Put the scallion whites and garlic in a small saucepan for the rice.",
+      "amounts": ["2 green onions", "2 cloves garlic"]
+    },
+    {
+      "text": "Rinse and drain the rice, then drain and rinse the beans. Add both to the saucepan with stirred coconut milk, water, thyme and salt, but wait to turn on the heat.",
+      "amounts": ["¾ cup jasmine rice", "¾ cup kidney beans from the can", "¼ cup coconut milk", "½ cup water", "¼ tsp dried thyme", "¼ tsp salt"]
+    },
+    {
+      "text": "Peel and grate the ginger. Whisk it with brown sugar, soy sauce and lime juice until the sugar dissolves. Reserve this glaze away from the raw chicken and set out a clean brush.",
+      "amounts": ["1 inch ginger root", "2 Tbsp brown sugar", "1 Tbsp soy sauce", "1 Tbsp juice from limes"]
+    },
+    {
+      "text": "Mix the allspice, cinnamon, cayenne, remaining thyme and salt in a small bowl.",
+      "amounts": ["¾ tsp ground allspice", "¼ tsp ground cinnamon", "⅛ tsp cayenne pepper", "½ tsp dried thyme", "½ tsp salt"]
+    },
+    {
+      "text": "Pat the drumsticks dry on a separate tray. Rub with oil and the spice mix. Wash your hands and wash and sanitize any tools that touched the raw chicken.",
+      "amounts": ["1¼ lb chicken drumsticks", "2 tsp neutral vegetable oil"]
+    },
+    {
+      "text": "When the top coals are lightly ashed over, about 15–20 minutes, bank all the coals on one side to make direct and indirect zones. Set the cooking grate in place, close the lid with the vent over the empty side, and adjust the vents to hold 375–400°F. Clean the hot grate.",
+      "amounts": null
+    },
+    {
+      "text": "Put the drumsticks over indirect heat and close the lid. Set a timer to turn them after about 15 minutes, then start the rice while they cook.",
+      "amounts": null
+    },
+    {
+      "text": "Once the drumsticks are cooking, bring the rice mixture to a gentle boil. Stir once, cover and reduce the heat to low. Cook until the rice is tender and the liquid is absorbed; 15–18 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Take the rice off the heat and leave it covered for at least 10 minutes while you finish the drumsticks.",
+      "amounts": null
+    },
+    {
+      "text": "After about 25–35 minutes of indirect cooking, check the drumsticks with a thermometer. When their thickest parts reach 165–170°F, away from the bone, roll them over direct heat with the lid open until browned on all sides; 3–5 minutes total. Move them back to indirect heat.",
+      "amounts": null
+    },
+    {
+      "text": "Use the clean brush to coat the drumsticks with the reserved glaze. Close the lid until the glaze is tacky and the thickest parts reach 175–185°F, away from the bone; 2–5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the drumsticks with clean tongs to a clean plate and rest for 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Fluff the rice and peas with a fork and fold in the reserved scallion tops.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide the drumsticks, rice and peas, and chilled pineapple slaw between plates.",
+      "amounts": null
+    }
+  ]
+}

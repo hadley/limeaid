@@ -1,0 +1,77 @@
+{
+  "slug": "chunky-corn-and-ham-chowder",
+  "name": "Chunky Corn & Ham Chowder",
+  "source": "Easy Everyday Recipes, p. 15",
+  "servings": 4,
+  "proteins": ["pork"],
+  "total_time_minutes": 30,
+  "ingredients": [
+    { "name": "garlic", "quantity": 1, "unit": "clove", "display": "1 clove garlic" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 large onion" },
+    { "name": "carrot", "quantity": 1, "unit": "each", "display": "1 medium carrot" },
+    { "name": "celery", "quantity": 2, "unit": "stalk", "display": "2 celery stalks (or 1 leek; optional)" },
+    { "name": "yellow potatoes", "quantity": 0.75, "unit": "lb", "display": "¾ lb potatoes (2 medium-large)" },
+    { "name": "ham", "quantity": 8, "unit": "oz", "display": "4–8 oz chunky ham pieces" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 bunch parsley or chives" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "canola oil" },
+    { "name": "chicken or vegetable broth", "quantity": null, "unit": null, "display": "chicken broth" },
+    { "name": "all-purpose flour", "quantity": null, "unit": null, "display": "flour" },
+    { "name": "whole milk", "quantity": 2, "unit": "cup", "display": "2 cups whole milk" },
+    { "name": "basil pesto", "quantity": null, "unit": null, "display": "basil pesto (optional)" },
+    { "name": "cream-style corn", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) cream-style corn" }
+  ],
+  "instructions": [
+    {
+      "text": "Peel and finely chop the garlic. Halve, peel and dice the onion into ¼ inch cubes. Place together in a bowl.",
+      "amounts": ["1 clove garlic", "1 large onion"]
+    },
+    {
+      "text": "Scrub the carrot and cut into cubes slightly smaller than ¼ inch. If cut larger, it won't cook in time.",
+      "amounts": ["1 medium carrot"]
+    },
+    {
+      "text": "Thinly slice the celery. Scrub the potatoes and cut into ¼ inch cubes. Place together in a bowl.",
+      "amounts": ["2 celery stalks", "¾ lb potatoes"]
+    },
+    {
+      "text": "Finely chop the ham and parsley. Place together in a bowl.",
+      "amounts": ["4–8 oz chunky ham pieces", "chopped parsley or chives"]
+    },
+    {
+      "text": "Heat oil in a large pot over medium heat. Add the garlic and onion and cook, stirring occasionally; 3–4 minutes.",
+      "amounts": ["2 tsp canola oil"]
+    },
+    {
+      "text": "Add the chicken broth and carrot and bring to a simmer.",
+      "amounts": ["2 cups chicken broth"]
+    },
+    {
+      "text": "Add the celery and potatoes. Cover and simmer until the vegetables are tender; 10–12 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, heat oil in a second pot over medium heat. Stir in the flour and heat until it bubbles, without letting it brown.",
+      "amounts": ["2 Tbsp canola oil", "¼ cup flour"]
+    },
+    {
+      "text": "Add the milk half a cup at a time, stirring constantly and bringing to a boil before each addition.",
+      "amounts": ["2 cups whole milk"]
+    },
+    {
+      "text": "Remove from the heat and stir in the pesto, if using, and the corn.",
+      "amounts": ["2 tsp basil pesto", "1 can (15 oz) cream-style corn"]
+    },
+    {
+      "text": "When the vegetables are tender, tip in the sauce, ham and parsley and stir to mix thoroughly.",
+      "amounts": null
+    },
+    {
+      "text": "Heat through without letting it boil; 2–3 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, ladle into large bowls.",
+      "amounts": null
+    }
+  ]
+}

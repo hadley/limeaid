@@ -5,10 +5,12 @@ import type { RecipeSummary } from "@/lib/db";
 import { RecipeCard } from "@/components/recipe-card";
 import { PicksPanel } from "@/components/picks-panel";
 import { loadMore, togglePick } from "./actions";
+import { impressionBatch, observeImpressions } from "./impressions";
 
 export function Picker({
   week,
   novelty,
+  weather,
   q,
   protein,
   initialPage,
@@ -16,6 +18,7 @@ export function Picker({
 }: {
   week: string;
   novelty: number;
+  weather: number;
   q: string;
   protein: string;
   initialPage: { recipes: RecipeSummary[]; done: boolean };
@@ -27,6 +30,20 @@ export function Picker({
   const [picks, setPicks] = useState(initialPicks);
   const [pending, startTransition] = useTransition();
   const sentinel = useRef<HTMLDivElement>(null);
+  const grid = useRef<HTMLDivElement>(null);
+  const [impressions] = useState(() => impressionBatch(week));
+
+  useEffect(() => {
+    const timer = setInterval(impressions.flush, 2000);
+    return () => {
+      clearInterval(timer);
+      void impressions.flush();
+    };
+  }, [impressions]);
+
+  useEffect(() => {
+    if (grid.current) return observeImpressions(grid.current, impressions.add);
+  }, [impressions, recipes, picks]);
 
   const pickIds = new Set(picks.map((p) => String(p.id)));
 
@@ -51,6 +68,7 @@ export function Picker({
           const next = await loadMore(
             week,
             novelty,
+            weather,
             recipes.length,
             q,
             protein,
@@ -69,20 +87,25 @@ export function Picker({
     );
     observer.observe(el);
     return () => observer.disconnect();
-  }, [week, novelty, q, protein, recipes, loading, done]);
+  }, [week, novelty, weather, q, protein, recipes, loading, done]);
 
   return (
     <div className="plan-layout">
       <div className="plan-main">
-        <div className="grid">
+        <div className="grid" ref={grid}>
           {recipes.map((r) => (
-            <RecipeCard
+            <div
+              className="card-wrap"
               key={r.id}
-              recipe={r}
-              onClick={() => toggle(String(r.id))}
-              selected={pickIds.has(String(r.id))}
-              disabled={pending}
-            />
+              data-impression-id={pickIds.has(String(r.id)) ? undefined : r.id}
+            >
+              <RecipeCard
+                recipe={r}
+                onClick={() => toggle(String(r.id))}
+                selected={pickIds.has(String(r.id))}
+                disabled={pending}
+              />
+            </div>
           ))}
         </div>
         <div ref={sentinel} className="muted" aria-live="polite">

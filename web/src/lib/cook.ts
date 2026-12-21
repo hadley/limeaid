@@ -1,7 +1,8 @@
 import { pool, type Recipe, type RecipeSummary } from "./db";
 import { groupIngredientsByLocation } from "./ingredients";
 import { getRecipeNotes, type RecipeNote } from "./notes";
-import type { Rating } from "./ratings";
+import { getRecipeRatings } from "./recipe-ratings";
+import type { RecipeRating } from "./ratings";
 import type { IngredientSection } from "@/components/recipe-view";
 
 // Ingredients sharing a kitchen location (Fridge, Pantry, …) as the label.
@@ -14,6 +15,7 @@ export type CookRecipe = CookEntry &
     ingredientGroups: IngredientGroup[];
     notes: RecipeNote[]; // all notes for this recipe, newest first
     note: string | null; // this cook's saved note, if any
+    ratings: RecipeRating[]; // all ratings for this recipe, newest first
   };
 
 export type CookEntry = RecipeSummary & {
@@ -21,7 +23,8 @@ export type CookEntry = RecipeSummary & {
   cooked: boolean;
 };
 
-// The week's picks with per-entry cook state and the user's rating.
+// The week's picks with per-entry cook state and this cook's rating. A
+// previously rated recipe starts unrated again for each new cook.
 export async function getCookEntries(weekStart: string): Promise<CookEntry[]> {
   const { rows } = await pool.query<
     RecipeSummary & { entry_id: string; cooked: boolean }
@@ -32,7 +35,7 @@ export async function getCookEntries(weekStart: string): Promise<CookEntry[]> {
      from meal_plan_entries e
      join meal_plans p on p.id = e.meal_plan_id
      join recipes r on r.id = e.recipe_id
-     left join ratings rt on rt.recipe_id = r.id
+     left join recipe_ratings rt on rt.entry_id = e.id
      where p.week_start = $1
      order by e.id`,
     [weekStart],
@@ -59,12 +62,13 @@ export async function getCookEntry(
     `select e.id as entry_id, e.cooked, rt.rating as user_rating,
             rn.note as entry_note,
             r.id, r.slug, r.name, r.proteins, r.total_time_minutes,
-            r.community_rating, r.community_rating_count, r.yield,
+            r.community_rating, r.community_rating_count, r.yield, r.servings,
+            r.cookbook_source,
             r.source_url, r.category, r.ingredients, r.instructions
      from meal_plan_entries e
      join meal_plans p on p.id = e.meal_plan_id
      join recipes r on r.id = e.recipe_id
-     left join ratings rt on rt.recipe_id = r.id
+     left join recipe_ratings rt on rt.entry_id = e.id
      left join recipe_notes rn on rn.entry_id = e.id
      where p.week_start = $1 and e.id = $2`,
     [weekStart, entryId],
@@ -72,9 +76,10 @@ export async function getCookEntry(
   if (rows.length === 0) return null;
   const { entry_id, entry_note, ingredients, ...recipe } = rows[0];
 
-  const [ingredientGroups, notes] = await Promise.all([
+  const [ingredientGroups, notes, ratings] = await Promise.all([
     groupIngredientsByLocation(ingredients),
     getRecipeNotes(Number(recipe.id)),
+    getRecipeRatings(Number(recipe.id)),
   ]);
 
   return {
@@ -82,6 +87,7 @@ export async function getCookEntry(
     ingredientGroups,
     notes,
     note: entry_note,
+    ratings,
     entryId: Number(entry_id),
   };
 }
@@ -96,21 +102,4 @@ export async function setCooked(
      where id = $1`,
     [entryId, cooked],
   );
-}
-
-export async function setRating(
-  recipeId: number,
-  rating: Rating | null,
-): Promise<void> {
-  if (rating === null) {
-    await pool.query("delete from ratings where recipe_id = $1", [recipeId]);
-  } else {
-    await pool.query(
-      `insert into ratings (recipe_id, rating, updated_at)
-       values ($1, $2, now())
-       on conflict (recipe_id) do update
-       set rating = excluded.rating, updated_at = excluded.updated_at`,
-      [recipeId, rating],
-    );
-  }
 }

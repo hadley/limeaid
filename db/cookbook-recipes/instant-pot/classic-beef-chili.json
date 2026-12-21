@@ -1,0 +1,77 @@
+{
+  "slug": "classic-beef-chili",
+  "name": "Classic Beef Chili (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Classic Beef Chili, Melissa Clark. https://cooking.nytimes.com/recipes/1019159-pressure-cooker-classic-beef-chili",
+  "servings": 2,
+  "proteins": ["beef"],
+  "total_time_minutes": 60,
+  "ingredients": [
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 small yellow onion" },
+    { "name": "green bell pepper", "quantity": 1, "unit": "each", "display": "1 small green bell pepper" },
+    { "name": "jalapeño pepper", "quantity": 1, "unit": "each", "display": "1 jalapeño" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 cloves garlic" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "olive oil" },
+    { "name": "lean ground beef", "quantity": 0.5, "unit": "lb", "display": "½ lb ground beef" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "chili powder", "quantity": null, "unit": null, "display": "chili powder" },
+    { "name": "tomato paste", "quantity": null, "unit": null, "display": "tomato paste" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "dried oregano", "quantity": null, "unit": null, "display": "dried oregano" },
+    { "name": "diced tomatoes", "quantity": 1, "unit": "can (14.5 oz)", "display": "1 can (14.5 oz) diced tomatoes" },
+    { "name": "pinto beans", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) pinto or kidney beans" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch cilantro" },
+    { "name": "lime", "quantity": 1, "unit": "each", "display": "1 lime" },
+    { "name": "sour cream", "quantity": 1, "unit": "cup", "display": "1 cup sour cream" },
+    { "name": "avocado", "quantity": 1, "unit": "each", "display": "1 avocado (optional)" }
+  ],
+  "instructions": [
+    {
+      "text": "Dice the onion, bell pepper and jalapeño (seeded for a milder chili). Peel and finely grate the garlic. Place them all together in a bowl.",
+      "amounts": ["1 small yellow onion", "1 small green bell pepper", "1 jalapeño", "2 cloves garlic"]
+    },
+    {
+      "text": "In a small bowl, combine the chili powder, tomato paste and cumin.",
+      "amounts": ["1 Tbsp chili powder", "1½ tsp tomato paste", "¼ tsp ground cumin"]
+    },
+    {
+      "text": "Drain and rinse the beans.",
+      "amounts": ["1 can (15 oz) pinto or kidney beans"]
+    },
+    {
+      "text": "Select Sauté on High and heat the oil in the Instant Pot. Spread the beef over the bottom and let it brown without stirring for 5–7 minutes. Stir and cook 1 minute more, then transfer to a plate with a slotted spoon and season with salt.",
+      "amounts": ["1 Tbsp olive oil", "½ lb ground beef", "½ tsp salt"]
+    },
+    {
+      "text": "Add the vegetables and a pinch of salt to the pot and cook, stirring, until softened; about 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Stir in the chili powder mixture and cook until fragrant; about 1 minute.",
+      "amounts": null
+    },
+    {
+      "text": "Add the tomatoes with their juice, scraping up all the browned bits from the bottom of the pot. Stir in the beef and its juices, the oregano, beans and remaining salt. Turn off Sauté.",
+      "amounts": ["1 cup diced tomatoes with juice", "½ tsp dried oregano", "½ tsp salt"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 8 minutes. The pot takes about 8 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, chop the cilantro, dice the avocado (if using) and cut the lime into wedges.",
+      "amounts": ["¼ cup cilantro", "1 avocado (optional)", "1 lime"]
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally; about 15 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Stir in the cilantro and a squeeze or two of lime juice, then taste and adjust the seasoning.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, ladle the chili into bowls and top with sour cream and avocado, if using. Serve with the remaining lime wedges.",
+      "amounts": ["¼ cup sour cream"]
+    }
+  ]
+}

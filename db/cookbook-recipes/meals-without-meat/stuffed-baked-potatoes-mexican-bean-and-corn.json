@@ -1,0 +1,76 @@
+{
+  "slug": "stuffed-baked-potatoes-mexican-bean-and-corn",
+  "name": "Stuffed Baked Potatoes with Mexican Beans & Corn",
+  "source": "Meals Without Meat (Potato Main Courses)",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 50,
+  "ingredients": [
+    { "name": "russet potatoes", "quantity": 2, "unit": "each", "display": "2 large russet potatoes" },
+    { "name": "chili beans", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) chili beans in sauce" },
+    { "name": "frozen corn", "quantity": 0.5, "unit": "cup", "display": "½ cup frozen corn" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch coriander" },
+    { "name": "cheddar cheese", "quantity": 2, "unit": "oz", "display": "2 oz cheddar cheese" },
+    { "name": "sour cream", "quantity": 0.25, "unit": "cup", "display": "¼ cup sour cream" },
+    { "name": "hot sauce", "quantity": null, "unit": null, "display": "chilli sauce" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" }
+  ],
+  "instructions": [
+    {
+      "text": "Preheat the oven to 450°F.",
+      "amounts": null
+    },
+    {
+      "text": "Scrub the potatoes and prick each several times with a fork.",
+      "amounts": ["2 large russet potatoes"]
+    },
+    {
+      "text": "Microwave on High until slightly softened; 5–7 minutes, turning halfway.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the potatoes directly to the oven rack and bake until a skewer slides in easily; about 20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "While the potatoes bake, place the corn in a sieve and rinse with warm water to thaw. Drain well.",
+      "amounts": ["½ cup frozen corn"]
+    },
+    {
+      "text": "Chop the coriander. Place in a bowl with half the beans and their sauce, the corn and the chilli sauce.",
+      "amounts": ["1 Tbsp chopped coriander", "½ can (15 oz) chili beans in sauce", "½–1 tsp chilli sauce"]
+    },
+    {
+      "text": "Grate the cheese.",
+      "amounts": ["½ cup grated cheddar cheese"]
+    },
+    {
+      "text": "Let the potatoes cool for 5 minutes, then halve lengthways.",
+      "amounts": null
+    },
+    {
+      "text": "Scoop the flesh into a bowl with a small spoon, leaving a thin shell. Place the shells on a baking sheet.",
+      "amounts": null
+    },
+    {
+      "text": "Mash the flesh with half the sour cream and half the cheese.",
+      "amounts": ["2 Tbsp sour cream", "¼ cup grated cheddar cheese"]
+    },
+    {
+      "text": "Stir in the bean mixture and season with salt.",
+      "amounts": ["salt to taste"]
+    },
+    {
+      "text": "Pile the filling back into the shells and sprinkle with the remaining cheese.",
+      "amounts": ["¼ cup grated cheddar cheese"]
+    },
+    {
+      "text": "Bake until heated through and the cheese is melted and browned; 10–15 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, place two halves on each plate and top with the remaining sour cream.",
+      "amounts": ["2 Tbsp sour cream"]
+    }
+  ]
+}

@@ -1,12 +1,19 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { pool, type Recipe } from "@/lib/db";
+import {
+  LATEST_RATING_JOIN,
+  pool,
+  RECIPE_SUMMARY_COLUMNS,
+  type Recipe,
+} from "@/lib/db";
 import { groupIngredientsByLocation } from "@/lib/ingredients";
 import { getRecipeNotes } from "@/lib/notes";
+import { getRecipeRatings } from "@/lib/recipe-ratings";
 import {
   RecipeHeader,
   RecipeIngredients,
   RecipeNotes,
+  RecipeRatings,
   RecipeSteps,
 } from "@/components/recipe-view";
 
@@ -17,20 +24,20 @@ export default async function RecipePage({
 }) {
   const { slug } = await params;
   const { rows } = await pool.query<Recipe>(
-    `select id, slug, name, proteins, total_time_minutes,
-            community_rating, community_rating_count, yield, source_url,
-            category, ingredients, instructions, rt.rating as user_rating
-     from recipes
-     left join ratings rt on rt.recipe_id = recipes.id
+    `select ${RECIPE_SUMMARY_COLUMNS}, r.yield, r.servings, r.source_url,
+            r.cookbook_source, r.category, r.ingredients, r.instructions
+     from recipes r
+     ${LATEST_RATING_JOIN}
      where slug = $1`,
     [slug],
   );
   const recipe = rows[0];
   if (!recipe) notFound();
 
-  const [sections, notes] = await Promise.all([
+  const [sections, notes, ratings] = await Promise.all([
     groupIngredientsByLocation(recipe.ingredients),
     getRecipeNotes(Number(recipe.id)),
+    getRecipeRatings(Number(recipe.id)),
   ]);
 
   return (
@@ -39,6 +46,7 @@ export default async function RecipePage({
         <Link href="/recipes">← All recipes</Link>
       </p>
       <RecipeHeader recipe={recipe} />
+      <RecipeRatings ratings={ratings} />
       <RecipeNotes notes={notes} />
       <RecipeIngredients sections={sections} />
       <RecipeSteps instructions={recipe.instructions} />

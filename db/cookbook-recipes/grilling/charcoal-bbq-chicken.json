@@ -1,0 +1,88 @@
+{
+  "slug": "charcoal-bbq-chicken",
+  "name": "Charcoal BBQ chicken with foil-packet potatoes and slaw",
+  "source": "Grilling method inspired by AmazingRibs’ Grilled Chicken Thighs: https://amazingribs.com/grilled-chicken-thighs/",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 65,
+  "ingredients": [
+    { "name": "bone-in skin-on chicken thighs", "quantity": 1, "unit": "lb", "display": "1 lb bone-in skin-on chicken thighs" },
+    { "name": "yukon gold potatoes", "quantity": 0.75, "unit": "lb", "display": "¾ lb Yukon Gold potatoes" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 yellow onion" },
+    { "name": "napa cabbage", "quantity": 1, "unit": "head", "display": "1 small head Napa cabbage" },
+    { "name": "carrot", "quantity": 1, "unit": "each", "display": "1 carrot" },
+    { "name": "mayonnaise", "quantity": 2, "unit": "tbsp", "display": "2 Tbsp mayonnaise" },
+    { "name": "ketchup", "quantity": 0.25, "unit": "cup", "display": "¼ cup ketchup" },
+    { "name": "apple cider vinegar", "quantity": null, "unit": null, "display": "apple cider vinegar" },
+    { "name": "dijon mustard", "quantity": null, "unit": null, "display": "dijon mustard" },
+    { "name": "worcestershire sauce", "quantity": null, "unit": null, "display": "worcestershire sauce" },
+    { "name": "brown sugar", "quantity": null, "unit": null, "display": "brown sugar" },
+    { "name": "smoked paprika", "quantity": null, "unit": null, "display": "smoked paprika" },
+    { "name": "garlic powder", "quantity": null, "unit": null, "display": "garlic powder" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" }
+  ],
+  "instructions": [
+    {
+      "text": "Outdoors, fill a charcoal chimney about three-quarters full. Set it on the grill’s charcoal grate and light it, keeping the grill clear of anything that can burn.",
+      "amounts": null
+    },
+    {
+      "text": "Cut the potatoes into ½-inch pieces and thinly slice half the onion. Toss them with oil, salt and pepper.",
+      "amounts": ["¾ lb Yukon Gold potatoes", "½ yellow onion", "1 Tbsp neutral vegetable oil", "½ tsp salt", "¼ tsp black pepper"]
+    },
+    {
+      "text": "Divide the potatoes and onion between two sheets of heavy-duty foil. Fold and crimp the edges to seal each packet, leaving a little room for steam.",
+      "amounts": null
+    },
+    {
+      "text": "Whisk the mayonnaise, vinegar, Dijon, brown sugar and salt together in a medium bowl for the slaw.",
+      "amounts": ["2 Tbsp mayonnaise", "1 Tbsp apple cider vinegar", "1 tsp Dijon mustard", "½ tsp brown sugar", "¼ tsp salt"]
+    },
+    {
+      "text": "Shred the cabbage and grate the carrot. Toss them with the dressing and refrigerate.",
+      "amounts": ["3 cups shredded Napa cabbage", "1 carrot"]
+    },
+    {
+      "text": "Whisk the ketchup, vinegar, Worcestershire, brown sugar and some smoked paprika in a small bowl. Reserve this barbecue sauce away from the raw chicken and set out a clean brush.",
+      "amounts": ["¼ cup ketchup", "1 Tbsp apple cider vinegar", "1 tsp Worcestershire sauce", "1 Tbsp brown sugar", "¼ tsp smoked paprika"]
+    },
+    {
+      "text": "Pat the chicken dry on a separate tray. Rub with oil, remaining paprika, garlic powder, salt and pepper. Wash your hands and wash and sanitize any tools that touched the raw chicken.",
+      "amounts": ["1 lb bone-in skin-on chicken thighs", "1 tsp neutral vegetable oil", "½ tsp smoked paprika", "½ tsp garlic powder", "¾ tsp salt", "¼ tsp black pepper"]
+    },
+    {
+      "text": "When the top coals are lightly ashed over, about 15–20 minutes, bank all the coals on one side to make direct and indirect zones. Set the cooking grate in place, close the lid with the vent over the empty side, and adjust the vents to hold 375–425°F. Clean the hot grate.",
+      "amounts": null
+    },
+    {
+      "text": "Set the potato packets on the indirect side. Close the lid and give them a 5-minute head start.",
+      "amounts": null
+    },
+    {
+      "text": "Add the chicken skin side up beside the packets. Close the lid and cook until a thermometer reads 165–170°F in the thickest parts, away from the bone; 25–30 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "When the chicken is ready to sear, pull a corner of each packet open away from you and check the potatoes with a fork. Cook longer over indirect heat if firm. Once tender, remove both packets from the grill and keep them closed until serving.",
+      "amounts": null
+    },
+    {
+      "text": "With the lid open, move the chicken skin side down over direct heat and turn as needed until the skin is crisp; 2–4 minutes. Move the chicken back to indirect heat.",
+      "amounts": null
+    },
+    {
+      "text": "Use the clean brush to coat both sides of the cooked chicken with the reserved barbecue sauce. Close the lid until the sauce is glossy and the thickest parts reach 175–185°F, away from the bone; 2–5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the chicken with clean tongs to a clean plate and let it rest for 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, open the foil packets away from you and divide the potatoes between plates. Add the barbecue chicken and chilled slaw.",
+      "amounts": null
+    }
+  ]
+}

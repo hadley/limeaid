@@ -1,0 +1,76 @@
+{
+  "slug": "gochujang-grilled-tofu-with-rice-and-broccoli",
+  "name": "Gochujang grilled tofu with rice and broccoli",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": ["tofu"],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "extra firm tofu", "quantity": 1, "unit": "block (14 oz)", "display": "1 block (14 oz) extra firm tofu" },
+    { "name": "jasmine rice", "quantity": 0.5, "unit": "cup", "display": "½ cup jasmine rice" },
+    { "name": "broccoli", "quantity": 1, "unit": "crown", "display": "1 broccoli crown" },
+    { "name": "gochujang", "quantity": 1, "unit": "Tbsp", "display": "1 Tbsp gochujang" },
+    { "name": "green onions (scallions)", "quantity": 1, "unit": "bunch", "display": "1 bunch scallions" },
+    { "name": "soy sauce", "quantity": null, "unit": null, "display": "soy sauce" },
+    { "name": "rice vinegar", "quantity": null, "unit": null, "display": "rice vinegar" },
+    { "name": "honey", "quantity": null, "unit": null, "display": "honey" },
+    { "name": "toasted sesame oil", "quantity": null, "unit": null, "display": "toasted sesame oil" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" },
+    { "name": "sesame seeds", "quantity": null, "unit": null, "display": "sesame seeds" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" }
+  ],
+  "instructions": [
+    {
+      "text": "Light a chimney about two-thirds full of charcoal outdoors on the grill’s charcoal grate. Let the top coals start to ash over; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Drain the tofu and cut into ¾-inch slabs. Lay them between clean kitchen towels and press under a cutting board while you prep the broccoli and glaze; about 10 minutes.",
+      "amounts": ["1 block (14 oz) extra firm tofu"]
+    },
+    {
+      "text": "Rinse and drain the rice. Bring it to a simmer with the water in a small lidded saucepan, then cover and cook on low until the water is absorbed; 12–14 minutes.",
+      "amounts": ["½ cup jasmine rice", "½ cup water"]
+    },
+    {
+      "text": "Cut the broccoli into large florets and toss with oil and salt in a bowl.",
+      "amounts": ["1 broccoli crown", "2 tsp neutral vegetable oil", "¼ tsp salt"]
+    },
+    {
+      "text": "Whisk the gochujang, soy sauce, vinegar, honey, sesame oil and water together. Divide into separate dishes for glazing and serving.",
+      "amounts": ["1 Tbsp gochujang", "2 tsp soy sauce", "2 tsp rice vinegar", "2 tsp honey", "1 tsp toasted sesame oil", "1 Tbsp water"]
+    },
+    {
+      "text": "Slice the scallions and put them with the sesame seeds for serving.",
+      "amounts": ["2 scallions", "1 tsp sesame seeds"]
+    },
+    {
+      "text": "Take the rice off the heat once the water is absorbed. Leave covered for 5 minutes, then fluff.",
+      "amounts": null
+    },
+    {
+      "text": "Bank the hot coals on one side, leaving the other side empty for indirect heat. Put the cooking grate in place, cover with the vents open and preheat to 400–450°F on the grill thermometer; about 5 minutes. Scrape the grate clean.",
+      "amounts": null
+    },
+    {
+      "text": "Brush the dried tofu slabs on all sides with oil.",
+      "amounts": ["2 tsp neutral vegetable oil"]
+    },
+    {
+      "text": "Grill the tofu over the coals until golden and easy to lift, about 4 minutes per side. Move it to indirect heat.",
+      "amounts": null
+    },
+    {
+      "text": "Set a grill basket over direct heat and grill the broccoli, tossing occasionally, until charred in spots; 5–7 minutes. Move the basket to indirect heat and cover for another 2–4 minutes if the stems are still firm.",
+      "amounts": null
+    },
+    {
+      "text": "Brush the tofu with the grilling portion of glaze. Cover and let it set over indirect heat until tacky, flipping once; about 2 minutes. Take it off before the glaze darkens.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide the rice, tofu and broccoli between bowls. Drizzle the tofu with the reserved serving glaze and scatter the scallions and sesame seeds over both bowls.",
+      "amounts": null
+    }
+  ]
+}

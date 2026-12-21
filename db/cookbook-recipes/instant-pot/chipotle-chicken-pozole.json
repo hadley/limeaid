@@ -1,0 +1,90 @@
+{
+  "slug": "chipotle-chicken-pozole",
+  "name": "Chipotle Chicken Pozole (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Chipotle Chicken Pozole, Sarah DiGregorio. https://cooking.nytimes.com/recipes/1020110-pressure-cooker-chipotle-chicken-pozole",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 55,
+  "ingredients": [
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "vegetable oil" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 small yellow onion" },
+    { "name": "garlic", "quantity": 4, "unit": "clove", "display": "4 cloves garlic" },
+    { "name": "chipotle peppers in adobo sauce", "quantity": 1, "unit": "can (7 oz)", "display": "1 can (7 oz) chipotle peppers in adobo sauce" },
+    { "name": "onion powder", "quantity": null, "unit": null, "display": "onion powder" },
+    { "name": "garlic powder", "quantity": null, "unit": null, "display": "garlic powder" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "dried oregano", "quantity": null, "unit": null, "display": "dried oregano" },
+    { "name": "boneless skinless chicken thighs", "quantity": 1, "unit": "lb", "display": "1 lb chicken thighs, boneless skinless" },
+    { "name": "chicken or vegetable broth", "quantity": 2, "unit": "cup", "display": "2 cups chicken broth" },
+    { "name": "frozen corn", "quantity": 0.5, "unit": "cup", "display": "½ cup frozen corn" },
+    { "name": "hominy", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) hominy" },
+    { "name": "lime", "quantity": 1, "unit": "each", "display": "1 lime" },
+    { "name": "red cabbage", "quantity": 0.25, "unit": "each", "display": "¼ small red cabbage" },
+    { "name": "avocado", "quantity": 1, "unit": "each", "display": "1 avocado" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch cilantro" },
+    { "name": "tortilla chips", "quantity": 1, "unit": "bag", "display": "1 bag tortilla chips" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" }
+  ],
+  "instructions": [
+    {
+      "text": "Finely chop the onion. Peel and finely chop the garlic.",
+      "amounts": ["1 small yellow onion", "4 cloves garlic"]
+    },
+    {
+      "text": "Remove the chipotles from the can, scraping as much adobo sauce as you can back into the can. Chop the chipotles almost to a paste: 1 for a mild soup, up to 3 for a spicy one. Refrigerate or freeze the rest.",
+      "amounts": ["1–3 chipotle peppers"]
+    },
+    {
+      "text": "In a small bowl, combine the onion powder, garlic powder, cumin and oregano.",
+      "amounts": ["½ tsp onion powder", "½ tsp garlic powder", "½ tsp ground cumin", "¼ tsp dried oregano"]
+    },
+    {
+      "text": "Select Sauté and heat the oil in the Instant Pot until shimmering. Add the onion and a pinch of salt and cook, stirring often, until softened and translucent; about 5 minutes.",
+      "amounts": ["1 Tbsp vegetable oil"]
+    },
+    {
+      "text": "Add the garlic and cook, stirring, until fragrant; about 2 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Stir in the chopped chipotles, adobo sauce and spice mix. Cook, stirring constantly, until fragrant; about 1 minute.",
+      "amounts": ["2 Tbsp adobo sauce"]
+    },
+    {
+      "text": "Add the chicken and stir to coat, then add the broth and salt. Scrape the bottom of the pot well so nothing is stuck. Turn off Sauté.",
+      "amounts": ["1 lb chicken thighs", "2 cups chicken broth", "¼ tsp salt"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 18 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, drain and rinse the hominy.",
+      "amounts": ["1 can (15 oz) hominy"]
+    },
+    {
+      "text": "Prepare the toppings: thinly shred the cabbage, dice the avocado, chop the cilantro, crush a handful of tortilla chips and cut half the lime into wedges.",
+      "amounts": ["1 cup shredded red cabbage", "1 avocado", "¼ cup cilantro", "1 cup tortilla chips", "½ lime"]
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 5 minutes, then quick release the remaining pressure. If liquid spurts from the valve, close it and wait another 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Skim excess fat from the surface, if you like. Shred the chicken in the pot with two forks.",
+      "amounts": null
+    },
+    {
+      "text": "Select Sauté. Add the corn and hominy and simmer until heated through; 3–5 minutes.",
+      "amounts": ["½ cup frozen corn"]
+    },
+    {
+      "text": "Turn off the pot. Stir in the juice of half the lime, then taste and add more salt or lime if needed.",
+      "amounts": ["juice of ½ lime"]
+    },
+    {
+      "text": "To serve, ladle the pozole into bowls and top with the cabbage, avocado, cilantro and tortilla chips. Serve with the lime wedges.",
+      "amounts": null
+    }
+  ]
+}

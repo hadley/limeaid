@@ -1,0 +1,85 @@
+{
+  "slug": "sweet-chili-salmon-on-sesame-noodles",
+  "name": "Sweet Chili Salmon on Sesame Noodles",
+  "source": "20 Minute Dishes",
+  "servings": 2,
+  "proteins": ["seafood"],
+  "total_time_minutes": 25,
+  "ingredients": [
+    { "name": "salmon fillet", "quantity": 10, "unit": "oz", "display": "10 oz salmon fillets" },
+    { "name": "sweet chili sauce", "quantity": null, "unit": null, "display": "sweet chili sauce" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch coriander" },
+    { "name": "lime", "quantity": 1, "unit": "each", "display": "1 lime" },
+    { "name": "soy sauce", "quantity": null, "unit": null, "display": "soy sauce" },
+    { "name": "toasted sesame oil", "quantity": null, "unit": null, "display": "sesame oil" },
+    { "name": "soba (buckwheat) noodles", "quantity": 8, "unit": "oz", "display": "8 oz Asian egg noodles, soba or vermicelli" },
+    { "name": "carrot", "quantity": 1, "unit": "each", "display": "1 medium carrot" },
+    { "name": "english cucumber", "quantity": 1, "unit": "each", "display": "1 English cucumber" },
+    { "name": "daikon", "quantity": 4, "unit": "oz", "display": "4 oz daikon (optional)" },
+    { "name": "ginger root", "quantity": 1, "unit": "inch", "display": "1 inch ginger" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "canola oil" },
+    { "name": "sesame seeds", "quantity": null, "unit": null, "display": "toasted sesame seeds" }
+  ],
+  "instructions": [
+    {
+      "text": "Preheat the broiler to high, with a rack 3–4 inches below the element.",
+      "amounts": null
+    },
+    {
+      "text": "Chop the coriander.",
+      "amounts": ["3–4 Tbsp chopped coriander"]
+    },
+    {
+      "text": "Juice the lime.",
+      "amounts": ["1 Tbsp lime juice"]
+    },
+    {
+      "text": "Cut the salmon into serving-sized pieces.",
+      "amounts": ["10 oz salmon fillets"]
+    },
+    {
+      "text": "In a medium bowl, combine the sweet chili sauce, coriander, lime juice, soy sauce and sesame oil. Add the salmon, turn to coat, and set aside.",
+      "amounts": ["¼ cup sweet chili sauce", "1 Tbsp soy sauce", "2 tsp sesame oil"]
+    },
+    {
+      "text": "Peel and julienne or grate the carrot.",
+      "amounts": ["1 medium carrot"]
+    },
+    {
+      "text": "Deseed and julienne or grate the cucumber.",
+      "amounts": ["4–6 inch piece English cucumber"]
+    },
+    {
+      "text": "Peel and julienne or grate the daikon, if using.",
+      "amounts": ["4 oz daikon"]
+    },
+    {
+      "text": "Grate the ginger.",
+      "amounts": ["1 tsp grated ginger"]
+    },
+    {
+      "text": "In a large bowl, combine the canola oil, sesame oil, soy sauce, ginger and sesame seeds. Add the carrot, cucumber and daikon.",
+      "amounts": ["1 Tbsp canola oil", "1 Tbsp sesame oil", "1 Tbsp soy sauce", "1 Tbsp toasted sesame seeds"]
+    },
+    {
+      "text": "Bring a large pot of lightly salted water to a boil. Add the noodles and cook until tender, following the packet timing.",
+      "amounts": ["8 oz noodles"]
+    },
+    {
+      "text": "Drain the noodles, rinse briefly with cold water, then add to the vegetables and toss to mix.",
+      "amounts": null
+    },
+    {
+      "text": "Arrange the salmon skin-side down on a double layer of foil and place on the broiler tray.",
+      "amounts": null
+    },
+    {
+      "text": "Broil until cooked through; 3–5 minutes, depending on thickness.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide the noodles between plates and top with the salmon.",
+      "amounts": null
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "grilled-ratatouille-with-white-beans-and-sourdough",
+  "name": "Grilled ratatouille with white beans and sourdough",
+  "source": "Original recipe, inspired by AmazingRibs’ grilled ratatouille: https://amazingribs.com/ratatouille/",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 50,
+  "ingredients": [
+    { "name": "eggplant", "quantity": 1, "unit": "each", "display": "1 small eggplant" },
+    { "name": "zucchini squash", "quantity": 1, "unit": "each", "display": "1 medium zucchini squash" },
+    { "name": "red bell pepper", "quantity": 1, "unit": "each", "display": "1 red bell pepper" },
+    { "name": "red onion", "quantity": 1, "unit": "each", "display": "1 small red onion" },
+    { "name": "grape tomatoes", "quantity": 1, "unit": "pint", "display": "1 pint grape tomatoes" },
+    { "name": "cannellini (white kidney) beans", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) cannellini beans" },
+    { "name": "sourdough bread", "quantity": 2, "unit": "slice", "display": "2 thick slices sourdough bread" },
+    { "name": "fresh basil", "quantity": 1, "unit": "bunch", "display": "1 bunch fresh basil" },
+    { "name": "garlic", "quantity": null, "unit": null, "display": "garlic" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra virgin olive oil" },
+    { "name": "red wine vinegar", "quantity": null, "unit": null, "display": "red wine vinegar" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" }
+  ],
+  "instructions": [
+    {
+      "text": "Light a chimney about two-thirds full of charcoal outdoors on the grill’s charcoal grate. Let the top coals start to ash over; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Cut the eggplant and zucchini lengthwise into ½-inch planks, the pepper into broad flat panels and the onion into wedges through the root so they hold together. Put them on a sheet pan.",
+      "amounts": ["1 small eggplant", "1 medium zucchini squash", "1 red bell pepper", "1 small red onion"]
+    },
+    {
+      "text": "Brush the vegetables on both sides with oil and season with salt and pepper.",
+      "amounts": ["2 Tbsp extra virgin olive oil", "½ tsp salt", "¼ tsp black pepper"]
+    },
+    {
+      "text": "Toss the tomatoes with oil and salt in a separate bowl.",
+      "amounts": ["1 pint grape tomatoes", "1 tsp extra virgin olive oil", "⅛ tsp salt"]
+    },
+    {
+      "text": "Slice the garlic and drain and rinse the beans. Set them by the stove together.",
+      "amounts": ["2 cloves garlic", "1 can (15 oz) cannellini beans"]
+    },
+    {
+      "text": "Tear the basil leaves. Measure the vinegar into a large serving bowl.",
+      "amounts": ["¼ cup fresh basil leaves", "1 Tbsp red wine vinegar"]
+    },
+    {
+      "text": "Bank the hot coals on one side, leaving the other side empty for indirect heat. Put the cooking grate in place, cover with the vents open and preheat to 400–450°F on the grill thermometer; about 5 minutes. Scrape the grate clean.",
+      "amounts": null
+    },
+    {
+      "text": "Grill the eggplant and onion directly over the coals until marked on both sides, about 3 minutes per side. Move them to indirect heat to finish while the other vegetables cook.",
+      "amounts": null
+    },
+    {
+      "text": "Grill the zucchini and pepper over direct heat, turning once, until marked and just tender; 5–8 minutes total. Move them to a clean cutting board.",
+      "amounts": null
+    },
+    {
+      "text": "Set a grill basket over the coals and cook the tomatoes, shaking occasionally, until blistered and starting to split; 4–6 minutes. Meanwhile, check the eggplant and onion; take them off when a knife slides in easily.",
+      "amounts": null
+    },
+    {
+      "text": "Warm the oil and sliced garlic in a small saucepan over medium heat just until fragrant; about 30 seconds. Stir in the beans and water, then simmer until hot and creamy around the edges; 3–4 minutes.",
+      "amounts": ["2 tsp extra virgin olive oil", "¼ cup water"]
+    },
+    {
+      "text": "Press some of the tomatoes with a fork in the serving bowl to make a quick sauce. Cut the other vegetables into bite-size pieces, discarding the onion root ends, and toss them with the tomatoes, basil and vinegar.",
+      "amounts": null
+    },
+    {
+      "text": "Toast the sourdough over direct heat until crisp and striped, 30–60 seconds per side.",
+      "amounts": ["2 thick slices sourdough bread"]
+    },
+    {
+      "text": "To serve, spoon the warm white beans onto plates, pile the ratatouille over them and add the grilled sourdough alongside.",
+      "amounts": null
+    }
+  ]
+}

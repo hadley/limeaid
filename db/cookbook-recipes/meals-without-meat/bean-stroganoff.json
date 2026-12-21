@@ -1,0 +1,90 @@
+{
+  "slug": "bean-stroganoff",
+  "name": "Bean Stroganoff",
+  "source": "Meals Without Meat (Beans & Lentils)",
+  "servings": 4,
+  "proteins": [],
+  "total_time_minutes": 30,
+  "ingredients": [
+    { "name": "cannellini (white kidney) beans", "quantity": 2, "unit": "can (15 oz)", "display": "2 cans (15 oz) white beans (or other beans)" },
+    { "name": "egg noodles", "quantity": 8, "unit": "oz", "display": "8 oz egg noodles" },
+    { "name": "yellow onion", "quantity": 2, "unit": "each", "display": "2 onions" },
+    { "name": "white mushrooms", "quantity": 6, "unit": "oz", "display": "6 oz button mushrooms" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 bunch parsley" },
+    { "name": "unsalted butter", "quantity": 3, "unit": "Tbsp", "display": "3 Tbsp butter" },
+    { "name": "all-purpose flour", "quantity": null, "unit": null, "display": "flour" },
+    { "name": "paprika", "quantity": null, "unit": null, "display": "paprika" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "whole milk", "quantity": 1, "unit": "cup", "display": "1 cup milk" },
+    { "name": "sherry", "quantity": 2, "unit": "Tbsp", "display": "2 Tbsp sherry" },
+    { "name": "dark soy sauce", "quantity": null, "unit": null, "display": "dark soy sauce" },
+    { "name": "sour cream", "quantity": 0.5, "unit": "cup", "display": "½ cup sour cream" }
+  ],
+  "instructions": [
+    {
+      "text": "Dice the onions.",
+      "amounts": ["2 onions"]
+    },
+    {
+      "text": "Slice the mushrooms.",
+      "amounts": ["6 oz button mushrooms"]
+    },
+    {
+      "text": "Drain and rinse the beans.",
+      "amounts": ["2 cans (15 oz) white beans"]
+    },
+    {
+      "text": "Chop the parsley.",
+      "amounts": ["1 Tbsp chopped parsley"]
+    },
+    {
+      "text": "In a small bowl, combine the paprika, salt and pepper.",
+      "amounts": ["1 Tbsp paprika", "½ tsp salt", "black pepper to taste"]
+    },
+    {
+      "text": "In another small bowl, combine the sherry and soy sauce.",
+      "amounts": ["2 Tbsp sherry", "1 Tbsp dark soy sauce"]
+    },
+    {
+      "text": "Place the noodles in a large pot of cold salted water. Bring to a boil over high heat, then cook, stirring occasionally, until tender; about 2 minutes less than the packet time, counting from when the water boils.",
+      "amounts": ["8 oz egg noodles"]
+    },
+    {
+      "text": "Meanwhile, melt the butter in a large heavy-bottomed pan over medium heat. Add the onions and cook until soft and golden brown; 8–10 minutes.",
+      "amounts": ["3 Tbsp butter"]
+    },
+    {
+      "text": "Add the mushrooms and cook until soft; 3–4 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Sprinkle in the flour gradually, stirring to prevent lumps.",
+      "amounts": ["¼ cup flour"]
+    },
+    {
+      "text": "Add the paprika mixture and cook, stirring continuously, for 1 minute.",
+      "amounts": null
+    },
+    {
+      "text": "Gradually stir in the milk and cook until you have a thick sauce; 2–3 minutes.",
+      "amounts": ["1 cup milk"]
+    },
+    {
+      "text": "Stir in the sherry mixture.",
+      "amounts": null
+    },
+    {
+      "text": "Drain the noodles.",
+      "amounts": null
+    },
+    {
+      "text": "Reduce the heat to low. Stir in the sour cream, parsley and beans, and heat through without boiling; 2–3 minutes.",
+      "amounts": ["½ cup sour cream"]
+    },
+    {
+      "text": "To serve, divide the noodles between bowls and top with the stroganoff.",
+      "amounts": null
+    }
+  ]
+}

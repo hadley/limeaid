@@ -1,0 +1,67 @@
+{
+  "slug": "chipotle-honey-chicken-tacos",
+  "name": "Chipotle-Honey Chicken Tacos (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Chipotle-Honey Chicken Tacos, Sarah DiGregorio. https://cooking.nytimes.com/recipes/1020043-pressure-cooker-chipotle-honey-chicken-tacos",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 55,
+  "ingredients": [
+    { "name": "boneless skinless chicken thighs", "quantity": 0.75, "unit": "lb", "display": "¾ lb chicken thighs, boneless skinless" },
+    { "name": "chipotle peppers in adobo sauce", "quantity": 1, "unit": "can (7 oz)", "display": "1 can (7 oz) chipotle peppers in adobo sauce" },
+    { "name": "honey", "quantity": null, "unit": null, "display": "honey" },
+    { "name": "onion powder", "quantity": null, "unit": null, "display": "onion powder" },
+    { "name": "garlic powder", "quantity": null, "unit": null, "display": "garlic powder" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black beans", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) black beans" },
+    { "name": "lime", "quantity": 1, "unit": "each", "display": "1 lime" },
+    { "name": "avocado", "quantity": 1, "unit": "each", "display": "1 avocado" },
+    { "name": "small corn tortillas", "quantity": 6, "unit": "each", "display": "6 small corn tortillas" }
+  ],
+  "instructions": [
+    {
+      "text": "Finely chop the chipotles. Place them in a small bowl with the adobo sauce, honey, onion powder, garlic powder, cumin and salt, then add the water and stir.",
+      "amounts": ["1–2 chipotle peppers", "1 Tbsp adobo sauce", "1½ Tbsp honey", "½ tsp onion powder", "½ tsp garlic powder", "¼ tsp ground cumin", "½ tsp salt", "½ cup water"]
+    },
+    {
+      "text": "Rinse and drain the black beans.",
+      "amounts": ["½ can (15 oz) black beans"]
+    },
+    {
+      "text": "Juice the lime. Halve, pit and slice the avocado.",
+      "amounts": ["1 lime", "1 avocado"]
+    },
+    {
+      "text": "Place the chicken in the Instant Pot and pour the chipotle mixture over it. Stir to coat, making sure nothing is stuck to the bottom of the pot.",
+      "amounts": ["¾ lb chicken thighs"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 13 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 5 minutes, then quick release the remaining pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the chicken to a cutting board with tongs and shred it with two forks.",
+      "amounts": null
+    },
+    {
+      "text": "Select Sauté and simmer the sauce until slightly reduced; about 5 minutes. Return the chicken to the pot.",
+      "amounts": null
+    },
+    {
+      "text": "Stir in the beans and half the lime juice. Cook until the beans are warmed through; 2–3 minutes. Season to taste with salt and more lime juice.",
+      "amounts": ["½ can black beans", "1 Tbsp lime juice"]
+    },
+    {
+      "text": "Warm the tortillas in a dry skillet or wrapped in a damp paper towel in the microwave.",
+      "amounts": ["6 small corn tortillas"]
+    },
+    {
+      "text": "To serve, fill the tortillas with the chicken and beans and top with avocado.",
+      "amounts": ["1 avocado"]
+    }
+  ]
+}

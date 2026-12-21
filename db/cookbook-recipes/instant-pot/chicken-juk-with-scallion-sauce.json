@@ -1,0 +1,72 @@
+{
+  "slug": "chicken-juk-with-scallion-sauce",
+  "name": "Chicken Juk With Scallion Sauce (Instant Pot)",
+  "source": "NYT Cooking: Instant Pot Chicken Juk With Scallion Sauce, Kay Chun. https://cooking.nytimes.com/recipes/1021778-instant-pot-chicken-juk-with-scallion-sauce",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 60,
+  "ingredients": [
+    { "name": "jasmine rice", "quantity": 0.5, "unit": "cup", "display": "½ cup jasmine rice" },
+    { "name": "white mushrooms", "quantity": 2, "unit": "oz", "display": "2 oz white mushrooms" },
+    { "name": "carrots", "quantity": 1, "unit": "each", "display": "1 small carrot" },
+    { "name": "garlic", "quantity": 1, "unit": "clove", "display": "1 clove garlic" },
+    { "name": "toasted sesame oil", "quantity": null, "unit": null, "display": "toasted sesame oil" },
+    { "name": "chicken or vegetable broth", "quantity": 3, "unit": "cup", "display": "3 cups low-sodium chicken broth" },
+    { "name": "ginger root", "quantity": 1, "unit": "inch", "display": "1 inch ginger" },
+    { "name": "boneless skinless chicken thighs", "quantity": 0.75, "unit": "lb", "display": "¾ lb chicken thighs, boneless skinless" },
+    { "name": "green onions (scallions)", "quantity": 1, "unit": "each", "display": "1 scallion" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" },
+    { "name": "rice vinegar", "quantity": null, "unit": null, "display": "rice vinegar" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "baby spinach", "quantity": 1, "unit": "oz", "display": "1 oz baby spinach" },
+    { "name": "soy sauce", "quantity": null, "unit": null, "display": "soy sauce" },
+    { "name": "hot sauce", "quantity": null, "unit": null, "display": "hot sauce (optional)" }
+  ],
+  "instructions": [
+    {
+      "text": "Rinse the rice in a sieve until the water runs clear. Drain well.",
+      "amounts": ["½ cup jasmine rice"]
+    },
+    {
+      "text": "Very thinly slice the mushrooms. Peel the carrot and chop it into ¼ inch pieces. Mince the garlic.",
+      "amounts": ["2 oz white mushrooms", "1 small carrot", "1 clove garlic"]
+    },
+    {
+      "text": "Peel the ginger and cut it into thin matchsticks. Divide it in half.",
+      "amounts": ["1 inch ginger"]
+    },
+    {
+      "text": "In the Instant Pot, combine the rice, mushrooms, carrot, garlic, sesame oil, broth and half the ginger. Stir well, scraping the bottom of the pot.",
+      "amounts": ["½ cup rice", "2 oz mushrooms", "1 small carrot", "1 clove garlic", "⅛ tsp toasted sesame oil", "3 cups chicken broth", "½ inch ginger"]
+    },
+    {
+      "text": "Add the chicken and push it down so the thighs are submerged in the liquid.",
+      "amounts": ["¾ lb chicken thighs"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 20 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, finely chop the scallion. In a small bowl, combine it with the oil, vinegar and the remaining ginger. Season with salt and pepper.",
+      "amounts": ["1 scallion", "1½ Tbsp neutral vegetable oil", "1 Tbsp rice vinegar", "salt and pepper"]
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 10 minutes, then quick release the remaining pressure. Release gradually and drape a kitchen towel over the valve to catch any splatter.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the chicken to a cutting board and shred it with two forks.",
+      "amounts": null
+    },
+    {
+      "text": "Stir the spinach and half the chicken into the juk. Season with salt and pepper.",
+      "amounts": ["1 oz baby spinach"]
+    },
+    {
+      "text": "To serve, divide the juk between bowls and top with the remaining chicken. Drizzle with the scallion sauce and serve with soy sauce and hot sauce on the side.",
+      "amounts": ["soy sauce", "hot sauce (optional)"]
+    }
+  ]
+}

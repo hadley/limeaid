@@ -182,6 +182,35 @@ body {
   border-radius: 8px;
 }
 
+/* Rating history summary, shown just above notes at the top of a recipe. */
+.recipe-ratings {
+  margin: 1.25rem 0 0;
+}
+
+.recipe-ratings h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+}
+
+.recipe-rating-current {
+  margin: 0;
+}
+
+.recipe-rating-details summary {
+  width: fit-content;
+  cursor: pointer;
+}
+
+.recipe-rating-history {
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.recipe-rating-history li {
+  margin-top: 0.25rem;
+}
+
 /* Notes from previous cooks, shown at the top of a recipe so they're read
    before starting a new cook. */
 .recipe-notes {
@@ -266,6 +295,15 @@ body {
 .week-menu {
   position: relative;
   display: inline-flex;
+}
+
+.local-preview {
+  padding: 0.15rem 0.45rem;
+  border-radius: 0.4rem;
+  background: #f5ebd0;
+  color: #634612;
+  font-size: 0.7rem;
+  line-height: 1.1;
 }
 
 .week-button {

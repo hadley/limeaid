@@ -1,0 +1,78 @@
+{
+  "slug": "sweet-potato-coconut-curry-soup",
+  "name": "Sweet Potato-Coconut Curry Soup (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Sweet Potato-Coconut Curry Soup, Sarah DiGregorio. https://cooking.nytimes.com/recipes/1020135-pressure-cooker-sweet-potato-coconut-curry-soup",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 70,
+  "ingredients": [
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 small yellow onion" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 large cloves garlic" },
+    { "name": "sweet potatoes", "quantity": 2, "unit": "each", "display": "2 medium sweet potatoes (about 1 lb)" },
+    { "name": "virgin coconut oil", "quantity": null, "unit": null, "display": "virgin coconut oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "red curry paste", "quantity": 1, "unit": "jar (4 oz)", "display": "1 jar (4 oz) red curry paste" },
+    { "name": "brown sugar", "quantity": null, "unit": null, "display": "light brown sugar" },
+    { "name": "ground turmeric", "quantity": null, "unit": null, "display": "ground turmeric" },
+    { "name": "coconut milk", "quantity": 1, "unit": "can (13.5 oz)", "display": "1 can (13.5 oz) full-fat coconut milk" },
+    { "name": "natural peanut butter", "quantity": null, "unit": null, "display": "smooth natural peanut butter" },
+    { "name": "baby spinach", "quantity": 3, "unit": "oz", "display": "3 oz baby spinach or baby kale" },
+    { "name": "lime", "quantity": 1, "unit": "each", "display": "1 lime" },
+    { "name": "cayenne pepper", "quantity": null, "unit": null, "display": "cayenne pepper (optional)" },
+    { "name": "roasted unsalted peanuts", "quantity": 0.25, "unit": "cup", "display": "¼ cup roasted peanuts" }
+  ],
+  "instructions": [
+    {
+      "text": "Chop the onion. Peel and crush the garlic.",
+      "amounts": ["1 small yellow onion", "2 large cloves garlic"]
+    },
+    {
+      "text": "Peel the sweet potatoes and cut into 1–2 inch pieces.",
+      "amounts": ["2 medium sweet potatoes"]
+    },
+    {
+      "text": "Select Sauté and heat the coconut oil in the Instant Pot. Add the onion and a generous pinch of salt and cook, stirring occasionally, until softened and translucent; about 5 minutes.",
+      "amounts": ["2 tsp virgin coconut oil"]
+    },
+    {
+      "text": "Add the garlic and cook until fragrant; about 1 minute. Add the curry paste and stir until combined; about 1 minute.",
+      "amounts": ["2½ Tbsp red curry paste"]
+    },
+    {
+      "text": "Stir in the brown sugar and turmeric, then add the sweet potatoes, water and salt. Scrape the bottom of the pot so nothing is stuck. Turn off Sauté.",
+      "amounts": ["1 tsp light brown sugar", "⅓ tsp ground turmeric", "1 cup water", "¼ tsp salt"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 25 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, roughly chop the spinach and the peanuts. Juice half the lime.",
+      "amounts": ["3 oz baby spinach", "2 Tbsp roasted peanuts", "juice of ½ lime"]
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 10 minutes, then quick release the remaining pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Stir well so some of the sweet potatoes break apart. Add the coconut milk and peanut butter.",
+      "amounts": ["½ cup full-fat coconut milk", "¼ cup smooth natural peanut butter"]
+    },
+    {
+      "text": "Purée the soup in the pot with an immersion blender until smooth.",
+      "amounts": null
+    },
+    {
+      "text": "Select Sauté. Stir in the spinach and lime juice and cook until the greens are wilted and tender; 3–5 minutes. Turn off the pot.",
+      "amounts": null
+    },
+    {
+      "text": "Taste and adjust with cayenne, salt, brown sugar, more lime juice or more curry paste.",
+      "amounts": ["1 pinch cayenne pepper (optional)"]
+    },
+    {
+      "text": "To serve, ladle the soup into bowls and top with the peanuts.",
+      "amounts": null
+    }
+  ]
+}

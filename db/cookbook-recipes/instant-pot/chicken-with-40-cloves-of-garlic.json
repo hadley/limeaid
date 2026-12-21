@@ -1,0 +1,74 @@
+{
+  "slug": "chicken-with-40-cloves-of-garlic",
+  "name": "Chicken With 40 Cloves of Garlic (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Chicken With 40 Cloves of Garlic, Sarah DiGregorio. https://cooking.nytimes.com/recipes/1020841-pressure-cooker-chicken-with-40-cloves-of-garlic",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 55,
+  "ingredients": [
+    { "name": "garlic", "quantity": 2, "unit": "head", "display": "2 heads garlic (about 20 cloves)" },
+    { "name": "green onions (scallions)", "quantity": 1, "unit": "each", "display": "1 scallion" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 small bunch flat-leaf parsley" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "bone-in skin-on chicken thighs", "quantity": 1, "unit": "lb", "display": "1 lb bone-in, skin-on chicken thighs (2–3 thighs)" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "olive oil" },
+    { "name": "crushed red pepper", "quantity": null, "unit": null, "display": "red-pepper flakes" },
+    { "name": "white wine", "quantity": 0.25, "unit": "cup", "display": "¼ cup white wine" },
+    { "name": "white wine vinegar", "quantity": null, "unit": null, "display": "white wine vinegar" },
+    { "name": "chicken or vegetable broth", "quantity": 0.5, "unit": "cup", "display": "½ cup chicken broth" },
+    { "name": "cannellini (white kidney) beans", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) cannellini beans" },
+    { "name": "dried thyme", "quantity": null, "unit": null, "display": "dried thyme" }
+  ],
+  "instructions": [
+    {
+      "text": "Peel the garlic cloves and smash them with the side of a knife.",
+      "amounts": ["20 cloves garlic"]
+    },
+    {
+      "text": "Thinly slice the white and light green parts of the scallion. Chop the parsley. Place them together in a bowl.",
+      "amounts": ["1 scallion", "¼ cup flat-leaf parsley"]
+    },
+    {
+      "text": "Drain and rinse the beans.",
+      "amounts": ["1 can (15 oz) cannellini beans"]
+    },
+    {
+      "text": "Pat the chicken dry and season generously all over with salt and pepper.",
+      "amounts": ["¾ tsp salt", "½ tsp black pepper"]
+    },
+    {
+      "text": "Select Sauté on High and heat the oil in the Instant Pot until shimmering. Add the chicken skin-side down and sear until the skin is browned and releases easily from the pot; 6–8 minutes. Transfer to a plate.",
+      "amounts": ["1 Tbsp olive oil"]
+    },
+    {
+      "text": "Add the garlic to the pot and cook, stirring constantly, until just softened; about 2 minutes. Add the red-pepper flakes and toast, stirring, for about 30 seconds.",
+      "amounts": ["¼ tsp red-pepper flakes"]
+    },
+    {
+      "text": "Pour in the wine, vinegar and broth. Stir well, scraping up all the browned bits from the bottom of the pot. Turn off Sauté.",
+      "amounts": ["¼ cup white wine", "1½ tsp white wine vinegar", "½ cup chicken broth"]
+    },
+    {
+      "text": "Stir in the beans and thyme and season lightly with salt and generously with pepper. Nestle the chicken on top, skin-side up.",
+      "amounts": ["¼ tsp dried thyme", "¼ tsp salt", "¼ tsp black pepper"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 12 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 10 minutes, then release the remaining pressure manually.",
+      "amounts": null
+    },
+    {
+      "text": "Squeeze in the lemon juice and fold in the scallion and parsley.",
+      "amounts": ["2 tsp lemon juice"]
+    },
+    {
+      "text": "To serve, spoon the beans and garlic into shallow bowls and top with the chicken.",
+      "amounts": null
+    }
+  ]
+}

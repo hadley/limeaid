@@ -1,0 +1,80 @@
+{
+  "slug": "sticky-tamarind-baby-back-ribs",
+  "name": "Sticky Tamarind Baby Back Ribs (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Sticky Tamarind Baby Back Ribs, Melissa Clark. https://cooking.nytimes.com/recipes/1018853-pressure-cooker-sticky-tamarind-baby-back-ribs",
+  "servings": 2,
+  "proteins": ["pork"],
+  "total_time_minutes": 85,
+  "ingredients": [
+    { "name": "baby back ribs", "quantity": 1, "unit": "half rack (about 2 lb)", "display": "1 half rack baby back ribs (about 2 lb)" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "kosher salt" },
+    { "name": "tamarind paste", "quantity": 1, "unit": "jar", "display": "2 Tbsp tamarind paste or concentrate" },
+    { "name": "orange", "quantity": 1, "unit": "each", "display": "1 orange" },
+    { "name": "honey", "quantity": null, "unit": null, "display": "honey" },
+    { "name": "soy sauce", "quantity": null, "unit": null, "display": "soy sauce" },
+    { "name": "lime", "quantity": 1, "unit": "each", "display": "1 lime" },
+    { "name": "star anise", "quantity": 1, "unit": "pod", "display": "1 star anise pod" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral oil" },
+    { "name": "shallots", "quantity": 2, "unit": "each", "display": "2 small shallots" },
+    { "name": "ginger root", "quantity": 1, "unit": "inch", "display": "1 inch ginger" },
+    { "name": "garlic", "quantity": 1, "unit": "clove", "display": "1 clove garlic" }
+  ],
+  "instructions": [
+    {
+      "text": "Cut the ribs into chunks of 2–3 ribs. Place them in a large bowl, toss with the salt and set aside.",
+      "amounts": ["½ tsp kosher salt"]
+    },
+    {
+      "text": "Finely zest the lime, then juice the lime and the orange. In a small bowl, combine the tamarind, orange juice, honey, soy sauce, lime zest, lime juice and star anise.",
+      "amounts": ["2 Tbsp tamarind paste", "2 Tbsp orange juice", "2 Tbsp honey", "1 Tbsp soy sauce", "⅛ tsp grated lime zest", "½ Tbsp lime juice", "1 star anise pod"]
+    },
+    {
+      "text": "Dice the shallots. Peel and grate the ginger and garlic.",
+      "amounts": ["2 small shallots", "¾ tsp grated ginger", "1 clove garlic"]
+    },
+    {
+      "text": "Select Sauté and heat the oil in the Instant Pot. Cook the shallots until starting to brown; about 5 minutes.",
+      "amounts": ["1 Tbsp neutral oil", "2 small shallots"]
+    },
+    {
+      "text": "Stir in the ginger and garlic and cook until fragrant; about 1 minute.",
+      "amounts": ["¾ tsp grated ginger", "1 clove garlic"]
+    },
+    {
+      "text": "Stir in the tamarind mixture and the water, scraping up any browned bits. Bring to a simmer, then scrape the sauce over the ribs and toss gently. Turn off Sauté.",
+      "amounts": ["½ cup water"]
+    },
+    {
+      "text": "Stand the rib pieces up around the edge of the pot, meat side facing out. Pour any remaining sauce over the top.",
+      "amounts": null
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 32 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 10 minutes, then quick release the remaining pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Heat the broiler to high (about 500°F), with a rack 6 inches from the heat. Line a rimmed baking sheet with foil.",
+      "amounts": null
+    },
+    {
+      "text": "Using tongs, transfer the ribs meat side down to the baking sheet.",
+      "amounts": null
+    },
+    {
+      "text": "Select Sauté and simmer the sauce until thick and glossy; about 10 minutes. Spoon the fat off the top. Taste and add more honey if needed.",
+      "amounts": ["1–2 tsp honey, if needed"]
+    },
+    {
+      "text": "Brush the ribs with sauce. Broil until charred in spots; 1–3 minutes. Flip, brush with more sauce, and broil until charred on the second side.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, cut the ribs apart and serve with the remaining sauce on the side.",
+      "amounts": null
+    }
+  ]
+}

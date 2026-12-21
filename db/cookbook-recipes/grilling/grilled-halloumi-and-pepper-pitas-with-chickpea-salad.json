@@ -1,0 +1,73 @@
+{
+  "slug": "grilled-halloumi-and-pepper-pitas-with-chickpea-salad",
+  "name": "Grilled halloumi and pepper pitas with chickpea salad",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 40,
+  "ingredients": [
+    { "name": "halloumi cheese", "quantity": 8, "unit": "oz", "display": "8 oz halloumi cheese" },
+    { "name": "red bell pepper", "quantity": 1, "unit": "each", "display": "1 red bell pepper" },
+    { "name": "yellow bell pepper", "quantity": 1, "unit": "each", "display": "1 yellow bell pepper" },
+    { "name": "whole grain pitas", "quantity": 2, "unit": "each", "display": "2 whole grain pitas" },
+    { "name": "garbanzo beans (chickpeas)", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) chickpeas" },
+    { "name": "english cucumber", "quantity": 1, "unit": "each", "display": "1 English cucumber" },
+    { "name": "grape tomatoes", "quantity": 0.5, "unit": "pint", "display": "½ pint grape tomatoes" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 bunch flat-leaf parsley" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra virgin olive oil" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" }
+  ],
+  "instructions": [
+    {
+      "text": "Light a chimney about two-thirds full of charcoal outdoors on the grill’s charcoal grate. Let the top coals start to ash over; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Drain and rinse the chickpeas. Dice half the cucumber, halve the tomatoes and chop the parsley. Put them together in a bowl.",
+      "amounts": ["1 can (15 oz) chickpeas", "½ English cucumber", "½ pint grape tomatoes", "¼ cup flat-leaf parsley leaves"]
+    },
+    {
+      "text": "Juice the lemon. Whisk most of the juice with the oil, cumin, salt and pepper in a small bowl. Save the rest of the juice for the peppers.",
+      "amounts": ["1 lemon", "1 Tbsp extra virgin olive oil", "¼ tsp ground cumin", "¼ tsp salt", "⅛ tsp black pepper"]
+    },
+    {
+      "text": "Toss the chickpea salad with the dressing and set it aside.",
+      "amounts": null
+    },
+    {
+      "text": "Cut the peppers into large flat pieces, discarding the stems and seeds. Brush lightly with oil.",
+      "amounts": ["1 red bell pepper", "1 yellow bell pepper", "2 tsp extra virgin olive oil"]
+    },
+    {
+      "text": "Slice the halloumi into ½-inch slabs. Pat both sides dry and brush lightly with oil; the cheese needs no extra salt.",
+      "amounts": ["8 oz halloumi cheese", "1 tsp extra virgin olive oil"]
+    },
+    {
+      "text": "Bank the hot coals on one side, leaving the other side empty for indirect heat. Put the cooking grate in place, cover with the vents open and preheat to 400–450°F on the grill thermometer; about 5 minutes. Scrape the grate clean.",
+      "amounts": null
+    },
+    {
+      "text": "Grill the peppers directly over the coals, turning as they blister, until softened; 6–9 minutes. Move them to indirect heat if the skins darken before the flesh softens.",
+      "amounts": null
+    },
+    {
+      "text": "Grill the halloumi over direct heat until golden and it releases easily, 2–3 minutes per side. Move it to the indirect side briefly if it browns too quickly.",
+      "amounts": null
+    },
+    {
+      "text": "Slice the peppers into strips and toss with the reserved lemon juice.",
+      "amounts": null
+    },
+    {
+      "text": "Warm the pitas on the indirect side until pliable, turning once; 1–2 minutes.",
+      "amounts": ["2 whole grain pitas"]
+    },
+    {
+      "text": "To serve, tuck the halloumi and pepper strips into the pitas and serve the chickpea salad alongside.",
+      "amounts": null
+    }
+  ]
+}

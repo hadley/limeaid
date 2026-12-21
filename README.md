@@ -19,7 +19,7 @@ recipe catalog and personalized with my own ratings and cooking history.
 
 - Next.js + React in `web/`, deployed on Vercel
 - Postgres (schema in `db/schema.sql`), seeded from `db/seed/`
-- Scraping and data-prep scripts (R) in `scrape-recipes/`
+- Scraping and data-prep scripts (R) in `db/seed/`
 
 ## Development
 
@@ -27,8 +27,26 @@ recipe catalog and personalized with my own ratings and cooking history.
 cd web
 npm install
 npm run dev        # http://localhost:3000
-npm run seed       # apply schema + load seed data (needs DATABASE_URL)
+npm run seed       # apply schema + load seed data into an empty database only
+npm run db:pull    # pull production data locally
 ```
 
-See [PLAN.md](PLAN.md) for the design and [AGENTS.md](AGENTS.md) for notes
+See [AGENTS.md](AGENTS.md) for notes
 on the scraped corpus and site structure.
+
+## Recipe edits and preview data
+
+Git owns the catalog. Commit edits as `db/recipe-edits/<slug>.json`;
+see `db/recipe-edits/README.md` for the file format. Run these commands
+from `web/`:
+
+| Command | Purpose |
+| --- | --- |
+| `npm run sync-recipes -- --dry-run` | Preview catalog changes without writing them |
+| `npm run sync-recipes` | Apply the merged catalog locally |
+| `npm run sync-recipes:prod` | Publish the reviewed catalog to production after any required migrations |
+| `npm run db:pull` | Back up production and replace all local user data, keeping local recipe edits |
+| `npm run db:backup` | Save a production snapshot without changing local data |
+
+Production owns meal plans, grocery items, ratings, notes, and settings.
+Local data is disposable; `db:pull` does not prompt.

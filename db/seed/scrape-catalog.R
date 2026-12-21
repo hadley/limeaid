@@ -8,7 +8,7 @@
 # variant_meta gives, per recipe: variant id (2-servings US, matching the
 # corpus convention), recipe_id, name, is_pro, ruleset, rating,
 # rating_count, published_recipe_uuid, and image urls. The captured dump
-# lives at mealime-catalog.json (2,764 recipes; 793 Pro).
+# lives at db/seed/mealime-catalog.json (2,764 recipes; 793 Pro).
 #
 # Pass 1: website pages. The page URL needs the slug, which variant_meta
 # lacks, so derive it from the name (stopword-dropping rules below reproduce
@@ -33,7 +33,7 @@ library(jsonlite)
 
 dir.create("recipes-full", showWarnings = FALSE)
 
-catalog <- fromJSON("mealime-catalog.json")$variant_meta
+catalog <- fromJSON("db/seed/mealime-catalog.json")$variant_meta
 
 # Slugs already in the corpus
 corpus_rids <- map_int(

@@ -1,8 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
 
-// Shared-password gate. If APP_PASSWORD is unset, auth is disabled.
+// Shared-password gate for the deployed app only. Local runs (dev or
+// `next start`) skip auth entirely; on Vercel, APP_PASSWORD must be set.
 export function proxy(req: NextRequest) {
-  const password = process.env.APP_PASSWORD;
+  const password = process.env.VERCEL ? process.env.APP_PASSWORD : undefined;
   if (!password) return NextResponse.next();
 
   const { pathname } = req.nextUrl;

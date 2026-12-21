@@ -1,0 +1,83 @@
+{
+  "slug": "30-minute-chicken-dinner",
+  "name": "30 Minute Chicken Dinner",
+  "source": "Easy Everyday Recipes, p. 41",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 40,
+  "ingredients": [
+    { "name": "boneless skinless chicken thighs", "quantity": 3, "unit": "each", "display": "3 boneless skinless chicken thighs (about ⅔ lb)" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 large cloves garlic" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "dried oregano", "quantity": null, "unit": null, "display": "dried oregano" },
+    { "name": "dried thyme", "quantity": null, "unit": null, "display": "dried thyme" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "chili powder", "quantity": null, "unit": null, "display": "chilli powder" },
+    { "name": "white wine", "quantity": 0.5, "unit": "cup", "display": "½ cup white wine (or ¼ cup orange juice plus ¼ cup water)" },
+    { "name": "yellow potatoes", "quantity": 4, "unit": "each", "display": "4 small potatoes (about 1 lb)" },
+    { "name": "carrots", "quantity": 2, "unit": "each", "display": "2 large carrots" },
+    { "name": "celery", "quantity": 1, "unit": "stalk", "display": "1 celery stalk" },
+    { "name": "green beans", "quantity": 8, "unit": "oz", "display": "8 oz green beans (or zucchini or broccoli)" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 bunch parsley" },
+    { "name": "all-purpose flour", "quantity": null, "unit": null, "display": "flour" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "olive oil" }
+  ],
+  "instructions": [
+    {
+      "text": "Pat the chicken dry with paper towels.",
+      "amounts": ["3 boneless skinless chicken thighs"]
+    },
+    {
+      "text": "Finely chop the garlic. Place in a small bowl with the cumin, oregano, thyme, salt and chilli powder.",
+      "amounts": ["2 large cloves garlic", "1 tsp ground cumin", "2 tsp dried oregano", "1½ tsp dried thyme", "½ tsp salt", "¼ tsp chilli powder"]
+    },
+    {
+      "text": "In a jug, combine the wine and water.",
+      "amounts": ["½ cup white wine", "½ cup water"]
+    },
+    {
+      "text": "Scrub and halve the potatoes. Cut the carrots into ½ inch chunks. Place together in a bowl.",
+      "amounts": ["4 small potatoes", "2 large carrots"]
+    },
+    {
+      "text": "Slice the celery. Trim the green beans and cut into 1 inch lengths. Place together in a bowl.",
+      "amounts": ["1 celery stalk", "2–3 cups chopped green beans"]
+    },
+    {
+      "text": "Chop the parsley.",
+      "amounts": ["¼ cup chopped parsley"]
+    },
+    {
+      "text": "Spread flour on a plate and turn the chicken in it to coat.",
+      "amounts": ["flour to coat"]
+    },
+    {
+      "text": "Heat oil in a large lidded frying pan over medium-high heat. Brown the chicken on both sides; 3–4 minutes per side.",
+      "amounts": ["2 tsp olive oil"]
+    },
+    {
+      "text": "Lower the heat to medium. Add the garlic and spice mixture and stir for 30 seconds.",
+      "amounts": null
+    },
+    {
+      "text": "Add the wine mixture and turn the chicken so all sides are seasoned.",
+      "amounts": null
+    },
+    {
+      "text": "Add the potatoes and carrots. Cover and simmer; 10 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Add the celery and beans and turn everything, adding more water if the sauce has thickened too much. Cover and cook until the vegetables are tender and the chicken is cooked through; about 10 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "If necessary, thin the sauce with water or thicken it by cooking uncovered for a few minutes. Taste and adjust the seasoning.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide between shallow bowls and sprinkle generously with the parsley.",
+      "amounts": null
+    }
+  ]
+}

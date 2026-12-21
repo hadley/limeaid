@@ -8,7 +8,7 @@ import { rate, toggleCooked } from "./actions";
 
 type Change =
   | { kind: "cooked"; entryId: number; cooked: boolean }
-  | { kind: "rating"; recipeId: string; rating: Rating };
+  | { kind: "rating"; entryId: number; rating: Rating };
 
 const applyChange = (entries: CookEntry[], c: Change) =>
   entries.map((e) =>
@@ -16,7 +16,7 @@ const applyChange = (entries: CookEntry[], c: Change) =>
       ? e.entryId === c.entryId
         ? { ...e, cooked: c.cooked }
         : e
-      : e.id === c.recipeId
+      : e.entryId === c.entryId
         ? { ...e, user_rating: c.rating }
         : e,
   );
@@ -49,10 +49,10 @@ export function CookList({
       await toggleCooked(week, entryId, cooked);
     });
 
-  const setRating = (recipeId: string, rating: Rating) =>
+  const setRating = (entryId: number, rating: Rating) =>
     startTransition(async () => {
-      update({ kind: "rating", recipeId, rating });
-      await rate(week, Number(recipeId), rating);
+      update({ kind: "rating", entryId, rating });
+      await rate(week, entryId, rating);
     });
 
   return (
@@ -67,7 +67,7 @@ export function CookList({
             <CookBadges
               entry={e}
               onCooked={(cooked) => setCooked(e.entryId, cooked)}
-              onRate={(rating) => setRating(e.id, rating)}
+              onRate={(rating) => setRating(e.entryId, rating)}
             />
           }
         />

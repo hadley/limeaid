@@ -1,0 +1,90 @@
+{
+  "slug": "beef-kofta",
+  "name": "Beef kofta with tabbouleh and grilled pita",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": ["beef"],
+  "total_time_minutes": 40,
+  "ingredients": [
+    { "name": "lean ground beef", "quantity": 0.75, "unit": "lb", "display": "¾ lb lean ground beef" },
+    { "name": "whole grain pitas", "quantity": 2, "unit": "each", "display": "2 whole grain pitas" },
+    { "name": "bulgur", "quantity": 0.25, "unit": "cup", "display": "¼ cup fine bulgur" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 large bunch Italian parsley" },
+    { "name": "fresh mint", "quantity": 1, "unit": "bunch", "display": "1 bunch fresh mint" },
+    { "name": "tomato", "quantity": 1, "unit": "each", "display": "1 large tomato" },
+    { "name": "english cucumber", "quantity": 1, "unit": "each", "display": "1 English cucumber" },
+    { "name": "red onion", "quantity": 1, "unit": "each", "display": "1 small red onion" },
+    { "name": "garlic", "quantity": 1, "unit": "clove", "display": "1 clove garlic" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra virgin olive oil" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "ground coriander", "quantity": null, "unit": null, "display": "ground coriander" },
+    { "name": "paprika", "quantity": null, "unit": null, "display": "paprika" },
+    { "name": "ground cinnamon", "quantity": null, "unit": null, "display": "ground cinnamon" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" }
+  ],
+  "instructions": [
+    {
+      "text": "Light a chimney of charcoal outdoors on the grill’s charcoal grate. Let the coals heat until the top ones start to turn gray; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Put the bulgur in a heatproof bowl and pour boiling water over it. Cover and let it stand until tender; 15–20 minutes.",
+      "amounts": ["¼ cup fine bulgur", "⅓ cup boiling water"]
+    },
+    {
+      "text": "While the bulgur soaks, finely chop the parsley and mint. Put the herbs in a salad bowl, reserving the smaller portion of parsley in a separate bowl for the kofta.",
+      "amounts": ["1 cup finely chopped Italian parsley for tabbouleh", "2 Tbsp finely chopped Italian parsley for kofta", "¼ cup finely chopped fresh mint"]
+    },
+    {
+      "text": "Seed and finely dice the tomato and finely dice the cucumber. Mince the onion for the tabbouleh. Add them all to the salad bowl.",
+      "amounts": ["1 large tomato", "½ English cucumber", "2 Tbsp minced red onion"]
+    },
+    {
+      "text": "Grate the onion for the kofta and squeeze it dry in a paper towel. Mince the garlic and add both to the reserved parsley.",
+      "amounts": ["¼ small red onion", "1 clove garlic"]
+    },
+    {
+      "text": "Add the lemon juice, olive oil and salt to the salad bowl. Toss and set aside while the bulgur finishes soaking.",
+      "amounts": ["2 Tbsp lemon juice", "1½ Tbsp extra virgin olive oil", "¼ tsp salt"]
+    },
+    {
+      "text": "Add the beef, cumin, coriander, paprika, cinnamon, pepper and salt to the kofta bowl. Mix gently just until the seasonings are evenly distributed.",
+      "amounts": ["¾ lb lean ground beef", "1 tsp ground cumin", "½ tsp ground coriander", "½ tsp paprika", "⅛ tsp ground cinnamon", "¼ tsp black pepper", "½ tsp salt"]
+    },
+    {
+      "text": "Divide the beef mixture into four portions and shape into short, flattened logs about 1 inch thick. Rub them lightly with oil and refrigerate on a raw-meat plate. Wash your hands and set the bowl aside for washing.",
+      "amounts": ["2 tsp neutral vegetable oil"]
+    },
+    {
+      "text": "When the coals are ready, bank them on one side for direct heat, leaving the other side empty for indirect heat. Set the cooking grate in place, open the vents and preheat with the lid closed for 5 minutes. Scrape the grate clean.",
+      "amounts": null
+    },
+    {
+      "text": "While the grate heats, drain any excess water from the bulgur and fluff it with a fork. Spread it on a plate to cool briefly.",
+      "amounts": null
+    },
+    {
+      "text": "Toss the bulgur with the herbs and vegetables. Refrigerate the tabbouleh until serving.",
+      "amounts": null
+    },
+    {
+      "text": "Warm the pitas over direct heat with the lid open until pliable and lightly marked; 20–30 seconds per side. Wrap them in a clean towel.",
+      "amounts": ["2 whole grain pitas"]
+    },
+    {
+      "text": "Grill the kofta directly over the coals with the lid open until well browned; 3–4 minutes per side. If needed, move them to indirect heat and close the lid for another 1–3 minutes. Check each kofta from the side with an instant-read thermometer and cook until the centers reach 160°F.",
+      "amounts": null
+    },
+    {
+      "text": "Use clean tongs to transfer the kofta to a clean plate. Let them rest for a couple of minutes.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, set the kofta on plates with a generous scoop of tabbouleh and the warm pitas alongside.",
+      "amounts": null
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # Limeaid
 
 A personal dinner planner and grocery-list builder — a Mealime replacement,
-seeded with the full scraped Mealime recipe catalog. See ../PLAN.md.
+seeded with the full scraped Mealime recipe catalog.
 
 ## Getting started
 

@@ -1,0 +1,75 @@
+{
+  "slug": "bo-ssam",
+  "name": "Bo Ssam (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Bo Ssam, Kay Chun. https://cooking.nytimes.com/recipes/1023034-pressure-cooker-bo-ssam",
+  "servings": 2,
+  "proteins": ["pork"],
+  "total_time_minutes": 80,
+  "ingredients": [
+    { "name": "doenjang", "quantity": 1, "unit": "tub (14 oz)", "display": "3 Tbsp doenjang (Korean fermented soybean paste)" },
+    { "name": "garlic", "quantity": 1, "unit": "head", "display": "½ head garlic, plus 1 clove" },
+    { "name": "ginger root", "quantity": 1, "unit": "inch", "display": "1 inch ginger" },
+    { "name": "green onions (scallions)", "quantity": 3, "unit": "each", "display": "3 spring onions" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black peppercorns" },
+    { "name": "pork belly", "quantity": 1.25, "unit": "lb", "display": "1¼ lb pork belly, in one piece" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "kosher salt" },
+    { "name": "napa cabbage", "quantity": 0.5, "unit": "lb", "display": "½ lb inner napa cabbage leaves" },
+    { "name": "daikon", "quantity": 0.25, "unit": "lb", "display": "4 oz daikon radish" },
+    { "name": "gochugaru", "quantity": 1, "unit": "bag", "display": "1 bag gochugaru (Korean red pepper flakes)" },
+    { "name": "rice vinegar", "quantity": null, "unit": null, "display": "unseasoned rice vinegar" },
+    { "name": "sugar", "quantity": null, "unit": null, "display": "sugar" },
+    { "name": "gochujang", "quantity": 1, "unit": "tub", "display": "1½ tsp gochujang" },
+    { "name": "toasted sesame oil", "quantity": null, "unit": null, "display": "toasted sesame oil" },
+    { "name": "kimchi", "quantity": 1, "unit": "jar (16 oz)", "display": "kimchi, for serving (optional)" }
+  ],
+  "instructions": [
+    {
+      "text": "Halve the garlic head crosswise. Peel and slice the ginger. Cut 3 spring onions in half crosswise.",
+      "amounts": ["½ head garlic", "1 inch ginger", "3 spring onions"]
+    },
+    {
+      "text": "In the Instant Pot, whisk together the water and doenjang until well blended. Add the garlic, ginger, spring onions and peppercorns.",
+      "amounts": ["2 cups water", "1 Tbsp doenjang", "½ head garlic", "1 inch ginger", "3 spring onions", "½ tsp black peppercorns"]
+    },
+    {
+      "text": "Season the pork belly with salt and add it to the pot in an even layer, pressing to submerge it in the liquid. Cut it into 2 or 3 pieces if needed to fit.",
+      "amounts": ["1¼ lb pork belly", "1 tsp kosher salt"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 30 minutes. The pot takes about 12 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, dissolve the salt in the water in a medium bowl. Add the cabbage leaves and toss to coat. Let stand, turning occasionally, until softened and lightly salted; about 30 minutes.",
+      "amounts": ["2 Tbsp kosher salt", "2 cups water", "½ lb inner napa cabbage leaves"]
+    },
+    {
+      "text": "Peel the daikon and cut it into thin matchsticks. Mince the remaining garlic clove.",
+      "amounts": ["4 oz daikon radish", "1 clove garlic"]
+    },
+    {
+      "text": "In a small bowl, combine the daikon, gochugaru, vinegar, salt, ½ tsp of the minced garlic and sugar to make the spicy radish salad.",
+      "amounts": ["1½ tsp gochugaru", "1½ tsp unseasoned rice vinegar", "¼ tsp kosher salt", "¼ tsp minced garlic", "¼ tsp sugar"]
+    },
+    {
+      "text": "In another small bowl, mix the remaining doenjang, gochujang and sesame oil to make the ssamjang.",
+      "amounts": ["2 Tbsp doenjang", "1½ tsp gochujang", "½ tsp toasted sesame oil"]
+    },
+    {
+      "text": "Drain the cabbage and squeeze out the excess water. Arrange it on a serving platter.",
+      "amounts": null
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 15 minutes, then quick release the remaining pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the pork belly to a cutting board and slice crosswise into ¼ inch pieces. Arrange on the platter with the cabbage.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, place a piece of pork on a cabbage leaf, top with a dab of ssamjang, some radish salad and kimchi, if using. Wrap and eat.",
+      "amounts": ["kimchi (optional)"]
+    }
+  ]
+}

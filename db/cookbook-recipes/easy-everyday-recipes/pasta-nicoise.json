@@ -1,0 +1,82 @@
+{
+  "slug": "pasta-nicoise",
+  "name": "Pasta Niçoise",
+  "source": "Easy Everyday Recipes",
+  "servings": 4,
+  "proteins": ["seafood"],
+  "total_time_minutes": 25,
+  "ingredients": [
+    { "name": "macaroni (elbow) pasta", "quantity": 8, "unit": "oz", "display": "8 oz elbow macaroni" },
+    { "name": "eggs", "quantity": 2, "unit": "each", "display": "2 eggs" },
+    { "name": "green beans", "quantity": 6, "unit": "oz", "display": "6 oz green beans" },
+    { "name": "tomatoes", "quantity": 3, "unit": "each", "display": "3 ripe tomatoes" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 bunch parsley" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "mayonnaise", "quantity": null, "unit": null, "display": "reduced fat mayonnaise" },
+    { "name": "plain greek yogurt", "quantity": 0.25, "unit": "cup", "display": "¼ cup plain unsweetened yoghurt" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "olive oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "pitted kalamata olives", "quantity": 16, "unit": "each", "display": "12–16 black olives" },
+    { "name": "capers", "quantity": null, "unit": null, "display": "capers" },
+    { "name": "chunk light tuna in water", "quantity": 1, "unit": "can (7 oz)", "display": "1 can (7 oz) chunk light tuna in water" }
+  ],
+  "instructions": [
+    {
+      "text": "Place the pasta and eggs in a large pot of cold salted water. Bring to a boil over high heat, then cook, stirring occasionally, until the pasta is al dente; about 2 minutes less than the packet time, counting from when the water boils.",
+      "amounts": ["8 oz elbow macaroni", "2 eggs"]
+    },
+    {
+      "text": "Meanwhile, top and tail the green beans.",
+      "amounts": ["6 oz green beans"]
+    },
+    {
+      "text": "Bring a small pot of water to a boil. Cook the beans until just tender but still bright green; 3–4 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Drain the beans and cut into 1½–2 inch lengths.",
+      "amounts": null
+    },
+    {
+      "text": "Cube the tomatoes.",
+      "amounts": ["3 ripe tomatoes"]
+    },
+    {
+      "text": "Chop the parsley.",
+      "amounts": ["¼ cup chopped parsley"]
+    },
+    {
+      "text": "Juice the lemon.",
+      "amounts": ["2 Tbsp lemon juice"]
+    },
+    {
+      "text": "In a large shallow bowl, stir together the mayonnaise, yoghurt, lemon juice, olive oil, salt and pepper.",
+      "amounts": ["¼ cup reduced fat mayonnaise", "¼ cup plain yoghurt", "1 Tbsp olive oil", "½ tsp salt", "black pepper to taste"]
+    },
+    {
+      "text": "Add the tomatoes, beans, olives and capers and toss gently.",
+      "amounts": ["12–16 black olives", "1–2 Tbsp capers"]
+    },
+    {
+      "text": "Drain the tuna and flake it, without mashing. Add to the bowl.",
+      "amounts": ["1 can (7 oz) tuna"]
+    },
+    {
+      "text": "Drain the pasta. Transfer the eggs to a bowl of cold water.",
+      "amounts": null
+    },
+    {
+      "text": "Add the pasta and parsley to the tuna mixture and stir gently to combine.",
+      "amounts": null
+    },
+    {
+      "text": "Peel the eggs and cut into quarters.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide between bowls and garnish with the eggs. Serve warm or at room temperature.",
+      "amounts": null
+    }
+  ]
+}

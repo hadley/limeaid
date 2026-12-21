@@ -1,0 +1,84 @@
+{
+  "slug": "penne-with-bacon-and-mushroom-sauce",
+  "name": "Penne with Bacon & Mushroom Sauce",
+  "source": "Easy Everyday Recipes",
+  "servings": 3,
+  "proteins": ["pork"],
+  "total_time_minutes": 30,
+  "ingredients": [
+    { "name": "penne pasta", "quantity": 8, "unit": "oz", "display": "8 oz penne" },
+    { "name": "bacon", "quantity": 6, "unit": "oz", "display": "6 oz bacon" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 medium onion" },
+    { "name": "white mushrooms", "quantity": 6, "unit": "oz", "display": "6 oz button mushrooms" },
+    { "name": "dried sage", "quantity": null, "unit": null, "display": "dried sage" },
+    { "name": "dried thyme", "quantity": null, "unit": null, "display": "dried thyme" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "chicken or vegetable broth", "quantity": 0.25, "unit": "cup", "display": "¼ cup vegetable stock or white wine" },
+    { "name": "light evaporated milk", "quantity": 0.5, "unit": "cup", "display": "½ cup light evaporated milk" },
+    { "name": "italian (flat-leaf) parsley", "quantity": 1, "unit": "bunch", "display": "1 bunch parsley" },
+    { "name": "parmesan cheese", "quantity": 1, "unit": "oz", "display": "1 oz parmesan cheese" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "olive oil" }
+  ],
+  "instructions": [
+    {
+      "text": "Cut the bacon crossways into ½ inch strips.",
+      "amounts": ["6 oz bacon"]
+    },
+    {
+      "text": "Dice the onion.",
+      "amounts": ["1 medium onion"]
+    },
+    {
+      "text": "Slice the mushrooms.",
+      "amounts": ["6 oz button mushrooms"]
+    },
+    {
+      "text": "In a small bowl, combine the sage, thyme, pepper and stock.",
+      "amounts": ["½ tsp dried sage", "½ tsp dried thyme", "black pepper to taste", "¼ cup vegetable stock or white wine"]
+    },
+    {
+      "text": "Chop the parsley and grate the parmesan.",
+      "amounts": ["chopped parsley", "1 oz parmesan cheese"]
+    },
+    {
+      "text": "Place the pasta in a large pot of cold salted water. Bring to a boil over high heat, then cook, stirring occasionally, until al dente; about 2 minutes less than the packet time, counting from when the water boils.",
+      "amounts": ["8 oz penne"]
+    },
+    {
+      "text": "Meanwhile, heat the oil in a large pan over medium-high heat. Cook the bacon until browned and turning crispy; 5–6 minutes.",
+      "amounts": ["1 Tbsp olive oil"]
+    },
+    {
+      "text": "Transfer the bacon to paper towels. Pour off the excess fat, leaving about 2 Tbsp in the pan.",
+      "amounts": null
+    },
+    {
+      "text": "Add the onion and cook until soft and clear; 4–5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Add the mushrooms and cook, stirring frequently, until soft; 3–4 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Add the stock mixture and simmer over medium heat for 2 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Add the evaporated milk. Increase the heat and boil vigorously, stirring frequently, until the sauce reduces and thickens a little; about 2 minutes.",
+      "amounts": ["½ cup light evaporated milk"]
+    },
+    {
+      "text": "Drain the pasta and return to the pot. Add the sauce and bacon and stir to mix thoroughly.",
+      "amounts": null
+    },
+    {
+      "text": "Leave to stand for 1–2 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide between bowls and top with the parsley and parmesan.",
+      "amounts": null
+    }
+  ]
+}

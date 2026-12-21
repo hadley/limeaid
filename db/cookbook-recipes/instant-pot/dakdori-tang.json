@@ -1,0 +1,71 @@
+{
+  "slug": "dakdori-tang",
+  "name": "Dakdori Tang (Instant Pot)",
+  "source": "NYT Cooking: Instant Pot Dakdori Tang, Sarah DiGregorio. https://cooking.nytimes.com/recipes/1022863-instant-pot-dakdori-tang",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "yukon gold potatoes", "quantity": 1, "unit": "each", "display": "1 medium Yukon Gold potato (about 6 oz)" },
+    { "name": "carrots", "quantity": 1, "unit": "each", "display": "1 large carrot" },
+    { "name": "garlic", "quantity": 3, "unit": "clove", "display": "3 cloves garlic" },
+    { "name": "yellow onion", "quantity": 1, "unit": "each", "display": "1 small yellow onion" },
+    { "name": "jalapeño peppers", "quantity": 1, "unit": "each", "display": "1 jalapeño" },
+    { "name": "gochujang", "quantity": 1, "unit": "jar", "display": "1 jar gochujang" },
+    { "name": "soy sauce", "quantity": null, "unit": null, "display": "soy sauce" },
+    { "name": "gochugaru", "quantity": 1, "unit": "bag", "display": "1 bag gochugaru (Korean red pepper flakes)" },
+    { "name": "ginger root", "quantity": 1, "unit": "inch", "display": "1 inch ginger" },
+    { "name": "sugar", "quantity": null, "unit": null, "display": "sugar" },
+    { "name": "toasted sesame oil", "quantity": null, "unit": null, "display": "toasted sesame oil" },
+    { "name": "bone-in skin-on chicken thighs", "quantity": 1.25, "unit": "lb", "display": "1¼ lb chicken thighs or drumsticks, bone-in skin-on" },
+    { "name": "jasmine rice", "quantity": 0.75, "unit": "cup", "display": "¾ cup jasmine rice" },
+    { "name": "green onions (scallions)", "quantity": 2, "unit": "each", "display": "2 scallions" },
+    { "name": "sesame seeds", "quantity": null, "unit": null, "display": "sesame seeds" }
+  ],
+  "instructions": [
+    {
+      "text": "Scrub the potatoes and cut them into 1½ inch chunks. Peel the carrot and cut it into 1½ inch chunks.",
+      "amounts": ["6 oz Yukon Gold potatoes", "1 large carrot"]
+    },
+    {
+      "text": "Smash and roughly chop the garlic. Roughly chop the onion. Stem and thickly slice the jalapeño. Mince the ginger.",
+      "amounts": ["3 cloves garlic", "½ yellow onion", "½ jalapeño", "2 tsp minced ginger"]
+    },
+    {
+      "text": "In the Instant Pot, combine the potatoes, carrot, garlic, onion, jalapeño, gochujang, soy sauce, gochugaru, ginger, sugar, sesame oil and water. Mix well, scraping the bottom of the pot.",
+      "amounts": ["3 Tbsp gochujang", "1½ Tbsp soy sauce", "1 Tbsp gochugaru", "1 tsp sugar", "½ tsp toasted sesame oil", "¾ cup water"]
+    },
+    {
+      "text": "Add the chicken and stir to coat it in the sauce.",
+      "amounts": ["1¼ lb chicken thighs or drumsticks"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 8 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, place the rice and water in a small pot with a tight-fitting lid. Bring to a boil, then cover, reduce the heat to low and cook until the water is absorbed; about 15 minutes. Remove from the heat and keep covered.",
+      "amounts": ["¾ cup jasmine rice", "¾ cup water"]
+    },
+    {
+      "text": "Slice the scallions.",
+      "amounts": ["2 scallions"]
+    },
+    {
+      "text": "When the cooking time ends, quick release the pressure.",
+      "amounts": null
+    },
+    {
+      "text": "Transfer the chicken to bowls with tongs. Select Sauté and let the stew bubble until slightly thickened; about 5 minutes. Taste and add a little more sugar if needed.",
+      "amounts": ["sugar, to taste"]
+    },
+    {
+      "text": "Fluff the rice with a fork.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide the rice between bowls, ladle the stew over the chicken and top with scallions and sesame seeds.",
+      "amounts": ["2 scallions", "1 tsp sesame seeds"]
+    }
+  ]
+}

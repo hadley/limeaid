@@ -1,0 +1,81 @@
+{
+  "slug": "grilled-paneer-tikka-with-naan-and-chickpea-salad",
+  "name": "Grilled paneer tikka with naan and chickpea salad",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "paneer", "quantity": 8, "unit": "oz", "display": "8 oz paneer" },
+    { "name": "plain greek yogurt", "quantity": 0.333, "unit": "cup", "display": "⅓ cup plain Greek yogurt" },
+    { "name": "red bell pepper", "quantity": 1, "unit": "each", "display": "1 red bell pepper" },
+    { "name": "flatbreads or naan", "quantity": 2, "unit": "each", "display": "2 flatbreads or naan (use naan)" },
+    { "name": "garbanzo beans (chickpeas)", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) chickpeas" },
+    { "name": "english cucumber", "quantity": 1, "unit": "each", "display": "1 English cucumber" },
+    { "name": "grape tomatoes", "quantity": 0.5, "unit": "pint", "display": "½ pint grape tomatoes" },
+    { "name": "cilantro", "quantity": 1, "unit": "bunch", "display": "1 bunch cilantro" },
+    { "name": "lemon", "quantity": 1, "unit": "each", "display": "1 lemon" },
+    { "name": "ginger root", "quantity": 1, "unit": "inch", "display": "1 inch ginger root" },
+    { "name": "garlic", "quantity": null, "unit": null, "display": "garlic" },
+    { "name": "garam masala", "quantity": null, "unit": null, "display": "garam masala" },
+    { "name": "paprika", "quantity": null, "unit": null, "display": "paprika" },
+    { "name": "ground turmeric", "quantity": null, "unit": null, "display": "ground turmeric" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "neutral vegetable oil" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra virgin olive oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" }
+  ],
+  "instructions": [
+    {
+      "text": "Light a chimney about two-thirds full of charcoal outdoors on the grill’s charcoal grate. Let the top coals start to ash over; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Set out flat metal skewers. Cut the paneer and bell pepper into roughly 1¼-inch pieces and put them in a bowl.",
+      "amounts": ["8 oz paneer", "1 red bell pepper"]
+    },
+    {
+      "text": "Juice the lemon. Grate the ginger and garlic, then stir them together with half the lemon juice, the yogurt, garam masala, paprika, turmeric, neutral oil and salt. Save the rest of the lemon juice for the salad.",
+      "amounts": ["1 lemon", "1 inch ginger root", "1 clove garlic", "⅓ cup plain Greek yogurt", "1 tsp garam masala", "½ tsp paprika", "¼ tsp ground turmeric", "2 tsp neutral vegetable oil", "¼ tsp salt"]
+    },
+    {
+      "text": "Fold the marinade through the paneer and pepper and let them sit while you make the salad; about 10 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Drain and rinse the chickpeas. Dice half the cucumber, halve the tomatoes and chop the cilantro. Put them in a bowl together.",
+      "amounts": ["1 can (15 oz) chickpeas", "½ English cucumber", "½ pint grape tomatoes", "¼ cup cilantro leaves"]
+    },
+    {
+      "text": "Toss the salad with the reserved lemon juice, olive oil and salt.",
+      "amounts": ["1 Tbsp extra virgin olive oil", "¼ tsp salt"]
+    },
+    {
+      "text": "Thread the paneer and pepper onto the skewers, alternating the pieces. Shake off any heavy clumps of yogurt so they don’t burn.",
+      "amounts": null
+    },
+    {
+      "text": "Bank the hot coals on one side, leaving the other side empty for indirect heat. Put the cooking grate in place, cover with the vents open and preheat to 400–450°F on the grill thermometer; about 5 minutes. Scrape the grate clean.",
+      "amounts": null
+    },
+    {
+      "text": "Wipe the hot grate lightly with a folded paper towel dipped in oil, using long tongs.",
+      "amounts": ["1 tsp neutral vegetable oil"]
+    },
+    {
+      "text": "Set the skewers over direct heat. Grill, turning every couple of minutes, until the paneer has golden spots and the pepper is crisp-tender; 6–9 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Move the skewers to indirect heat if the paneer darkens early, then cover until the pepper has softened; another 2–4 minutes as needed.",
+      "amounts": null
+    },
+    {
+      "text": "Warm the naan over indirect heat, turning once, until soft and warm; 1–2 minutes.",
+      "amounts": ["2 naan flatbreads"]
+    },
+    {
+      "text": "To serve, slide the paneer and peppers off the skewers and serve with the warm naan and chickpea salad.",
+      "amounts": null
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "garlicky-beans-with-broccoli-rabe",
+  "name": "Garlicky Beans with Broccoli Rabe (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Garlicky Beans With Broccoli Rabe, Melissa Clark. https://cooking.nytimes.com/recipes/1018860-pressure-cooker-garlicky-beans-with-broccoli-rabe",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 70,
+  "ingredients": [
+    { "name": "cannellini (white kidney) beans", "quantity": 4, "unit": "oz", "display": "4 oz dried cannellini beans" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 cloves garlic" },
+    { "name": "fresh rosemary", "quantity": 1, "unit": "sprig", "display": "1 sprig fresh rosemary" },
+    { "name": "bay leaves", "quantity": null, "unit": null, "display": "bay leaf" },
+    { "name": "carrots", "quantity": 1, "unit": "each", "display": "1 small carrot" },
+    { "name": "red onion", "quantity": 1, "unit": "each", "display": "1 small red onion" },
+    { "name": "broccoli rabe", "quantity": 0.25, "unit": "lb", "display": "¼ lb broccoli rabe" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "extra-virgin olive oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "crushed red pepper", "quantity": null, "unit": null, "display": "crushed red pepper" }
+  ],
+  "instructions": [
+    {
+      "text": "Rinse the beans; there is no need to soak. Smash 1 clove of garlic and thinly slice the other.",
+      "amounts": ["4 oz dried cannellini beans", "2 cloves garlic"]
+    },
+    {
+      "text": "Tie the rosemary, bay leaf and carrot together with kitchen twine.",
+      "amounts": ["1 sprig fresh rosemary", "1 bay leaf", "1 small carrot"]
+    },
+    {
+      "text": "Place the beans, smashed garlic, oil, salt and water in the Instant Pot. Drop in the herb bundle.",
+      "amounts": ["1 clove smashed garlic", "½ Tbsp olive oil", "½ tsp salt", "1¾ cups water"]
+    },
+    {
+      "text": "Lock the lid, set the valve to Sealing and cook on High Pressure for 25 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "While the beans cook, halve and thinly slice the onion. Trim the woody ends from the broccoli rabe and cut the rabe into 2-inch pieces.",
+      "amounts": ["½ small red onion", "¼ lb broccoli rabe"]
+    },
+    {
+      "text": "Heat the oil in a large skillet over medium-low heat. Add the sliced garlic and a pinch of salt and cook until just starting to turn golden; 2–3 minutes.",
+      "amounts": ["2 Tbsp olive oil", "pinch salt"]
+    },
+    {
+      "text": "Transfer the garlic oil to a small bowl and set aside for garnish.",
+      "amounts": null
+    },
+    {
+      "text": "Return the skillet to medium-high heat and add the oil. Add the onion and cook until golden; about 5 minutes.",
+      "amounts": ["1½ tsp olive oil"]
+    },
+    {
+      "text": "Raise the heat to high and add the broccoli rabe, salt and crushed red pepper, tossing to coat in the oil. Add the water and cook until it has been absorbed and the rabe is softened and browned; about 10 minutes. Drizzle in more oil if it sticks.",
+      "amounts": ["⅛ tsp salt", "pinch crushed red pepper", "2 Tbsp water"]
+    },
+    {
+      "text": "When the beans finish cooking, let the pressure release naturally; about 15 minutes. If the beans are not tender, cook on High Pressure for another 5 minutes, then quick-release.",
+      "amounts": null
+    },
+    {
+      "text": "Remove the herb bundle and drain the beans, saving the liquid to use like stock if you like.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, place the beans in a shallow bowl, drizzle with the garlic oil and top with the broccoli rabe.",
+      "amounts": null
+    }
+  ]
+}

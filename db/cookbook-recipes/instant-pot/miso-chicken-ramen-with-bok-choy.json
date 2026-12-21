@@ -1,0 +1,70 @@
+{
+  "slug": "miso-chicken-ramen-with-bok-choy",
+  "name": "Miso Chicken Ramen With Bok Choy (Instant Pot)",
+  "source": "NYT Cooking: Pressure Cooker Miso Chicken Ramen With Bok Choy, Sarah DiGregorio. https://cooking.nytimes.com/recipes/1020134-pressure-cooker-miso-chicken-ramen-with-bok-choy",
+  "servings": 2,
+  "proteins": ["chicken"],
+  "total_time_minutes": 70,
+  "ingredients": [
+    { "name": "boneless skinless chicken thighs", "quantity": 1, "unit": "lb", "display": "1 lb chicken thighs, boneless skinless" },
+    { "name": "white miso", "quantity": 0.25, "unit": "cup", "display": "¼ cup sweet white miso" },
+    { "name": "green onions (scallions)", "quantity": 3, "unit": "each", "display": "3 scallions" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 cloves garlic" },
+    { "name": "chicken or vegetable broth", "quantity": 3, "unit": "cup", "display": "3 cups low-sodium chicken broth" },
+    { "name": "baby bok choy", "quantity": 0.5, "unit": "lb", "display": "½ lb baby bok choy" },
+    { "name": "soy sauce", "quantity": null, "unit": null, "display": "soy sauce" },
+    { "name": "mirin", "quantity": 1, "unit": "bottle", "display": "1 bottle mirin" },
+    { "name": "ramen noodles", "quantity": 6, "unit": "oz", "display": "6 oz fresh or dried ramen noodles" },
+    { "name": "sesame seeds", "quantity": null, "unit": null, "display": "sesame seeds" }
+  ],
+  "instructions": [
+    {
+      "text": "Halve 2 of the scallions crosswise. Thinly slice the remaining scallion and set it aside for serving.",
+      "amounts": ["3 scallions"]
+    },
+    {
+      "text": "Smash the garlic cloves with the flat of a knife.",
+      "amounts": ["2 cloves garlic"]
+    },
+    {
+      "text": "Core the bok choy and roughly chop it.",
+      "amounts": ["½ lb baby bok choy"]
+    },
+    {
+      "text": "In the Instant Pot, whisk the miso into the broth until mostly dissolved.",
+      "amounts": ["¼ cup white miso", "3 cups chicken broth"]
+    },
+    {
+      "text": "Add the chicken, halved scallions and garlic. Stir, scraping the bottom of the pot so no miso sticks.",
+      "amounts": ["1 lb chicken thighs"]
+    },
+    {
+      "text": "Lock the lid and set the valve to Seal. Pressure cook on High for 25 minutes. The pot takes about 10 minutes to come to pressure.",
+      "amounts": null
+    },
+    {
+      "text": "When the cooking time ends, let the pressure release naturally for 15 minutes, then quick release the remaining pressure.",
+      "amounts": null
+    },
+    {
+      "text": "While the pressure releases, cook the noodles in a large pot of boiling water according to the packet until tender. Drain.",
+      "amounts": ["6 oz ramen noodles"]
+    },
+    {
+      "text": "Remove the cooked scallions with tongs and discard them. Shred the chicken in the pot with two forks.",
+      "amounts": null
+    },
+    {
+      "text": "Select Sauté. Stir in the bok choy, soy sauce and mirin. Cook until the bok choy is wilted but still bright green; 3–5 minutes.",
+      "amounts": ["1 Tbsp soy sauce", "1 Tbsp mirin"]
+    },
+    {
+      "text": "Taste and add more soy sauce or miso if needed. If the soup is too salty, add a splash of water and mirin.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide the noodles between bowls and ladle the soup over them. Top with the sliced scallion and sesame seeds.",
+      "amounts": ["1 scallion", "1 tsp sesame seeds"]
+    }
+  ]
+}

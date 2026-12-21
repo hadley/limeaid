@@ -1,0 +1,56 @@
+{
+  "slug": "corn-fritters",
+  "name": "Corn Fritters",
+  "source": "Meals Without Meat",
+  "servings": 2,
+  "proteins": [],
+  "total_time_minutes": 20,
+  "ingredients": [
+    { "name": "whole-kernel corn", "quantity": 1, "unit": "can (15 oz)", "display": "1 can (15 oz) whole-kernel corn" },
+    { "name": "egg", "quantity": 1, "unit": "each", "display": "1 egg" },
+    { "name": "self-rising flour", "quantity": null, "unit": null, "display": "self-rising flour" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "canola oil" }
+  ],
+  "instructions": [
+    {
+      "text": "Drain the corn, reserving the liquid.",
+      "amounts": ["1 can (15 oz) whole-kernel corn"]
+    },
+    {
+      "text": "In a medium bowl, beat the egg with the corn liquid.",
+      "amounts": ["1 egg", "3 Tbsp liquid from corn"]
+    },
+    {
+      "text": "Add the corn and flour and stir with a fork just until the dry ingredients are dampened. Don't overmix. Add a little more corn liquid if the batter is too stiff.",
+      "amounts": ["1 cup self-rising flour"]
+    },
+    {
+      "text": "Line a plate with paper towels.",
+      "amounts": null
+    },
+    {
+      "text": "Heat oil about ½ inch deep in a large frying pan over medium-high heat to 375°F.",
+      "amounts": ["canola oil for frying"]
+    },
+    {
+      "text": "Drop teaspoonfuls of batter into the hot oil, in batches.",
+      "amounts": null
+    },
+    {
+      "text": "Cook until brown on the bottom, then turn with tongs; 1–2 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Cook until the second side is golden; 1–2 minutes. Transfer to the lined plate and keep warm.",
+      "amounts": null
+    },
+    {
+      "text": "Repeat with the remaining batter.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, pile the fritters onto plates. A large pile of little fritters is nicer than a small pile of large ones.",
+      "amounts": null
+    }
+  ]
+}

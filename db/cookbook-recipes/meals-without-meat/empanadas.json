@@ -1,0 +1,93 @@
+{
+  "slug": "empanadas",
+  "name": "Empanadas",
+  "source": "Meals Without Meat (Pies & Pastry), p. 68",
+  "servings": 6,
+  "proteins": [],
+  "total_time_minutes": 60,
+  "ingredients": [
+    { "name": "eggs", "quantity": 2, "unit": "each", "display": "2 eggs" },
+    { "name": "unsalted butter", "quantity": 5, "unit": "Tbsp", "display": "5 Tbsp butter" },
+    { "name": "all-purpose flour", "quantity": null, "unit": null, "display": "flour" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "plain greek yogurt", "quantity": 0.5, "unit": "cup", "display": "½ cup plain yoghurt" },
+    { "name": "cheddar cheese", "quantity": 8, "unit": "oz", "display": "8 oz cheddar cheese" },
+    { "name": "red bell pepper", "quantity": 1, "unit": "each", "display": "1 large red bell pepper" },
+    { "name": "pitted kalamata olives", "quantity": 12, "unit": "each", "display": "10–12 olives" },
+    { "name": "capers", "quantity": null, "unit": null, "display": "capers (optional)" },
+    { "name": "chili powder", "quantity": null, "unit": null, "display": "chilli powder" },
+    { "name": "ground cumin", "quantity": null, "unit": null, "display": "ground cumin" },
+    { "name": "dried oregano", "quantity": null, "unit": null, "display": "dried oregano" },
+    { "name": "neutral vegetable oil", "quantity": null, "unit": null, "display": "canola oil" }
+  ],
+  "instructions": [
+    {
+      "text": "Preheat the oven to 350°F. Line a baking sheet with baking paper.",
+      "amounts": null
+    },
+    {
+      "text": "Place the eggs in a small pot and cover with cold water. Bring to a boil, then simmer for 10 minutes.",
+      "amounts": ["2 eggs"]
+    },
+    {
+      "text": "Meanwhile, melt the butter.",
+      "amounts": ["5 Tbsp butter"]
+    },
+    {
+      "text": "In a large bowl, combine the flour and salt.",
+      "amounts": ["3 cups flour", "½ tsp salt"]
+    },
+    {
+      "text": "Add the melted butter, yoghurt and water, and mix to a firm dough. Add the water gradually; too much makes the pastry sticky.",
+      "amounts": ["½ cup plain yoghurt", "2–3 Tbsp water"]
+    },
+    {
+      "text": "Knead for a few minutes, then divide into six balls. Cover and leave to rest.",
+      "amounts": null
+    },
+    {
+      "text": "Drain the eggs and cover with cold water to cool.",
+      "amounts": null
+    },
+    {
+      "text": "Grate the cheese.",
+      "amounts": ["2 cups grated cheddar cheese"]
+    },
+    {
+      "text": "Dice the pepper and chop the olives.",
+      "amounts": ["1 large red bell pepper", "10–12 olives"]
+    },
+    {
+      "text": "Peel and chop the eggs.",
+      "amounts": null
+    },
+    {
+      "text": "In a medium bowl, combine the cheese, eggs, pepper, olives, capers, chilli powder, cumin and oregano.",
+      "amounts": ["1 Tbsp capers", "½ tsp chilli powder", "1 tsp ground cumin", "½ tsp dried oregano"]
+    },
+    {
+      "text": "Roll out a ball of pastry into a 6–8 inch circle.",
+      "amounts": null
+    },
+    {
+      "text": "Place about ½ cup of filling just to one side of the middle, then fold over so the edges meet in a D-shape.",
+      "amounts": null
+    },
+    {
+      "text": "Seal the edge with a little water, press with a fork, and place on the baking sheet. Repeat with the remaining pastry and filling.",
+      "amounts": null
+    },
+    {
+      "text": "Brush the empanadas generously with oil.",
+      "amounts": ["canola oil"]
+    },
+    {
+      "text": "Bake until golden brown, brushing with oil once or twice more; about 30 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, place one empanada on each plate, with a salad if you like.",
+      "amounts": null
+    }
+  ]
+}

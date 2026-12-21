@@ -1,0 +1,76 @@
+{
+  "slug": "fettuccine-with-ham-and-peas",
+  "name": "Fettuccine with Ham & Peas",
+  "source": "20 Minute Dishes",
+  "servings": 3,
+  "proteins": ["pork"],
+  "total_time_minutes": 20,
+  "ingredients": [
+    { "name": "fettuccine pasta", "quantity": 14, "unit": "oz", "display": "14 oz dried fettuccine" },
+    { "name": "ham", "quantity": 8, "unit": "oz", "display": "8 oz ham" },
+    { "name": "heavy whipping cream", "quantity": 1.25, "unit": "cup", "display": "1¼ cups heavy cream" },
+    { "name": "white wine", "quantity": 0.25, "unit": "cup", "display": "¼ cup white wine (or water or milk)" },
+    { "name": "frozen peas", "quantity": 1, "unit": "cup", "display": "1 cup frozen peas" },
+    { "name": "basil pesto", "quantity": null, "unit": null, "display": "basil pesto" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "black pepper", "quantity": null, "unit": null, "display": "black pepper" },
+    { "name": "parmesan cheese", "quantity": 1, "unit": "oz", "display": "1 oz parmesan cheese" },
+    { "name": "extra virgin olive oil", "quantity": null, "unit": null, "display": "olive oil" },
+    { "name": "unsalted butter", "quantity": 4, "unit": "Tbsp", "display": "4 Tbsp butter" },
+    { "name": "all-purpose flour", "quantity": null, "unit": null, "display": "flour" }
+  ],
+  "instructions": [
+    {
+      "text": "Slice the ham thinly, then cut the slices crossways into narrow strips.",
+      "amounts": ["8 oz ham"]
+    },
+    {
+      "text": "In a jug, combine the cream and wine.",
+      "amounts": ["1¼ cups heavy cream", "¼ cup white wine"]
+    },
+    {
+      "text": "In a small bowl, combine the peas, pesto, salt and pepper.",
+      "amounts": ["1 cup frozen peas", "1 Tbsp basil pesto", "½ tsp salt", "black pepper to taste"]
+    },
+    {
+      "text": "Grate the parmesan.",
+      "amounts": ["1 oz parmesan cheese"]
+    },
+    {
+      "text": "Place the pasta in a large pot of cold salted water. Bring to a boil over high heat, then cook, stirring occasionally, until al dente; about 2 minutes less than the packet time, counting from when the water boils.",
+      "amounts": ["14 oz dried fettuccine"]
+    },
+    {
+      "text": "Meanwhile, heat the oil and butter in a medium-large pan over medium heat.",
+      "amounts": ["1 tsp olive oil", "4 Tbsp butter"]
+    },
+    {
+      "text": "Add the ham and cook, stirring frequently, until golden brown; 4–5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Stir in the flour and cook for 1 minute.",
+      "amounts": ["1 Tbsp flour"]
+    },
+    {
+      "text": "Pour in the cream mixture and bring to a boil.",
+      "amounts": null
+    },
+    {
+      "text": "Add the pea mixture, reduce the heat to very low, and simmer gently until the pasta is ready.",
+      "amounts": null
+    },
+    {
+      "text": "Drain the pasta and toss with a little olive oil.",
+      "amounts": ["olive oil"]
+    },
+    {
+      "text": "Gently stir the sauce through the pasta.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide between plates and top with a generous grind of pepper and the parmesan.",
+      "amounts": null
+    }
+  ]
+}

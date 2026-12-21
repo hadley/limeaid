@@ -1,0 +1,84 @@
+{
+  "slug": "char-siu-pork-skewers-with-rice-and-cucumbers",
+  "name": "Char siu pork skewers with rice and cucumbers",
+  "source": "Original recipe",
+  "servings": 2,
+  "proteins": ["pork"],
+  "total_time_minutes": 45,
+  "ingredients": [
+    { "name": "jasmine rice", "quantity": 0.75, "unit": "cup", "display": "¾ cup jasmine rice" },
+    { "name": "hoisin sauce", "quantity": 1, "unit": "jar", "display": "1 jar hoisin sauce" },
+    { "name": "dark soy sauce", "quantity": null, "unit": null, "display": "dark soy sauce" },
+    { "name": "honey", "quantity": null, "unit": null, "display": "honey" },
+    { "name": "chinese five-spice powder", "quantity": null, "unit": null, "display": "chinese five-spice powder" },
+    { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 cloves garlic" },
+    { "name": "pork tenderloin", "quantity": 1, "unit": "lb", "display": "1 lb pork tenderloin" },
+    { "name": "english cucumber", "quantity": 1, "unit": "each", "display": "1 English cucumber" },
+    { "name": "rice vinegar", "quantity": null, "unit": null, "display": "rice vinegar" },
+    { "name": "toasted sesame oil", "quantity": null, "unit": null, "display": "toasted sesame oil" },
+    { "name": "salt", "quantity": null, "unit": null, "display": "salt" },
+    { "name": "sesame seeds", "quantity": null, "unit": null, "display": "sesame seeds" }
+  ],
+  "instructions": [
+    {
+      "text": "Outdoors, set a charcoal chimney on the grill's charcoal grate and light it. Let the top coals ash at the edges; 15–20 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Meanwhile, bring the rice and water to a boil in a small saucepan. Cover with a tight-fitting lid, reduce the heat to low and cook until the water is absorbed; 15–18 minutes. Take it off the heat and let it stand, covered, until needed.",
+      "amounts": ["¾ cup jasmine rice", "¾ cup water"]
+    },
+    {
+      "text": "Grate the garlic into a bowl and whisk it with the hoisin, dark soy, honey and five-spice powder.",
+      "amounts": ["2 cloves garlic", "3 Tbsp hoisin sauce", "1 Tbsp dark soy sauce", "1 Tbsp honey", "½ tsp chinese five-spice powder"]
+    },
+    {
+      "text": "Pour half the sauce into a clean bowl and set it aside for glazing before handling the raw pork.",
+      "amounts": null
+    },
+    {
+      "text": "Trim off the silver skin and cut the pork into 1¼-inch chunks. Toss them with the sauce that wasn't reserved, then cover and refrigerate for 15–20 minutes. Wash your hands, board and knife before making the cucumbers.",
+      "amounts": ["1 lb pork tenderloin"]
+    },
+    {
+      "text": "Halve the cucumber lengthwise. Press each half with the flat of a broad knife until it cracks, then slice it crosswise into bite-size pieces.",
+      "amounts": ["1 English cucumber"]
+    },
+    {
+      "text": "Toss the cucumber with the rice vinegar, sesame oil, salt and sesame seeds in a bowl. Chill while the skewers cook.",
+      "amounts": ["2 Tbsp rice vinegar", "1 tsp toasted sesame oil", "¼ tsp salt", "1 tsp sesame seeds"]
+    },
+    {
+      "text": "Bank the lit coals to one side for direct heat and leave the other side empty for indirect heat. Fit the grate and preheat with the lid closed to about 400–425°F; about 5 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Thread the pork onto metal skewers, leaving a little space between chunks. Discard the sauce that touched the raw pork and wash your hands.",
+      "amounts": null
+    },
+    {
+      "text": "Set the skewers over indirect heat and close the lid. Cook, turning halfway, until an instant-read thermometer in the center of the biggest piece reads 120–125°F; 6–9 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "Move the skewers over direct heat and sear with the lid open. Turn until lightly charred on both sides; 1–2 minutes per side.",
+      "amounts": null
+    },
+    {
+      "text": "Return the skewers to indirect heat. Spoon the reserved glaze over the pork and spread it with a clean brush without dipping the brush into the bowl. Close the lid and cook until the glaze is tacky; 1–4 minutes. Use a clean thermometer to check that the center of the largest piece on each skewer reaches 145°F before removing it from the grill. Discard any leftover glaze.",
+      "amounts": null
+    },
+    {
+      "text": "Use clean tongs to transfer the skewers to a clean plate. Let them rest for at least 3 minutes.",
+      "amounts": null
+    },
+    {
+      "text": "While the skewers rest, fluff the rice with a fork and give the chilled cucumbers a toss.",
+      "amounts": null
+    },
+    {
+      "text": "To serve, divide the rice between plates and add the skewers and cucumbers alongside.",
+      "amounts": null
+    }
+  ]
+}

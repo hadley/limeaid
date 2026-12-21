@@ -13,8 +13,6 @@
 
 library(jsonlite)
 
-dir.create("db/seed", recursive = TRUE, showWarnings = FALSE)
-
 # --- deterministic quantity parsing -----------------------------------------
 # line_items already splits name/quantity, and every quantity string in the
 # corpus matches `<number> [(package size)] [unit words]`, so parsing is a

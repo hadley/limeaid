@@ -1,6 +1,7 @@
 import { imageSrc } from "@/lib/images";
 import type { Ingredient, Instruction, Recipe } from "@/lib/db";
 import type { RecipeNote } from "@/lib/notes";
+import { ratingLabel, type RecipeRating } from "@/lib/ratings";
 
 // The single recipe view, shared by /recipes/[slug] and the cook mode page.
 // Always render a recipe through these pieces — never re-create recipe
@@ -14,23 +15,31 @@ export type RecipeHeaderData = Pick<
   | "proteins"
   | "total_time_minutes"
   | "yield"
+  | "servings"
+  | "cookbook_source"
   | "community_rating"
   | "community_rating_count"
 >;
 
 export function RecipeHeader({ recipe }: { recipe: RecipeHeaderData }) {
+  const servings = recipe.servings;
   return (
     <>
       <h1>{recipe.name}</h1>
       <p className="muted">
         {[
           recipe.total_time_minutes ? `${recipe.total_time_minutes} min` : null,
-          recipe.yield,
+          servings == null
+            ? recipe.yield
+            : `${servings} ${servings === 1 ? "serving" : "servings"}`,
           recipe.proteins.length ? recipe.proteins.join(", ") : "vegetarian",
         ]
           .filter(Boolean)
           .join(" · ")}
       </p>
+      {recipe.cookbook_source && (
+        <p className="muted">Adapted from {recipe.cookbook_source}</p>
+      )}
       {recipe.community_rating != null && (
         <p className="muted">
           Mealime community: ★ {recipe.community_rating.toFixed(1)} (
@@ -40,6 +49,46 @@ export function RecipeHeader({ recipe }: { recipe: RecipeHeaderData }) {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={imageSrc(recipe)} alt={recipe.name} className="hero" />
     </>
+  );
+}
+
+// A recipe's rating history, compactly summarized at the top. The latest
+// row is the current rating. When ratings differ over time, the summary
+// expands to show the full history; otherwise it stays compact. Display
+// only — ratings are entered from the cook finish section.
+export function RecipeRatings({ ratings }: { ratings: RecipeRating[] }) {
+  if (ratings.length === 0) return null;
+  const latest = ratings[0];
+  const hasDifferent = ratings.some((r) => r.rating !== latest.rating);
+  const current = (
+    <>
+      <span>{ratingLabel(latest.rating)}</span>
+      <span className="muted"> · {latest.dateLabel}</span>
+      {!hasDifferent && ratings.length > 1 && (
+        <span className="muted"> · {ratings.length} ratings</span>
+      )}
+    </>
+  );
+
+  return (
+    <section className="recipe-ratings" aria-label="Ratings">
+      <h2>Ratings</h2>
+      {hasDifferent ? (
+        <details className="recipe-rating-details">
+          <summary>{current}</summary>
+          <ul className="recipe-rating-history">
+            {ratings.map((r) => (
+              <li key={r.id}>
+                <span>{ratingLabel(r.rating)}</span>
+                <span className="muted"> · {r.dateLabel}</span>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ) : (
+        <p className="recipe-rating-current">{current}</p>
+      )}
+    </section>
   );
 }
 
