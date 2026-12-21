@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { getWeeks } from "@/lib/plan";
 import { getNovelty } from "@/lib/settings";
@@ -31,6 +32,7 @@ export default async function RootLayout({
           </span>
         </header>
         {children}
+        <Analytics />
         <SpeedInsights />
       </body>
     </html>
