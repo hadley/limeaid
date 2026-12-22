@@ -1,0 +1,11 @@
+{
+  "prettier.requireConfig": true,
+  "[javascript][javascriptreact][typescript][typescriptreact][css][json][jsonc][markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[r]": {
+    "editor.defaultFormatter": "Posit.air-vscode",
+    "editor.formatOnSave": true
+  }
+}

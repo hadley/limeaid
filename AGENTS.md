@@ -226,6 +226,10 @@ Check a published recipe and grocery merging in the deployed app. Do not reseed.
 
 ## Conventions
 
+- Format changed files with Prettier in `web/` and Air for R. Positron
+  formats on save. For edits outside the editor, run `npx prettier --write
+  <files>` from `web/` or `air format <files>` for R.
+
 - Keep plans in the gitignored `plans/` directory. Always update each plan as
   work progresses: mark completed steps, record decisions and blockers, and
   leave a concrete next step so work can resume without the chat history.
