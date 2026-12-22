@@ -30,7 +30,11 @@ function replacementSql({ text, columns: snapshotColumns, legacy }) {
   for (const table of userTables) {
     const columns = [...snapshotColumns[table]];
     // jsonb_populate_record supplies nulls for snapshots before 0009.
-    if (table === "meal_plans" && !columns.includes("average_high_f") && !columns.includes("forecast_at")) {
+    if (
+      table === "meal_plans" &&
+      !columns.includes("average_high_f") &&
+      !columns.includes("forecast_at")
+    ) {
       columns.push("average_high_f", "forecast_at");
     }
     const columnList = columns.map((name) => `"${name}"`).join(", ");

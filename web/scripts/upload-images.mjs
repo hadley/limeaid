@@ -14,7 +14,11 @@ if (!token) {
   process.exit(1);
 }
 
-const repoRoot = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
+const repoRoot = path.join(
+  path.dirname(fileURLToPath(import.meta.url)),
+  "..",
+  "..",
+);
 // Source dir overridable: recipes-webp holds the compressed WebP corpus.
 const dir = path.join(repoRoot, process.env.IMAGE_DIR ?? "recipes-full");
 const files = fs
@@ -38,7 +42,11 @@ const CONCURRENCY = 5;
 async function uploadOne(f) {
   const ext = path.extname(f).toLowerCase();
   const contentType =
-    ext === ".png" ? "image/png" : ext === ".webp" ? "image/webp" : "image/jpeg";
+    ext === ".png"
+      ? "image/png"
+      : ext === ".webp"
+        ? "image/webp"
+        : "image/jpeg";
   for (let attempt = 0; attempt < 4; attempt++) {
     try {
       return await put(f, fs.createReadStream(path.join(dir, f)), {
@@ -86,11 +94,15 @@ async function worker(queue) {
     }
     const processed = done + skipped;
     if (processed % 250 === 0 && processed > 0)
-      console.log(`${processed} processed (${done} uploaded, ${skipped} skipped)...`);
+      console.log(
+        `${processed} processed (${done} uploaded, ${skipped} skipped)...`,
+      );
   }
 }
 
 const queue = [...targets];
 await Promise.all(Array.from({ length: CONCURRENCY }, () => worker(queue)));
-console.log(`Done: ${done} uploaded, ${skipped} skipped (already in store), ${failed} failed`);
+console.log(
+  `Done: ${done} uploaded, ${skipped} skipped (already in store), ${failed} failed`,
+);
 if (firstUrl) console.log(`Example URL: ${firstUrl}`);

@@ -80,9 +80,9 @@ export function WeekMenu({
               onClick={() => select(w)}
             >
               Week of {label(w)}
-                <span className="week-count">
-                  {cooked}/{total}
-                </span>
+              <span className="week-count">
+                {cooked}/{total}
+              </span>
             </button>
           ))}
         </div>

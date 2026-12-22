@@ -25,7 +25,10 @@ export default async function PlanWeekPage({
   if (!isDate(week)) notFound();
 
   await ensurePlan(week);
-  const [novelty, weather] = await Promise.all([getNovelty(), weekWeather(week)]);
+  const [novelty, weather] = await Promise.all([
+    getNovelty(),
+    weekWeather(week),
+  ]);
   const [page, picks] = await Promise.all([
     suggestionPage(week, novelty, weather, 0, q, protein),
     getPicks(week),

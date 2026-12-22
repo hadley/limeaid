@@ -239,9 +239,7 @@ export async function importCookbooks({
     if (entry.status !== "new") continue;
     try {
       const artwork = artworkExtensions
-        .map((ext) =>
-          path.join(recipesRoot, "illustrations", `${slug}.${ext}`),
-        )
+        .map((ext) => path.join(recipesRoot, "illustrations", `${slug}.${ext}`))
         .find((file) => stat(file)?.isFile());
       if (!artwork) report.missingArtwork.push(slug);
       entry.artwork = artwork ?? null;

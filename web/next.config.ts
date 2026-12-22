@@ -7,7 +7,9 @@ const nextConfig: NextConfig = {
     if (process.env.NODE_ENV !== "development") return [];
     // Serve local previews first, then published images.
     return {
-      fallback: [{ source: `/${previewDir}/:file`, destination: `${blobBase}/:file` }],
+      fallback: [
+        { source: `/${previewDir}/:file`, destination: `${blobBase}/:file` },
+      ],
     };
   },
 };

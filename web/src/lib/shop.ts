@@ -100,7 +100,9 @@ export async function updateList(weekStart: string): Promise<void> {
     const keep = new Set<string>();
     for (const [position, item] of desired.entries()) {
       const display =
-        item.qty == null ? item.name : displayFor(item.name, item.qty, item.unit);
+        item.qty == null
+          ? item.name
+          : displayFor(item.name, item.qty, item.unit);
       const id = idByKey.get(keyOf(item.name, item.unit));
       if (id) {
         keep.add(id);

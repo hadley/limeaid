@@ -266,9 +266,7 @@ async function main(args) {
   ) {
     throw new Error(usage);
   }
-  const cookbook = new Set(
-    loadCookbookRecipes().map((recipe) => recipe.slug),
-  );
+  const cookbook = new Set(loadCookbookRecipes().map((recipe) => recipe.slug));
   const slugs = values.slug ?? [...cookbook].sort();
   checkSlugs(slugs);
   for (const slug of slugs) {

@@ -58,6 +58,7 @@ export async function loadMore(
   q: string,
   protein: string,
 ): Promise<{ recipes: RecipeSummary[]; done: boolean }> {
-  if (!Number.isFinite(weather) || Math.abs(weather) > 1) throw new Error("Invalid weather score");
+  if (!Number.isFinite(weather) || Math.abs(weather) > 1)
+    throw new Error("Invalid weather score");
   return suggestionPage(weekStart, novelty, weather, offset, q, protein);
 }

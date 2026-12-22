@@ -66,7 +66,10 @@ const edit = (root, slug, data) =>
 function fixture(root) {
   fs.mkdirSync(path.join(root, "db/seed"), { recursive: true });
   fs.mkdirSync(path.join(root, "db/recipe-edits"), { recursive: true });
-  fs.writeFileSync(path.join(root, "db/seed/seasonality.csv"), '"slug","score"\n');
+  fs.writeFileSync(
+    path.join(root, "db/seed/seasonality.csv"),
+    '"slug","score"\n',
+  );
   updateBase(root, [recipe("weeknight", { mealime_id: 42 }), recipe("older")]);
   updateClasses(root, [
     '"lime","Produce","Fridge"',
@@ -80,7 +83,10 @@ test("seasonality joins by slug, defaults to neutral and rejects bad scores", (t
   fixture(root);
   const file = path.join(root, "db/seed/seasonality.csv");
   fs.appendFileSync(file, '"older",-0.4\n');
-  assert.deepEqual(loadCatalog(root).recipes.map(r => r.seasonality), [0, -0.4]);
+  assert.deepEqual(
+    loadCatalog(root).recipes.map((r) => r.seasonality),
+    [0, -0.4],
+  );
   fs.appendFileSync(file, '"weeknight",1.1\n');
   assert.throws(() => loadCatalog(root), /seasonality score/);
 });
